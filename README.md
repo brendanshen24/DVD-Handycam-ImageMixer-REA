@@ -1,13 +1,21 @@
-# DVD Handycam ImageMixer REA (Windows 10 / 11 Port)
+# DVD Handycam ImageMixer REA (Windows 10 / 11 & macOS Ports)
 
-Portable Windows 10/11 port of **ImageMixer Ver.1.5 for Sony DVD Handycam** (`1.5.7.0E for Sony`), including full reverse-engineering disassembly, analysis scripts, and runtime user-mode compatibility shims allowing USB Sony DVD Handycams (`SONY DDX-A1000` / unfinalized & finalized discs) to work without Windows XP kernel drivers or administrator privileges.
+Portable Windows 10/11 and native **macOS** ports of **ImageMixer Ver.1.5 for Sony DVD Handycam** (`1.5.7.0E for Sony`), including full reverse-engineering disassembly, analysis scripts, and user-mode unfinalized disc support allowing USB Sony DVD Handycams (`SONY DDX-A1000` / unfinalized DVD-R, DVD-RW, DVD+RW, DVD-VR, & finalized discs) to export videos without finalizing or installing kernel drivers.
 
-For detailed disassembly notes, Sony IOCTL tables, on-disc `TmpFS` structures, and test evidence, see [FINDINGS.md](FINDINGS.md).
+- **macOS (Apple Silicon & Intel, macOS 14+):** See [ImageMixerMac/README.md](ImageMixerMac/README.md) (`ImageMixer.app` + `imx-cli`).
+- **Reverse-engineering notes:** See [FINDINGS.md](FINDINGS.md) for disassembly notes, Sony IOCTL tables, on-disc `TmpFS` structures, and test evidence.
 
 ---
 
 ## Folder Structure
 
+- `ImageMixerMac/` — Native macOS port (SwiftUI + AppKit + IOKit SCSI + AVFoundation, see [ImageMixerMac/README.md](ImageMixerMac/README.md)):
+  - `build_app.sh` — Builds `build/ImageMixer.app` (GUI) and `build/imx-cli` (CLI)
+  - `Sources/CMacSCSI/` — IOKit `MMCDeviceInterface` / `SCSITaskDeviceInterface` raw optical SCSI & `DiskArbitration` bridge
+  - `Sources/ImageMixerCore/` — Unfinalized Sony `TmpFS` v1/v2/DVD-R, UDF/ISO-9660, DVD-Video IFO, DVD-VR `VR_MANGR.IFO`, raw MPEG-2 recovery, timestamp rebaser, and native `AVFoundation` `.mp4`/`.mov`/`.mpg` exporters
+  - `Sources/ImageMixerApp/` — Native macOS SwiftUI app with live preview player, batch export sheet, and disc diagnostics / raw hex sector viewer
+  - `Sources/imx-cli/` — Command-line disc inspector and clip exporter
+  - `Tests/ImageMixerCoreTests/` — End-to-end automated tests across all unfinalized & finalized disc formats
 - `ImageMixerWin11\` — Ready-to-run Windows 10/11 application & source code:
   - `ImageMixerWin11.exe` — Portable launcher & per-user setup tool ([src/ImxLauncher.c](ImageMixerWin11/src/ImxLauncher.c))
   - `app\` — Deployed ImageMixer 1.5 runtime files, patched EXEs (importing `ImxCompat.dll`), [ImxCompat.dll](ImageMixerWin11/src/ImxCompat.c), and [wnaspi32.dll](ImageMixerWin11/src/wnaspi32.c)
