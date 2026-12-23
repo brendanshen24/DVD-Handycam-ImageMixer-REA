@@ -1,0 +1,8 @@
+LIBRARY WNASPI32
+EXPORTS
+    GetASPI32SupportInfo
+    SendASPI32Command
+    GetASPI32Buffer
+    FreeASPI32Buffer
+    TranslateASPI32Address
+    GetASPI32DLLVersion

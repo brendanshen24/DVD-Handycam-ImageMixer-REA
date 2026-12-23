@@ -1,0 +1,276 @@
+﻿--- GetVersion* callers across key binaries ---
+ImageMix_ann.asm:L1742: KERNEL32.dll!GetVersionExA -> [0040215D: 83 E8 00           sub         eax,0 / 00402178: 83 FA 04           cmp         edx,4]
+ImageMix_ann.asm:L20698: KERNEL32.dll!GetVersion -> [0040EC2D: 81 E1 FF 00 00 00  and         ecx,0FFh / 0040EC44: C1 E8 10           shr         eax,10h]
+ImageMix_ann.asm:L27701: KERNEL32.dll!GetVersionExA -> [0041339D: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 004133A6: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+ImageMix_ann.asm:L40389: KERNEL32.dll!GetVersion -> [0041B79A: 66 81 F9 5F 03     cmp         cx,35Fh]
+ImageMix_ann.asm:L44648: KERNEL32.dll!GetVersion -> [0041E46C: 3C 04              cmp         al,4 / 0041E470: 24 F0              and         al,0F0h / 0041E476: 83 F8 30           cmp         eax,30h]
+ImageMix_ann.asm:L54485: KERNEL32.dll!GetVersion -> [004249A2: 66 3D 04 00        cmp         ax,4 / 004249B0: 66 3D 03 00        cmp         ax,3]
+ImageMix_ann.asm:L56720: KERNEL32.dll!GetVersion -> [0042627C: C1 E9 1F           shr         ecx,1Fh / 0042627F: 3C 04              cmp         al,4]
+ImageMix_ann.asm:L56868: KERNEL32.dll!GetVersion -> [0042640D: 3C 04              cmp         al,4 / 00426420: 83 25 00 A5 43 00  and         dword ptr ds:[0043A500h],0 / 00426439: 83 3D 04 A5 43 00  cmp         d]
+ImageMix_ann.asm:L61722: 175 GetVersionExA -> []
+ImageMix_ann.asm:L61754: 174 GetVersion -> []
+Imxinput_exe_ann.asm:L42275: KERNEL32.dll!GetVersionExA -> [0041E23D: 83 E8 00           sub         eax,0 / 0041E258: 83 FA 04           cmp         edx,4]
+Imxinput_exe_ann.asm:L56527: KERNEL32.dll!GetVersionExA -> [004280BA: 83 F8 01           cmp         eax,1 / 004280C3: 3B C3              cmp         eax,ebx / 004280CB: 81 E1 FF FF 00 00  and         ecx,0FFFFh / 004280]
+Imxinput_exe_ann.asm:L75747: KERNEL32.dll!GetVersionExA -> [00435A0D: 83 F8 03           cmp         eax,3 / 00435A14: 83 7C 24 1C 33     cmp         dword ptr [esp+1Ch],33h]
+Imxinput_exe_ann.asm:L186745: KERNEL32.dll!GetVersion -> [0048592A: 81 E1 FF 00 00 00  and         ecx,0FFh / 00485941: C1 E8 10           shr         eax,10h]
+Imxinput_exe_ann.asm:L193600: KERNEL32.dll!GetVersionExA -> [00489D22: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 00489D2B: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+Imxinput_exe_ann.asm:L200649: KERNEL32.dll!GetVersionExA -> [0048E82F: 83 BD 7C FF FF FF  cmp         dword ptr [ebp+FFFFFF7Ch],2]
+Imxinput_exe_ann.asm:L214962: KERNEL32.dll!GetVersion -> [00497F1A: 66 81 F9 5F 03     cmp         cx,35Fh]
+Imxinput_exe_ann.asm:L221610: KERNEL32.dll!GetVersion -> [0049C54E: 3C 04              cmp         al,4 / 0049C552: 24 F0              and         al,0F0h / 0049C558: 83 F8 30           cmp         eax,30h]
+Imxinput_exe_ann.asm:L233381: KERNEL32.dll!GetVersion -> [004A3E35: 66 3D 04 00        cmp         ax,4 / 004A3E43: 66 3D 03 00        cmp         ax,3]
+Imxinput_exe_ann.asm:L235872: KERNEL32.dll!GetVersion -> [004A5A3C: C1 E9 1F           shr         ecx,1Fh / 004A5A3F: 3C 04              cmp         al,4]
+Imxinput_exe_ann.asm:L235955: KERNEL32.dll!GetVersion -> [004A5B02: 3C 04              cmp         al,4 / 004A5B15: 83 25 60 EE 4E 00  and         dword ptr ds:[004EEE60h],0 / 004A5B2E: 83 3D 64 EE 4E 00  cmp         d]
+Imxinput_exe_ann.asm:L253149: 1CD GetVersion -> []
+Imxinput_exe_ann.asm:L253217: 1CE GetVersionExA -> []
+IMxVCDDVD_exe_ann.asm:L170768: KERNEL32.dll!GetVersion -> [0047BB6A: 81 E1 FF 00 00 00  and         ecx,0FFh / 0047BB81: C1 E8 10           shr         eax,10h]
+IMxVCDDVD_exe_ann.asm:L178156: KERNEL32.dll!GetVersionExA -> [0048041A: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 00480423: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+IMxVCDDVD_exe_ann.asm:L198954: KERNEL32.dll!GetVersion -> [0048DF2A: 66 81 F9 5F 03     cmp         cx,35Fh]
+IMxVCDDVD_exe_ann.asm:L204385: KERNEL32.dll!GetVersion -> [00491886: 3C 04              cmp         al,4 / 0049188A: 24 F0              and         al,0F0h / 00491890: 83 F8 30           cmp         eax,30h]
+IMxVCDDVD_exe_ann.asm:L215743: KERNEL32.dll!GetVersion -> [00498D4B: 66 3D 04 00        cmp         ax,4 / 00498D59: 66 3D 03 00        cmp         ax,3]
+IMxVCDDVD_exe_ann.asm:L217358: KERNEL32.dll!GetVersion -> [0049A035: 3C 04              cmp         al,4 / 0049A048: 83 25 D8 45 50 00  and         dword ptr ds:[005045D8h],0 / 0049A061: 83 3D DC 45 50 00  cmp         d]
+IMxVCDDVD_exe_ann.asm:L218135: KERNEL32.dll!GetVersion -> [0049A893: C1 E9 1F           shr         ecx,1Fh / 0049A896: 3C 04              cmp         al,4]
+IMxVCDDVD_exe_ann.asm:L234127: 1D4 GetVersion -> []
+IMxVCDDVD_exe_ann.asm:L234204: 1D5 GetVersionExA -> []
+ImxLay_exe_ann.asm:L12881: KERNEL32.dll!GetVersionExA -> [0040A64A: 83 E8 00           sub         eax,0 / 0040A65C: 83 BD 70 FF FF FF  cmp         dword ptr [ebp+FFFFFF70h],4]
+ImxLay_exe_ann.asm:L45101: KERNEL32.dll!GetVersionExA -> [00421475: 83 BD 5C FF FF FF  cmp         dword ptr [ebp+FFFFFF5Ch],3 / 00421480: 83 BD 60 FF FF FF  cmp         dword ptr [ebp+FFFFFF60h],33h]
+ImxLay_exe_ann.asm:L170668: KERNEL32.dll!GetVersion -> [0047A71D: 81 E1 FF 00 00 00  and         ecx,0FFh / 0047A734: C1 E8 10           shr         eax,10h]
+ImxLay_exe_ann.asm:L178463: KERNEL32.dll!GetVersionExA -> [0047F5E7: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 0047F5F0: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+ImxLay_exe_ann.asm:L193195: KERNEL32.dll!GetVersion -> [00488FCA: 66 81 F9 5F 03     cmp         cx,35Fh]
+ImxLay_exe_ann.asm:L199386: KERNEL32.dll!GetVersion -> [0048D0E1: 3C 04              cmp         al,4 / 0048D0E5: 24 F0              and         al,0F0h / 0048D0EB: 83 F8 30           cmp         eax,30h]
+ImxLay_exe_ann.asm:L211725: KERNEL32.dll!GetVersion -> [00494F9E: 66 3D 04 00        cmp         ax,4 / 00494FAC: 66 3D 03 00        cmp         ax,3]
+ImxLay_exe_ann.asm:L217483: KERNEL32.dll!GetVersion -> [00498ED8: C1 E9 1F           shr         ecx,1Fh / 00498EDB: 3C 04              cmp         al,4]
+ImxLay_exe_ann.asm:L217566: KERNEL32.dll!GetVersion -> [00498F9E: 3C 04              cmp         al,4 / 00498FB1: 83 25 70 03 4E 00  and         dword ptr ds:[004E0370h],0 / 00498FCA: 83 3D 74 03 4E 00  cmp         d]
+ImxLay_exe_ann.asm:L229226: 175 GetVersionExA -> []
+ImxLay_exe_ann.asm:L229358: 174 GetVersion -> []
+PartialMovieEdit_exe_ann.asm:L51513: KERNEL32.dll!GetVersionExA -> [00424817: 83 F8 01           cmp         eax,1 / 00424828: 81 E1 FF FF 00 00  and         ecx,0FFFFh / 0042482E: 81 F9 E8 03 00 00  cmp         ecx,3E8h / 00424]
+PartialMovieEdit_exe_ann.asm:L138022: KERNEL32.dll!GetVersion -> [00463184: 81 E1 FF 00 00 00  and         ecx,0FFh / 0046319B: C1 E8 10           shr         eax,10h]
+PartialMovieEdit_exe_ann.asm:L146689: KERNEL32.dll!GetVersionExA -> [0046884F: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 00468858: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+PartialMovieEdit_exe_ann.asm:L151166: KERNEL32.dll!GetVersionExA -> [0046B9FF: 83 BD 7C FF FF FF  cmp         dword ptr [ebp+FFFFFF7Ch],2]
+PartialMovieEdit_exe_ann.asm:L164354: KERNEL32.dll!GetVersion -> [0047423A: 66 81 F9 5F 03     cmp         cx,35Fh]
+PartialMovieEdit_exe_ann.asm:L169813: KERNEL32.dll!GetVersion -> [00477BFF: 3C 04              cmp         al,4 / 00477C03: 24 F0              and         al,0F0h / 00477C09: 83 F8 30           cmp         eax,30h]
+PartialMovieEdit_exe_ann.asm:L180440: KERNEL32.dll!GetVersion -> [0047E8C6: 66 3D 04 00        cmp         ax,4 / 0047E8D4: 66 3D 03 00        cmp         ax,3]
+PartialMovieEdit_exe_ann.asm:L182603: KERNEL32.dll!GetVersion -> [00480112: C1 E9 1F           shr         ecx,1Fh / 00480115: 3C 04              cmp         al,4]
+PartialMovieEdit_exe_ann.asm:L182751: KERNEL32.dll!GetVersion -> [004802A3: 3C 04              cmp         al,4 / 004802B6: 83 25 C0 D6 4B 00  and         dword ptr ds:[004BD6C0h],0 / 004802CF: 83 3D C4 D6 4B 00  cmp         d]
+PartialMovieEdit_exe_ann.asm:L194468: 174 GetVersion -> []
+PartialMovieEdit_exe_ann.asm:L194547: 175 GetVersionExA -> []
+DVDControl00_ann.asm:L29810: KERNEL32.dll!GetVersionExA -> [100152F7: 3B C8              cmp         ecx,eax]
+DVDControl00_ann.asm:L35022: KERNEL32.dll!GetVersionExA -> [10018A87: 83 F8 01           cmp         eax,1 / 10018A90: 3B C3              cmp         eax,ebx / 10018A98: 81 E1 FF FF 00 00  and         ecx,0FFFFh / 10018A]
+DVDControl00_ann.asm:L80564: KERNEL32.dll!GetVersion -> [10039971: 25 FF 00 00 00     and         eax,0FFh / 10039976: C1 2D E8 83 06 10  shr         dword ptr ds:[100683E8h],10h]
+DVDControl00_ann.asm:L89089: KERNEL32.dll!GetVersionExA -> [1003EFDF: 83 BD 7C FF FF FF  cmp         dword ptr [ebp+FFFFFF7Ch],2]
+DVDControl00_ann.asm:L89561: KERNEL32.dll!GetVersionExA -> [1003F4A4: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 1003F4AD: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+DVDControl00_ann.asm:L103915: KERNEL32.dll!GetVersion -> [10048A5A: 3C 04              cmp         al,4 / 10048A5E: 24 F0              and         al,0F0h / 10048A64: 83 F8 30           cmp         eax,30h]
+DVDControl00_ann.asm:L115898: KERNEL32.dll!GetVersion -> [1005078E: 3C 04              cmp         al,4 / 100507A1: 83 25 08 83 06 10  and         dword ptr ds:[10068308h],0 / 100507BA: 83 3D 0C 83 06 10  cmp         d]
+DVDControl00_ann.asm:L116097: KERNEL32.dll!GetVersion -> [100509FF: C1 E9 1F           shr         ecx,1Fh / 10050A02: 3C 04              cmp         al,4]
+DVDControl00_ann.asm:L120022: 1C7 GetVersion -> []
+DVDControl00_ann.asm:L120052: 1C8 GetVersionExA -> []
+CdControl00_pii_ann.asm:L10016: KERNEL32.dll!GetVersionExA -> [10007972: 83 E8 02           sub         eax,2]
+CdControl00_pii_ann.asm:L28443: KERNEL32.dll!GetVersion -> [10013BDA: 25 FF 00 00 00     and         eax,0FFh / 10013BDF: C1 2D 8C 79 03 10  shr         dword ptr ds:[1003798Ch],10h]
+CdControl00_pii_ann.asm:L34768: KERNEL32.dll!GetVersionExA -> [10017A8A: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 10017A93: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+CdControl00_pii_ann.asm:L47077: KERNEL32.dll!GetVersion -> [1001FA74: 3C 04              cmp         al,4 / 1001FA78: 24 F0              and         al,0F0h / 1001FA7E: 83 F8 30           cmp         eax,30h]
+CdControl00_pii_ann.asm:L58134: KERNEL32.dll!GetVersion -> [10026E10: 3C 04              cmp         al,4 / 10026E23: 83 25 88 77 03 10  and         dword ptr ds:[10037788h],0 / 10026E3C: 83 3D 8C 77 03 10  cmp         d]
+CdControl00_pii_ann.asm:L58361: KERNEL32.dll!GetVersion -> [100270E7: C1 E9 1F           shr         ecx,1Fh / 100270EA: 3C 04              cmp         al,4]
+CdControl00_pii_ann.asm:L60905: 1CD GetVersion -> []
+CdControl00_pii_ann.asm:L60997: 1CE GetVersionExA -> []
+FileControl00_pii_ann.asm:L95916: KERNEL32.dll!GetVersion -> [1004501D: 25 FF 00 00 00     and         eax,0FFh / 10045022: C1 2D 38 14 09 10  shr         dword ptr ds:[10091438h],10h]
+FileControl00_pii_ann.asm:L106247: KERNEL32.dll!GetVersionExA -> [1004B85F: 83 BD 7C FF FF FF  cmp         dword ptr [ebp+FFFFFF7Ch],2]
+FileControl00_pii_ann.asm:L107320: KERNEL32.dll!GetVersionExA -> [1004C2F7: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 1004C300: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+FileControl00_pii_ann.asm:L122262: KERNEL32.dll!GetVersion -> [10056054: 3C 04              cmp         al,4 / 10056058: 24 F0              and         al,0F0h / 1005605E: 83 F8 30           cmp         eax,30h]
+FileControl00_pii_ann.asm:L134494: KERNEL32.dll!GetVersion -> [1005E070: 3C 04              cmp         al,4 / 1005E083: 83 25 C0 11 09 10  and         dword ptr ds:[100911C0h],0 / 1005E09C: 83 3D C4 11 09 10  cmp         d]
+FileControl00_pii_ann.asm:L134721: KERNEL32.dll!GetVersion -> [1005E347: C1 E9 1F           shr         ecx,1Fh / 1005E34A: 3C 04              cmp         al,4]
+FileControl00_pii_ann.asm:L141456: 1CD GetVersion -> []
+FileControl00_pii_ann.asm:L141493: 1CE GetVersionExA -> []
+PxDVDMRd_ann.asm:L3690: KERNEL32.dll!GetVersionExA -> []
+PxDVDMRd_ann.asm:L31648: KERNEL32.dll!GetVersion -> [10015C91: 25 FF 00 00 00     and         eax,0FFh / 10015C96: C1 2D 30 47 02 10  shr         dword ptr ds:[10024730h],10h]
+PxDVDMRd_ann.asm:L32840: KERNEL32.dll!GetVersionExA -> [10016905: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 1001690E: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+PxDVDMRd_ann.asm:L44893: 175 GetVersionExA -> []
+PxDVDMRd_ann.asm:L44909: 174 GetVersion -> []
+DVDRCTRL_ann.asm:L1729: KERNEL32.dll!GetVersionExA -> [10001FC1: 83 F8 02           cmp         eax,2 / 10001FD8: 83 F8 01           cmp         eax,1 / 10001FDD: 83 7C 24 48 5A     cmp         dword ptr [esp+48h],5]
+DVDRCTRL_ann.asm:L6638: KERNEL32.dll!GetVersionExA -> [10005099: 83 F8 02           cmp         eax,2]
+DVDRCTRL_ann.asm:L11722: KERNEL32.dll!GetVersion -> [100083EB: 25 FF 00 00 00     and         eax,0FFh / 100083F0: C1 2D 78 3A 02 10  shr         dword ptr ds:[10023A78h],10h]
+DVDRCTRL_ann.asm:L17709: KERNEL32.dll!GetVersionExA -> [1000C168: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 1000C171: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+dvdcdlib_dll_ann.asm:L38821: KERNEL32.dll!GetVersion -> [1001A24B: 25 FF 00 00 00     and         eax,0FFh / 1001A250: C1 2D 80 A7 02 10  shr         dword ptr ds:[1002A780h],10h]
+dvdcdlib_dll_ann.asm:L43211: KERNEL32.dll!GetVersionExA -> [1001CF9E: 83 BD 78 FF FF FF  cmp         dword ptr [ebp+FFFFFF78h],2 / 1001CFA7: 83 BD 6C FF FF FF  cmp         dword ptr [ebp+FFFFFF6Ch],5]
+dvdcdlib_dll_ann.asm:L51586: 1DE GetVersion -> []
+dvdcdlib_dll_ann.asm:L51619: 1DF GetVersionExA -> []
+
+--- Sony Driver strings ---
+*** sonypvd2.sys ***
+   !This program cannot be run in DOS mode.
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\autorun.c
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\class.c
+   SCSIDISK
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\disk.c
+   sonypvd2\Parameters\
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\power.c
+   \Registry\Machine\Hardware\DeviceMap\Scsi\Scsi Port %d\Scsi Bus %d\Target Id %d\Logical Unit Id %d
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\classwmi.c
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\create.c
+   \Device\Harddisk%d\DP(%d)%#I64x-%#I64x+%lx
+   \Device\Harddisk%d\DR%d
+   IoReportTargetDeviceChangeAsynchronous
+   IoOpenDeviceRegistryKey
+   IoBuildDeviceIoControlRequest
+   IoGetAttachedDeviceReference
+   IoWriteErrorLogEntry
+   IoAllocateErrorLogEntry
+   IoSetHardErrorOrVerifyDevice
+   IoInvalidateDeviceRelations
+   IoDeleteDevice
+   IoCreateDevice
+   IoDetachDevice
+   IoSetDeviceInterfaceState
+   IoRegisterDeviceInterface
+   IoRegisterBootDriverReinitialization
+   IoAttachDeviceToDeviceStack
+   IoGetConfigurationInformation
+   IoSetPartitionInformation
+   E:\User\dvd-drv\sonypvd2(06-24)(sys) Ver01-00-00-00\objfre\i386\sonypvd2.pdb
+   L:\Registry\Machine\System\sonypvd2
+   L:\DosDevices\
+   L:\Device\Harddisk%d\Partition%d
+   L:\Device\OpticalDisk%d
+   L:\DosDevices\PhysicalDrive%d
+   L:sonypvd2
+   L:DeviceName
+   L:\Device\Harddisk%d
+   L:\Registry\Machine\System\CurrentControlSet\Services\sonypvd2
+   L:\DosDevices\Ddx%d
+   L:VS_VERSION_INFO
+   L:StringFileInfo
+   L:Sony Corporation
+   L:Sony Device Driver
+   L:sonypvd2.sys
+   L:Copyright 2003 Sony Corp.
+   L:SonyPVD2.Sys
+   L:Sony DVD Handycam
+   L:VarFileInfo
+*** sonypvf2.sys ***
+   !This program cannot be run in DOS mode.
+   devCloseFile Error
+   CreateToThread SearchThreadEntry ERROR
+   TSUDF:    SearchAndLockThreadEntry Error No dull Entry Found!!
+   TSUDF:    SearchThreadEntryFromFileHandle Error
+   deleteHandleToHandleList delete Error
+   RenameFileSub RtlAnsiStringToUnicodeString Error
+   RenameFileSub malloc Error
+   *UDF Sparable Partition
+   *UDF Sparing Table
+   DVDWATCH\Event
+   sonypvf2
+   SONY_MOBILE
+   \??\%s\DVDCache
+   \??\%s\DVDCache\WLogUDF
+   ErrorInf.dat
+   ErrorInf
+   *SONY CX5500
+   dcc VolumeInfo  
+   dcc DirInfo     
+   dccSearchEntryFromDirCache Read File Error
+   Logical Error
+   dccSearchEntryFromDirCache Logial Error 2
+   Logial Error 2
+   \??\%s\DVDCache\CacheDir
+   \??\%s\DVDCache\CacheDir\Single
+   \??\%s\DVDCache\CacheDir\Single\%08x
+   \??\%s\DVDCache\CacheDir\Single\%08x\VolumeInf.dat
+   \??\%s\DVDCache\CacheDir\Single\%08x\%016x.dat
+   F$;F(vL
+   SVWvF
+   Vf9D$
+   ErrorLog%04d
+   j:\udf-lib\fswrap\030819~3\udfwrap.c
+   \Device\Harddisk%d\Partition%d
+   HITACHI DVD-RAM GF-2000
+   HITACHI DVD-RAM GF-2050
+   UDFDEMO
+   sonypvf2.sys
+   IoDeleteDevice
+   IoCreateDevice
+   IoBuildDeviceIoControlRequest
+   ZwSetInformationFile
+   ZwQueryInformationFile
+   ZwQueryVolumeInformationFile
+   IoGetDeviceObjectPointer
+   IoGetConfigurationInformation
+   objfre\i386\sonypvf2.sys
+   J:\udf-lib\FSWRAP\030819~3\objfre\i386\sonypvf2.pdb
+   L:sonypvf2
+*** sonypvl2.sys ***
+   !This program cannot be run in DOS mode.
+   SONY_MOBILE
+   *UDF Sparable Partition
+   IoRegisterDriverReinitialization
+   IoDeleteDevice
+   IoCreateDevice
+   IoBuildDeviceIoControlRequest
+   IoGetRelatedDeviceObject
+   IoAttachDeviceByPointer
+   IoDetachDevice
+   .\obj\i386\sonypvl2.sys
+   E:\DVD\SONY\Programs\C\UDF-FI~2\obj\i386\sonypvl2.pdb
+   L:\Device\sonypvl2
+   L:\DosDevices\sonypvl2
+   L:\Device\sonypvl2\UdfFilterDrv
+   L:\DosDevices\sonypvl2\UdfFilterDrv
+   L:sonypvl2\Parameters
+   L:\DRIVER\UDFFIL
+   L:\FILESYSTEM\UDFS
+   L:VS_VERSION_INFO
+   L:StringFileInfo
+   L:Sony Corporation
+   L:sonypvl2.sys
+   L:Copyright 2003 Sony Corp.
+   L:SonyPVL2.Sys
+   L:Sony DVD Handycam
+   L:VarFileInfo
+*** sonypvt2.sys ***
+   !This program cannot be run in DOS mode.
+   RenameFileSub RtlAnsiStringToUnicodeString Error
+   RenameFileSub malloc Error
+   TMP-EXT-INFO
+   CAT-INF-0001
+   VTS_%02d_0.IFO
+   VTS_%02d_0.BUP
+   VTS_%02d_%d.VOB
+   VTS_%02d_0.VOB
+   DVDV-TMPVMGI
+   DVDWATCH\Event
+   sonypvt2
+   ErrorLog%04d
+   j:\udf-lib\fswrap\030819~2\tmpfswrap.c
+   \Device\Harddisk%d\Partition%d
+   HITACHI DVD-RAM GF-2000
+   HITACHI DVD-RAM GF-2050
+   UDFDEMO
+   SONYPVT2.SYS
+   IoDeleteDevice
+   IoCreateDevice
+   IoBuildDeviceIoControlRequest
+   ZwSetInformationFile
+   ZwQueryInformationFile
+   ZwQueryVolumeInformationFile
+   IoGetDeviceObjectPointer
+   IoGetConfigurationInformation
+   objfre\i386\sonypvt2.sys
+   J:\udf-lib\FSWRAP\030819~2\objfre\i386\sonypvt2.pdb
+   L:sonypvt2
+   L:UDFCachePageCount
+   L:UDFCacheFlushType
+   L:UdfVersion
+   L:UdfVersionCheck
+   L:CdromSupport
+   L:CdRom
+   L:%s\EjectInfo
+   L:EnableErrorLogging
+   L:%s\ErrorLog
+   L:\Driver\dvd1000
+   L:Failed to create the error information table.
+   L:Reading of the error information file failed.
+   L:Failed to write to error information file.
+   L:A device cache flush error occurred.
+   L:Data error occurred in reading the file entry.
+   L:Error occurred in writing to medium.
+   L:Error occurred in reading from medium.
+   L:VS_VERSION_INFO
+   L:StringFileInfo
+   L:Sony Corporation

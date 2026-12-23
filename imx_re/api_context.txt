@@ -1,0 +1,473 @@
+
+==================== ImageMix_ann.asm ====================
+  L730: ADVAPI32.dll!RegOpenKeyExA
+  L952: ADVAPI32.dll!RegOpenKeyExA
+  L1742: KERNEL32.dll!GetVersionExA
+  L2039: KERNEL32.dll!LoadLibraryA
+  L6061: KERNEL32.dll!LoadLibraryA
+  L7806: ADVAPI32.dll!RegCreateKeyExA
+  L7834: ADVAPI32.dll!RegSetValueExA
+  L20698: KERNEL32.dll!GetVersion
+  L27701: KERNEL32.dll!GetVersionExA
+  L32691: KERNEL32.dll!LoadLibraryA
+  L40389: KERNEL32.dll!GetVersion
+  L44648: KERNEL32.dll!GetVersion
+  L46441: KERNEL32.dll!LoadLibraryA
+  L53994: ADVAPI32.dll!RegSetValueExA
+  L54060: ADVAPI32.dll!RegSetValueExA
+  L54485: KERNEL32.dll!GetVersion
+  L56720: KERNEL32.dll!GetVersion
+  L56868: KERNEL32.dll!GetVersion
+  L57138: ADVAPI32.dll!RegOpenKeyExA
+  L57151: ADVAPI32.dll!RegCreateKeyExA
+  L57209: ADVAPI32.dll!RegCreateKeyExA
+
+==================== Imxinput_exe_ann.asm ====================
+  L3656: KERNEL32.dll!LoadLibraryA
+  L16763: KERNEL32.dll!LoadLibraryA
+  L16957: KERNEL32.dll!LoadLibraryA
+  L34611: KERNEL32.dll!LoadLibraryA
+  L41013: ADVAPI32.dll!RegOpenKeyExA
+  L41028: ADVAPI32.dll!RegCreateKeyExA
+  L41082: ADVAPI32.dll!RegOpenKeyExA
+  L41485: ADVAPI32.dll!RegOpenKeyExA
+  L42275: KERNEL32.dll!GetVersionExA
+  L55349: ADVAPI32.dll!RegSetValueExA
+  L55507: ADVAPI32.dll!RegSetValueExA
+  L55580: ADVAPI32.dll!RegSetValueExA
+  L55646: ADVAPI32.dll!RegSetValueExA
+  L56527: KERNEL32.dll!GetVersionExA
+  L56547: KERNEL32.dll!LoadLibraryA
+  L56646: ADVAPI32.dll!RegOpenKeyExA
+  L56663: ADVAPI32.dll!RegCreateKeyExA
+  L57309: KERNEL32.dll!LoadLibraryA
+  L57713: KERNEL32.dll!LoadLibraryA
+  L75223: KERNEL32.dll!LoadLibraryA
+  L75747: KERNEL32.dll!GetVersionExA
+  L75768: ADVAPI32.dll!RegOpenKeyExA
+  L77950: KERNEL32.dll!LoadLibraryA
+  L83733: KERNEL32.dll!LoadLibraryA
+  L83785: KERNEL32.dll!LoadLibraryA
+  L84085: KERNEL32.dll!LoadLibraryA
+  L86508: KERNEL32.dll!LoadLibraryA
+  L87369: KERNEL32.dll!LoadLibraryA
+  L87512: KERNEL32.dll!LoadLibraryA
+  L88247: KERNEL32.dll!LoadLibraryA
+  L88378: KERNEL32.dll!LoadLibraryA
+  L88620: ADVAPI32.dll!RegOpenKeyExA
+  L88635: ADVAPI32.dll!RegCreateKeyExA
+  L89007: ADVAPI32.dll!RegOpenKeyExA
+  L89315: ADVAPI32.dll!RegOpenKeyExA
+  L89330: ADVAPI32.dll!RegCreateKeyExA
+  L90325: KERNEL32.dll!LoadLibraryA
+  L98924: ADVAPI32.dll!RegOpenKeyExA
+  L100095: ADVAPI32.dll!RegOpenKeyExA
+  L100103: ADVAPI32.dll!RegSetValueExA
+  L100118: ADVAPI32.dll!RegCreateKeyExA
+  L102191: KERNEL32.dll!LoadLibraryA
+  L103266: KERNEL32.dll!LoadLibraryA
+  L113117: KERNEL32.dll!LoadLibraryA
+  L115671: KERNEL32.dll!LoadLibraryA
+  L122207: DDRAW.dll!DirectDrawCreate
+  L122222: KERNEL32.dll!LoadLibraryA
+  L122398: KERNEL32.dll!LoadLibraryA
+  L122445: KERNEL32.dll!LoadLibraryA
+  L186745: KERNEL32.dll!GetVersion
+  L193600: KERNEL32.dll!GetVersionExA
+  L200649: KERNEL32.dll!GetVersionExA
+  L207835: KERNEL32.dll!LoadLibraryA
+  L214962: KERNEL32.dll!GetVersion
+  L221610: KERNEL32.dll!GetVersion
+  L223570: KERNEL32.dll!LoadLibraryA
+  L232287: ADVAPI32.dll!RegSetValueExA
+  L232353: ADVAPI32.dll!RegSetValueExA
+  L233381: KERNEL32.dll!GetVersion
+  L234908: ADVAPI32.dll!RegOpenKeyExA
+  L234921: ADVAPI32.dll!RegCreateKeyExA
+  L234979: ADVAPI32.dll!RegCreateKeyExA
+  L235872: KERNEL32.dll!GetVersion
+  L235955: KERNEL32.dll!GetVersion
+
+==================== IMxVCDDVD_exe_ann.asm ====================
+  L1201: ADVAPI32.dll!RegOpenKeyExA
+  L1303: KERNEL32.dll!LoadLibraryA
+  L7540: KERNEL32.dll!LoadLibraryA
+  L7948: KERNEL32.dll!LoadLibraryA
+  L12390: KERNEL32.dll!LoadLibraryA
+  L42933: EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L44636: EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L45016: EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L45778: EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L46156: ADVAPI32.dll!RegSetValueExA
+  L46228: ADVAPI32.dll!RegSetValueExA
+  L46329: ADVAPI32.dll!RegSetValueExA
+  L46382: ADVAPI32.dll!RegSetValueExA
+  L50335: KERNEL32.dll!LoadLibraryA
+  L50654: ADVAPI32.dll!RegCreateKeyExA
+  L50672: ADVAPI32.dll!RegSetValueExA
+  L50734: ADVAPI32.dll!RegOpenKeyExA
+  L51262: KERNEL32.dll!LoadLibraryA
+  L52956: KERNEL32.dll!LoadLibraryA
+  L56354: KERNEL32.dll!LoadLibraryA
+  L57072: KERNEL32.dll!LoadLibraryA
+  L58992: KERNEL32.dll!LoadLibraryA
+  L60612: KERNEL32.dll!LoadLibraryA
+  L63431: ADVAPI32.dll!RegOpenKeyExA
+  L63439: ADVAPI32.dll!RegCreateKeyExA
+  L63744: ADVAPI32.dll!RegOpenKeyExA
+  L67541: KERNEL32.dll!LoadLibraryA
+  L69016: ADVAPI32.dll!RegOpenKeyExA
+  L69192: KERNEL32.dll!LoadLibraryA
+  L70322: KERNEL32.dll!LoadLibraryA
+  L125075: KERNEL32.dll!LoadLibraryA
+  L125251: KERNEL32.dll!LoadLibraryA
+  L125298: KERNEL32.dll!LoadLibraryA
+  L156365: DDRAW.dll!DirectDrawCreate
+  L170768: KERNEL32.dll!GetVersion
+  L178156: KERNEL32.dll!GetVersionExA
+  L187579: KERNEL32.dll!LoadLibraryA
+  L198954: KERNEL32.dll!GetVersion
+  L200881: KERNEL32.dll!LoadLibraryA
+  L204385: KERNEL32.dll!GetVersion
+  L206317: KERNEL32.dll!LoadLibraryA
+  L215068: ADVAPI32.dll!RegSetValueExA
+  L215743: KERNEL32.dll!GetVersion
+  L217358: KERNEL32.dll!GetVersion
+  L218135: KERNEL32.dll!GetVersion
+  L218397: ADVAPI32.dll!RegOpenKeyExA
+  L218410: ADVAPI32.dll!RegCreateKeyExA
+  L218468: ADVAPI32.dll!RegCreateKeyExA
+
+==================== ImxLay_exe_ann.asm ====================
+  L2777: KERNEL32.dll!LoadLibraryA
+  L2797: KERNEL32.dll!LoadLibraryA
+  L5212: ADVAPI32.dll!RegOpenKeyExA
+  L5264: ADVAPI32.dll!RegOpenKeyExA
+  L5818: ADVAPI32.dll!RegOpenKeyExA
+  L6258: ADVAPI32.dll!RegOpenKeyExA
+  L6276: ADVAPI32.dll!RegSetValueExA
+  L6467: ADVAPI32.dll!RegOpenKeyExA
+  L7004: ADVAPI32.dll!RegOpenKeyExA
+  L7202: ADVAPI32.dll!RegCreateKeyExA
+  L7212: ADVAPI32.dll!RegSetValueExA
+  L7290: KERNEL32.dll!LoadLibraryA
+  L7800: KERNEL32.dll!LoadLibraryA
+  L7928: KERNEL32.dll!LoadLibraryA
+  L7992: KERNEL32.dll!LoadLibraryA
+  L11841: ADVAPI32.dll!RegOpenKeyExA
+  L11892: ADVAPI32.dll!RegCreateKeyExA
+  L11902: ADVAPI32.dll!RegSetValueExA
+  L11933: ADVAPI32.dll!RegOpenKeyExA
+  L11995: ADVAPI32.dll!RegOpenKeyExA
+  L12057: ADVAPI32.dll!RegCreateKeyExA
+  L12068: ADVAPI32.dll!RegSetValueExA
+  L12101: ADVAPI32.dll!RegCreateKeyExA
+  L12112: ADVAPI32.dll!RegSetValueExA
+  L12299: ADVAPI32.dll!RegOpenKeyExA
+  L12881: KERNEL32.dll!GetVersionExA
+  L13058: ADVAPI32.dll!RegOpenKeyExA
+  L13135: ADVAPI32.dll!RegCreateKeyExA
+  L13151: ADVAPI32.dll!RegSetValueExA
+  L13209: ADVAPI32.dll!RegOpenKeyExA
+  L13313: ADVAPI32.dll!RegCreateKeyExA
+  L13337: ADVAPI32.dll!RegSetValueExA
+  L20917: KERNEL32.dll!LoadLibraryA
+  L23205: KERNEL32.dll!LoadLibraryA
+  L37719: KERNEL32.dll!LoadLibraryA
+  L37766: KERNEL32.dll!LoadLibraryA
+  L37807: KERNEL32.dll!LoadLibraryA
+  L37858: KERNEL32.dll!LoadLibraryA
+  L37907: KERNEL32.dll!LoadLibraryA
+  L37915: KERNEL32.dll!LoadLibraryA
+  L39838: KERNEL32.dll!LoadLibraryA
+  L44712: KERNEL32.dll!LoadLibraryA
+  L45101: KERNEL32.dll!GetVersionExA
+  L45123: ADVAPI32.dll!RegOpenKeyExA
+  L81433: KERNEL32.dll!LoadLibraryA
+  L89989: KERNEL32.dll!LoadLibraryA
+  L128597: KERNEL32.dll!LoadLibraryA
+  L128742: KERNEL32.dll!LoadLibraryA
+  L170668: KERNEL32.dll!GetVersion
+  L178463: KERNEL32.dll!GetVersionExA
+  L186079: KERNEL32.dll!LoadLibraryA
+  L193195: KERNEL32.dll!GetVersion
+  L199386: KERNEL32.dll!GetVersion
+  L201447: KERNEL32.dll!LoadLibraryA
+  L210382: ADVAPI32.dll!RegSetValueExA
+  L210448: ADVAPI32.dll!RegSetValueExA
+  L211725: KERNEL32.dll!GetVersion
+  L216200: ADVAPI32.dll!RegOpenKeyExA
+  L216213: ADVAPI32.dll!RegCreateKeyExA
+  L216271: ADVAPI32.dll!RegCreateKeyExA
+  L217483: KERNEL32.dll!GetVersion
+  L217566: KERNEL32.dll!GetVersion
+
+==================== PartialMovieEdit_exe_ann.asm ====================
+  L10967: KERNEL32.dll!LoadLibraryA
+  L15319: KERNEL32.dll!LoadLibraryA
+  L22621: ADVAPI32.dll!RegOpenKeyExA
+  L22654: KERNEL32.dll!LoadLibraryA
+  L29448: KERNEL32.dll!LoadLibraryA
+  L30216: KERNEL32.dll!LoadLibraryA
+  L33058: EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L48331: KERNEL32.dll!LoadLibraryA
+  L48861: KERNEL32.dll!LoadLibraryA
+  L50705: ADVAPI32.dll!RegSetValueExA
+  L50777: ADVAPI32.dll!RegSetValueExA
+  L50878: ADVAPI32.dll!RegSetValueExA
+  L50931: ADVAPI32.dll!RegSetValueExA
+  L51513: KERNEL32.dll!GetVersionExA
+  L51532: KERNEL32.dll!LoadLibraryA
+  L56371: KERNEL32.dll!LoadLibraryA
+  L56854: KERNEL32.dll!LoadLibraryA
+  L56930: KERNEL32.dll!LoadLibraryA
+  L57176: ADVAPI32.dll!RegOpenKeyExA
+  L57190: ADVAPI32.dll!RegCreateKeyExA
+  L57387: KERNEL32.dll!LoadLibraryA
+  L57754: ADVAPI32.dll!RegOpenKeyExA
+  L57861: ADVAPI32.dll!RegOpenKeyExA
+  L57869: ADVAPI32.dll!RegCreateKeyExA
+  L59201: ADVAPI32.dll!RegOpenKeyExA
+  L60447: KERNEL32.dll!LoadLibraryA
+  L61750: ADVAPI32.dll!RegOpenKeyExA
+  L62122: KERNEL32.dll!LoadLibraryA
+  L92588: KERNEL32.dll!LoadLibraryA
+  L92764: KERNEL32.dll!LoadLibraryA
+  L92811: KERNEL32.dll!LoadLibraryA
+  L123852: DDRAW.dll!DirectDrawCreate
+  L138022: KERNEL32.dll!GetVersion
+  L146689: KERNEL32.dll!GetVersionExA
+  L151166: KERNEL32.dll!GetVersionExA
+  L157360: KERNEL32.dll!LoadLibraryA
+  L164354: KERNEL32.dll!GetVersion
+  L169813: KERNEL32.dll!GetVersion
+  L171744: KERNEL32.dll!LoadLibraryA
+  L179831: ADVAPI32.dll!RegSetValueExA
+  L180440: KERNEL32.dll!GetVersion
+  L182603: KERNEL32.dll!GetVersion
+  L182751: KERNEL32.dll!GetVersion
+  L183103: ADVAPI32.dll!RegOpenKeyExA
+  L183116: ADVAPI32.dll!RegCreateKeyExA
+  L183174: ADVAPI32.dll!RegCreateKeyExA
+
+==================== DVDControl00_ann.asm ====================
+  L6051: KERNEL32.dll!LoadLibraryA  <-- ["DvdRResL.dll"]
+  L6236: KERNEL32.dll!LoadLibraryA  <-- ["ImxPsSpl.ax"]
+  L6242: "DllRegisterServer"  <-- ["ImxPsSpl.ax" | "DllRegisterServer"]
+  L6252: "DllRegisterServer"  <-- ["MPGVIDEO.AX" | "DllRegisterServer"]
+  L6262: "DllRegisterServer"  <-- ["px_ac3dec.ax" | "DllRegisterServer"]
+  L6913: KERNEL32.dll!LoadLibraryA  <-- ["DvdRResL.dll"]
+  L7148: KERNEL32.dll!LoadLibraryA  <-- ["@Y" | "PxDVDMRd.dll"]
+  L17957: ADVAPI32.dll!RegOpenKeyExA
+  L18029: ADVAPI32.dll!RegOpenKeyExA
+  L29618: KERNEL32.dll!LoadLibraryA  <-- ["sonypvi1.dll"]
+  L29742: "DdxCreateFile"  <-- ["DdxCreateFile"]
+  L29810: KERNEL32.dll!GetVersionExA
+  L30390: KERNEL32.dll!LoadLibraryA  <-- ["MsgDlg.dll"]
+  L30558: KERNEL32.dll!LoadLibraryA  <-- ["MsgDlg.dll"]
+  L31012: KERNEL32.dll!LoadLibraryA
+  L34363: ADVAPI32.dll!RegSetValueExA
+  L34447: ADVAPI32.dll!RegSetValueExA
+  L35022: KERNEL32.dll!GetVersionExA
+  L35042: KERNEL32.dll!LoadLibraryA  <-- ["KERNEL32.DLL"]
+  L35144: ADVAPI32.dll!RegOpenKeyExA
+  L35161: ADVAPI32.dll!RegCreateKeyExA
+  L38354: KERNEL32.dll!LoadLibraryA  <-- ["DVDRCTRL"]
+  L53575: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg.dll"]
+  L53751: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg_cx55.dll"]
+  L53798: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg_cx55.dll"]
+  L80564: KERNEL32.dll!GetVersion
+  L89089: KERNEL32.dll!GetVersionExA
+  L89561: KERNEL32.dll!GetVersionExA
+  L97223: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+  L103915: KERNEL32.dll!GetVersion
+  L105842: KERNEL32.dll!LoadLibraryA  <-- ["COMCTL32.DLL"]
+  L113572: ADVAPI32.dll!RegSetValueExA
+  L115898: KERNEL32.dll!GetVersion
+  L116097: KERNEL32.dll!GetVersion
+  L116257: ADVAPI32.dll!RegOpenKeyExA  <-- ["software"]
+  L116270: ADVAPI32.dll!RegCreateKeyExA
+  L116328: ADVAPI32.dll!RegCreateKeyExA
+
+==================== CdControl00_pii_ann.asm ====================
+  L87: KERNEL32.dll!LoadLibraryA  <-- ["MsgDlg.dll"]
+  L1184: "WNASPI32.DLL"  <-- ["WNASPI32.DLL"]
+  L1185: KERNEL32.dll!LoadLibraryA  <-- ["WNASPI32.DLL"]
+  L5129: KERNEL32.dll!LoadLibraryA  <-- ["ImCdResL.dll"]
+  L6059: KERNEL32.dll!LoadLibraryA  <-- ["ImCdResL.dll"]
+  L10016: KERNEL32.dll!GetVersionExA
+  L10134: ADVAPI32.dll!RegOpenKeyExA
+  L10205: ADVAPI32.dll!RegOpenKeyExA
+  L12184: ADVAPI32.dll!RegSetValueExA
+  L12227: ADVAPI32.dll!RegSetValueExA
+  L12264: ADVAPI32.dll!RegSetValueExA
+  L12294: ADVAPI32.dll!RegSetValueExA
+  L12743: ADVAPI32.dll!RegOpenKeyExA
+  L12760: ADVAPI32.dll!RegCreateKeyExA
+  L18075: KERNEL32.dll!LoadLibraryA
+  L28443: KERNEL32.dll!GetVersion
+  L34768: KERNEL32.dll!GetVersionExA
+  L39720: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+  L47077: KERNEL32.dll!GetVersion
+  L48912: KERNEL32.dll!LoadLibraryA  <-- ["COMCTL32.DLL"]
+  L55723: ADVAPI32.dll!RegSetValueExA
+  L58134: KERNEL32.dll!GetVersion
+  L58361: KERNEL32.dll!GetVersion
+  L58523: ADVAPI32.dll!RegOpenKeyExA  <-- ["software"]
+  L58536: ADVAPI32.dll!RegCreateKeyExA
+  L58594: ADVAPI32.dll!RegCreateKeyExA
+
+==================== FileControl00_pii_ann.asm ====================
+  L87: KERNEL32.dll!LoadLibraryA  <-- ["MsgDlg.dll"]
+  L7456: KERNEL32.dll!LoadLibraryA  <-- ["mpeg1VariousEncoder_Decoder.dll"]
+  L7817: KERNEL32.dll!LoadLibraryA  <-- ["mpeg1VariousEncoder_Decoder.dll"]
+  L16690: ADVAPI32.dll!RegSetValueExA
+  L16771: ADVAPI32.dll!RegSetValueExA
+  L16808: ADVAPI32.dll!RegSetValueExA
+  L17676: ADVAPI32.dll!RegOpenKeyExA
+  L17693: ADVAPI32.dll!RegCreateKeyExA
+  L20202: KERNEL32.dll!LoadLibraryA  <-- ["Exif.dll"]
+  L20884: KERNEL32.dll!LoadLibraryA  <-- ["ImFileResL.dll"]
+  L21851: KERNEL32.dll!LoadLibraryA  <-- ["ImFileResL.dll"]
+  L27995: ADVAPI32.dll!RegOpenKeyExA
+  L28069: ADVAPI32.dll!RegOpenKeyExA
+  L28147: ADVAPI32.dll!RegOpenKeyExA
+  L28368: ADVAPI32.dll!RegOpenKeyExA
+  L35494: KERNEL32.dll!LoadLibraryA
+  L43386: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg.dll"]
+  L43562: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg_cx55.dll"]
+  L43609: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg_cx55.dll"]
+  L92790: DDRAW.dll!DirectDrawCreate
+  L95916: KERNEL32.dll!GetVersion
+  L106247: KERNEL32.dll!GetVersionExA
+  L107320: KERNEL32.dll!GetVersionExA
+  L115154: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+  L122262: KERNEL32.dll!GetVersion
+  L124168: KERNEL32.dll!LoadLibraryA  <-- ["COMCTL32.DLL"]
+  L131765: ADVAPI32.dll!RegSetValueExA
+  L134494: KERNEL32.dll!GetVersion
+  L134721: KERNEL32.dll!GetVersion
+  L134913: ADVAPI32.dll!RegOpenKeyExA  <-- ["software"]
+  L134926: ADVAPI32.dll!RegCreateKeyExA
+  L134984: ADVAPI32.dll!RegCreateKeyExA
+
+==================== MicControl00_pii_ann.asm ====================
+  L87: KERNEL32.dll!LoadLibraryA  <-- ["MsgDlg.dll"]
+  L4535: ADVAPI32.dll!RegSetValueExA
+  L4578: ADVAPI32.dll!RegSetValueExA
+  L5151: ADVAPI32.dll!RegOpenKeyExA
+  L5168: ADVAPI32.dll!RegCreateKeyExA
+  L6916: KERNEL32.dll!LoadLibraryA  <-- ["Exif.dll"]
+  L9542: KERNEL32.dll!LoadLibraryA  <-- ["ImMicResL.dll"]
+  L10381: KERNEL32.dll!LoadLibraryA  <-- ["ImMicResL.dll"]
+  L13804: ADVAPI32.dll!RegOpenKeyExA
+  L14736: KERNEL32.dll!LoadLibraryA
+  L22298: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg.dll"]
+  L22474: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg_cx55.dll"]
+  L22521: KERNEL32.dll!LoadLibraryA  <-- ["pixejpg_cx55.dll"]
+  L70124: KERNEL32.dll!GetVersion
+  L78518: KERNEL32.dll!GetVersionExA
+  L86601: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+  L93960: KERNEL32.dll!GetVersion
+  L95757: KERNEL32.dll!LoadLibraryA  <-- ["COMCTL32.DLL"]
+  L102517: ADVAPI32.dll!RegSetValueExA
+  L104598: KERNEL32.dll!GetVersion
+  L104827: KERNEL32.dll!GetVersion
+  L104989: ADVAPI32.dll!RegOpenKeyExA  <-- ["software"]
+  L105002: ADVAPI32.dll!RegCreateKeyExA
+  L105060: ADVAPI32.dll!RegCreateKeyExA
+
+==================== PxDVDMRd_ann.asm ====================
+  L3690: KERNEL32.dll!GetVersionExA
+  L3700: KERNEL32.dll!LoadLibraryA  <-- ["sonypvi2.dll"]
+  L3704: KERNEL32.dll!LoadLibraryA  <-- ["sonypvi2.dll" | "sonypvi1.dll" | "DdxCreateFile"]
+  L3705: "DdxCreateFile"  <-- ["sonypvi2.dll" | "sonypvi1.dll" | "DdxCreateFile"]
+  L7370: KERNEL32.dll!LoadLibraryA  <-- ["PxScalingFilter.dll"]
+  L7508: KERNEL32.dll!LoadLibraryA  <-- ["px_mpegvd.dll"]
+  L7839: KERNEL32.dll!LoadLibraryA
+  L8465: KERNEL32.dll!LoadLibraryA
+  L31648: KERNEL32.dll!GetVersion
+  L32840: KERNEL32.dll!GetVersionExA
+  L41262: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+
+==================== DVDRCTRL_ann.asm ====================
+  L1729: KERNEL32.dll!GetVersionExA
+  L1734: KERNEL32.dll!LoadLibraryA  <-- ["sonypvi2.dll"]
+  L1742: KERNEL32.dll!LoadLibraryA  <-- ["sonypvi1.dll"]
+  L6638: KERNEL32.dll!GetVersionExA
+  L6647: KERNEL32.dll!LoadLibraryA  <-- ["PxNT2KCL.dll" | "PxWn9xCL.dll"]
+  L11722: KERNEL32.dll!GetVersion
+  L17709: KERNEL32.dll!GetVersionExA
+
+==================== PxNT2KCL_ann.asm ====================
+  L1964: KERNEL32.dll!GetVersion
+  L5100: KERNEL32.dll!GetVersionExA
+  L9396: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+  L14500: KERNEL32.dll!GetVersion
+  L15945: KERNEL32.dll!LoadLibraryA  <-- ["COMCTL32.DLL"]
+  L17540: ADVAPI32.dll!RegSetValueExA
+  L19156: KERNEL32.dll!GetVersion
+  L19267: ADVAPI32.dll!RegOpenKeyExA  <-- ["software"]
+  L19280: ADVAPI32.dll!RegCreateKeyExA
+  L19338: ADVAPI32.dll!RegCreateKeyExA
+  L19666: KERNEL32.dll!GetVersion
+
+==================== VroToMpeg_dll_ann.asm ====================
+  L62195: ADVAPI32.DLL!RegOpenKeyExA
+  L62233: KERNEL32.DLL!GetVersion
+  L62234: KERNEL32.DLL!GetVersionExA
+  L62247: KERNEL32.DLL!LoadLibraryA
+  L62248: KERNEL32.DLL!LoadLibraryExA
+
+==================== DVDDataC_dll_ann.asm ====================
+  L68093: ADVAPI32.DLL!RegOpenKeyExA
+  L68129: KERNEL32.DLL!GetVersion
+  L68130: KERNEL32.DLL!GetVersionExA
+  L68143: KERNEL32.DLL!LoadLibraryA
+  L68144: KERNEL32.DLL!LoadLibraryExA
+
+==================== dvdcdlib_dll_ann.asm ====================
+  L38821: KERNEL32.dll!GetVersion
+  L43211: KERNEL32.dll!GetVersionExA
+  L47592: KERNEL32.dll!LoadLibraryA  <-- ["user32.dll"]
+
+==================== APENGINE_dll_ann.asm ====================
+  L13311: KERNEL32.dll!GetVersionExA
+  L13447: ADVAPI32.dll!RegOpenKeyExA  <-- ["Enum\C98PNP"]
+  L16720: KERNEL32.dll!GetVersionExA
+  L16743: KERNEL32.dll!LoadLibraryA  <-- ["kernel32.dll"]
+  L17045: KERNEL32.dll!CreateFileA  <-- ["\\.\vwin32"]
+  L17425: KERNEL32.dll!GetVersionExA
+  L18688: KERNEL32.dll!LoadLibraryA  <-- ["kernel32.dll"]
+  L18756: KERNEL32.dll!GetVersionExA
+  L18761: KERNEL32.dll!LoadLibraryA  <-- ["sage.dll"]
+  L18827: ADVAPI32.dll!OpenSCManagerA
+  L18930: KERNEL32.dll!CreateFileA  <-- ["\\.\APLIXCDD"]
+  L18983: KERNEL32.dll!CreateFileA  <-- ["\\.\APXUDF"]
+  L19026: KERNEL32.dll!CreateFileA  <-- ["\\.\APXHLP"]
+  L19167: ADVAPI32.dll!RegOpenKeyExA  <-- ["Software\Aplix\WinCDR\CDWriter"]
+  L19271: ADVAPI32.dll!RegOpenKeyExA
+  L19317: ADVAPI32.dll!RegOpenKeyExA
+  L19474: ADVAPI32.dll!RegOpenKeyExA
+  L19520: ADVAPI32.dll!RegOpenKeyExA
+  L20453: KERNEL32.dll!CreateFileA  <-- ["\\.\CDRFS"]
+  L22518: ADVAPI32.dll!RegOpenKeyExA
+  L22570: ADVAPI32.dll!RegOpenKeyExA
+  L22594: ADVAPI32.dll!RegOpenKeyExA
+  L22632: KERNEL32.dll!LoadLibraryA
+  L24321: ADVAPI32.dll!RegOpenKeyExA  <-- ["SYSTEM\DISK"]
+  L24483: ADVAPI32.dll!RegOpenKeyExA  <-- ["Software\Aplix\WinCDR\CDWriter"]
+  L24721: ADVAPI32.dll!RegOpenKeyExA
+  L24887: ADVAPI32.dll!RegOpenKeyExA
+  L25476: ADVAPI32.dll!RegOpenKeyExA  <-- ["System\CurrentControlSet\Services\cdrom\enum"]
+  L25487: ADVAPI32.dll!RegOpenKeyExA  <-- ["System\MountedDevices"]
+  L26044: ADVAPI32.dll!RegOpenKeyExA  <-- ["System\CurrentControlSet\Services\dvdram\enum"]
+  L26236: ADVAPI32.dll!RegOpenKeyExA
+  L26509: ADVAPI32.dll!RegOpenKeyExA
+  L26638: ADVAPI32.dll!RegOpenKeyExA  <-- ["Enum\SCSI"]
+  L26676: ADVAPI32.dll!RegOpenKeyExA
+  L26714: ADVAPI32.dll!RegOpenKeyExA
+  L29157: ADVAPI32.dll!RegOpenKeyExA  <-- ["Software\Aplix\WinCDR\CDWriter"]
+  L31142: KERNEL32.dll!CreateFileA  <-- ["\\.\CDRFS"]
+  L52286: KERNEL32.dll!LoadLibraryA  <-- ["APDECWMA.DLL"]
+  L97050: ADVAPI32.dll!RegOpenKeyExA  <-- ["Software\Aplix\WinCDR\CDWriter"]

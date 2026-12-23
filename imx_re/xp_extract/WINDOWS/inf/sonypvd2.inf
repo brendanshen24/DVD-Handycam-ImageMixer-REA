@@ -1,0 +1,60 @@
+;
+; Sony DVD Handycam setup INF file ver 01-00-00-00
+;
+;
+; Copyright 2003 Sony Corp.
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=CDROM
+ClassGuid={4D36E965-E325-11CE-BFC1-08002BE10318}
+Provider=%Sony%
+CatalogFile=sonypvd2.cat
+DriverVer=05/17/2003,01.00.00.00
+
+[autorun_addreg]
+HKLM,"System\CurrentControlSet\Services\sonypvd2","AutoRun",0x00010003,1
+
+[SourceDisksNames]
+1=%DisksNames%,,,
+
+[SourceDisksFiles]
+sonypvd2.sys=1
+
+;[disk_copyfiles]
+;sonypvd2.sys
+
+[DestinationDirs]
+DefaultDestDir   = 12
+
+[Manufacturer]
+%Sony%=Sony
+
+[Sony]
+%Sony_array.DeviceDesc% = disk_install, USBSTOR\CdromSONY____DDX-A1000_______
+%Sony_array.DeviceDesc% = disk_install, USBSTOR\CdromSONY____DDX-A1010_______
+
+
+[disk_install.NT]
+;CopyFiles=disk_copyfiles
+
+[disk_install.NT.Services]
+AddService=sonypvd2,2,disk_ServiceInstallSection
+
+[disk_ServiceInstallSection]
+;DisplayName=%disk_ServiceDesc%
+ServiceType=1
+StartType=1
+ErrorControl=1
+ServiceBinary = %12%\sonypvd2.sys
+AddReg=autorun_addreg
+
+
+[Strings]
+Sony = "Sony Corporation"
+
+;disk_ServiceDesc = "Sony DVD Handycam"
+
+Sony_array.DeviceDesc = "Sony DVD Handycam"
+
+DisksNames="Sony DVD Handycam Installation Disk"

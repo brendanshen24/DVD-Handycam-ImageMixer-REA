@@ -1,0 +1,15 @@
+﻿sonypvd2.sys | impEv= | expEv= (exp=0) | dlls=
+sonypvt2.sys | impEv= | expEv= (exp=0) | dlls=
+sonypvf2.sys | impEv= | expEv= (exp=0) | dlls=
+sonypvl2.sys | impEv= | expEv= (exp=0) | dlls=
+SonyPVC2.dll | impEv= | expEv= (exp=0) | dlls=
+Imxinput.exe | impEv= | expEv= (exp=0) | dlls=
+IMxVCDDVD.exe | impEv= | expEv= (exp=0) | dlls=
+ImxLay.exe | impEv= | expEv= (exp=0) | dlls=
+PartialMovieEdit.exe | impEv= | expEv= (exp=0) | dlls=
+CdControl00.pii | impEv= | expEv= (exp=0) | dlls=
+FileControl00.pii | impEv= | expEv= (exp=0) | dlls=
+MicControl00.pii | impEv= | expEv= (exp=0) | dlls=
+DVDDataC.dll | impEv= | expEv= (exp=0) | dlls=
+dvdcdlib.dll | impEv= | expEv= (exp=0) | dlls=
+APENGINE.dll | impEv= | expEv= (exp=0) | dlls=

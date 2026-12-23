@@ -1,0 +1,1593 @@
+=== APENGINE_dll_ann.asm (192 hits) ===
+  L583: 100016ED: FF 15 48 51 0A 10  call        dword ptr ds:[100A5148h]    ; KERNEL32.dll!GetSystemTimeAsFileTime
+  L586: 100016FA: FF 15 48 51 0A 10  call        dword ptr ds:[100A5148h]    ; KERNEL32.dll!GetSystemTimeAsFileTime
+  L843: 10001A1F: A1 84 D0 0A 10     mov         eax,dword ptr ds:[100AD084h]    ; "wnaspi32.dll"
+  L2410: ; === EXPORT: ApeIsoCreateFileName ===
+  L13311: 1000B0B1: FF 15 40 51 0A 10  call        dword ptr ds:[100A5140h]    ; KERNEL32.dll!GetVersionExA
+  L13447: 1000B2D1: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L14407: 1000BD23: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L14735: 1000C0FE: FF 15 60 51 0A 10  call        dword ptr ds:[100A5160h]    ; KERNEL32.dll!lstrcatA
+  L15421: 1000C7B9: A1 6C 51 0A 10     mov         eax,dword ptr ds:[100A516Ch]    ; MSVCRT.dll!_timezone
+  L16720: 1000D74A: FF 15 40 51 0A 10  call        dword ptr ds:[100A5140h]    ; KERNEL32.dll!GetVersionExA
+  L16743: 1000D7B7: FF 15 EC 50 0A 10  call        dword ptr ds:[100A50ECh]    ; KERNEL32.dll!LoadLibraryA
+  L17045: 1000DBA6: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L17086: 1000DC3D: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L17148: 1000DD01: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L17325: 1000DF6C: 68 18 00 09 00     push        90018h
+  L17328: 1000DF75: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L17342: 1000DF91: 68 1C 00 09 00     push        9001Ch
+  L17345: 1000DF9A: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L17362: 1000DFBF: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L17380: 1000DFE6: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L17425: 1000E074: FF 15 40 51 0A 10  call        dword ptr ds:[100A5140h]    ; KERNEL32.dll!GetVersionExA
+  L18641: 1000ED54: FF 15 C8 50 0A 10  call        dword ptr ds:[100A50C8h]    ; KERNEL32.dll!CreateFileMappingA
+  L18688: 1000EDD1: FF 15 EC 50 0A 10  call        dword ptr ds:[100A50ECh]    ; KERNEL32.dll!LoadLibraryA
+  L18756: 1000EE9F: FF 15 40 51 0A 10  call        dword ptr ds:[100A5140h]    ; KERNEL32.dll!GetVersionExA
+  L18761: 1000EEB7: FF 15 EC 50 0A 10  call        dword ptr ds:[100A50ECh]    ; KERNEL32.dll!LoadLibraryA
+  L18827: 1000EFB6: FF 15 18 50 0A 10  call        dword ptr ds:[100A5018h]    ; ADVAPI32.dll!OpenSCManagerA
+  L18930: 1000F105: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L18956: 1000F14D: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L18962: 1000F160: FF 15 84 50 0A 10  call        dword ptr ds:[100A5084h]    ; KERNEL32.dll!GetLastError
+  L18966: 1000F16D: FF 15 70 50 0A 10  call        dword ptr ds:[100A5070h]    ; KERNEL32.dll!CloseHandle
+  L18983: 1000F19B: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L19004: 1000F1CC: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L19026: 1000F20B: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L19048: 1000F243: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L19084: 1000F2A9: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L19096: 1000F2CE: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L19117: 1000F2FF: FF 15 F0 50 0A 10  call        dword ptr ds:[100A50F0h]    ; KERNEL32.dll!DeviceIoControl
+  L19167: 1000F38B: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19188: 1000F3D1: FF 15 1C 50 0A 10  call        dword ptr ds:[100A501Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L19214: 1000F424: FF 15 1C 50 0A 10  call        dword ptr ds:[100A501Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L19240: 1000F477: FF 15 1C 50 0A 10  call        dword ptr ds:[100A501Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L19271: 1000F4CE: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19317: 1000F58A: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19335: 1000F5CF: FF 15 1C 50 0A 10  call        dword ptr ds:[100A501Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L19474: 1000F7A4: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19520: 1000F860: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19538: 1000F8A5: FF 15 1C 50 0A 10  call        dword ptr ds:[100A501Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L20453: 10010347: FF 15 44 51 0A 10  call        dword ptr ds:[100A5144h]    ; KERNEL32.dll!CreateFileA
+  L21409: 10010E0E: 68 00 48 2D 00     push        2D4800h
+  L21466: 10010EAC: 68 00 48 2D 00     push        2D4800h
+  L22055: 10011602: 68 E4 D5 0A 10     push        100AD5E4h    ; "USBSTOR"
+  L22069: 10011639: 68 EC D5 0A 10     push        100AD5ECh    ; "SBP2"
+  L22120: 100116EC: 68 F4 D5 0A 10     push        100AD5F4h    ; "ESDI_506"
+  L22518: 10011C59: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L22540: 10011CB1: FF 15 1C 50 0A 10  call        dword ptr ds:[100A501Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L22570: 10011D28: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L22594: 10011D87: FF 15 04 50 0A 10  call        dword ptr ds:[100A5004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L22632: 10011DF2: FF 15 EC 50 0A 10  call        dword ptr ds:[100A50ECh]    ; KERNEL32.dll!LoadLibraryA
+  L22637: 10011E0A: 68 50 D8 0A 10     push        100AD850h    ; "GetASPI32SupportInfo"
+  L22640: 10011E16: FF 15 FC 50 0A 10  call        dword ptr ds:[100A50FCh]    ; KERNEL32.dll!GetProcAddress
+  L22670: 10011E85: 68 68 D8 0A 10     push        100AD868h    ; "SendASPI32Command"
+  L24750: 1001394C: FF 15 10 50 0A 10  call        dword ptr ds:[100A5010h]    ; ADVAPI32.dll!RegQueryInfoKeyA
+  L25077: 10013DA8: C7 45 A4 B0 D9 0A  mov         dword ptr [ebp-5Ch],100AD9B0h    ; "NAKAMICHMJ-5.16         1.03 -- inquiry string"
+  L26811: 10015516: 68 7C DC 0A 10     push        100ADC7Ch    ; "SCSILUN"
+  L27872: 10016149: 68 4C D4 0B 10     push        100BD44Ch    ; L"Info"
+  L27885: 10016163: A1 00 D2 0B 10     mov         eax,dword ptr ds:[100BD200h]    ; L"eVersion"
+  L27975: 10016299: C7 05 08 D2 0B 10  mov         dword ptr ds:[100BD208h],1    ; L"sion"
+  L28206: 10016563: A1 04 D2 0B 10     mov         eax,dword ptr ds:[100BD204h]    ; L"ersion"
+  L28438: 100167D0: 68 C0 DC 0A 10     push        100ADCC0h    ; "%02x "
+  L28441: 100167D9: FF 15 2C 52 0A 10  call        dword ptr ds:[100A522Ch]    ; MSVCRT.dll!sprintf
+  L28448: 100167F0: 68 C8 DC 0A 10     push        100ADCC8h    ; " :  "
+  L28510: 100168A5: FF 15 C4 51 0A 10  call        dword ptr ds:[100A51C4h]    ; MSVCRT.dll!_vsnprintf
+  L28545: 100168FB: FF 15 B8 50 0A 10  call        dword ptr ds:[100A50B8h]    ; KERNEL32.dll!VirtualAlloc
+  L28568: 10016935: FF 15 C0 50 0A 10  call        dword ptr ds:[100A50C0h]    ; KERNEL32.dll!VirtualFree
+  L28749: 10016B25: FF 15 AC 50 0A 10  call        dword ptr ds:[100A50ACh]    ; KERNEL32.dll!WaitForSingleObject
+  L28766: 10016B5A: FF 15 B0 50 0A 10  call        dword ptr ds:[100A50B0h]    ; KERNEL32.dll!ResetEvent
+  L28846: 10016C68: FF 15 50 51 0A 10  call        dword ptr ds:[100A5150h]    ; KERNEL32.dll!GetTickCount
+  L30193: 10017B30: 68 18 00 09 00     push        90018h
+  L30214: 10017B71: 68 1C 00 09 00     push        9001Ch
+  L30496: 10017EFE: 68 1C 00 09 00     push        9001Ch
+  L31093: 100186DE: C7 05 50 D5 0B 10  mov         dword ptr ds:[100BD550h],4D014h
+  L31118: 1001873B: C7 05 50 D5 0B 10  mov         dword ptr ds:[100BD550h],4D014h
+  L42697: 1002165F: 68 DC DF 0A 10     push        100ADFDCh    ; "AUDIO_TS"
+  L49807: 10027669: 68 60 E1 0A 10     push        100AE160h    ; "CD001"
+  L61880: 10030BF2: 68 E0 EA 0A 10     push        100AEAE0h    ; "%cHBA#%d : %s#%d : LUN#%d : %-8.8s %-16.16s %s"
+  L62678: 100316BA: 68 98 EE 0A 10     push        100AEE98h    ; "      "
+  L62693: 100316EA: 68 A0 EE 0A 10     push        100AEEA0h    ; "  "
+  L151396: ; === EXPORT: CRC16 ===
+  L151670: ; === EXPORT: SCSI16 ===
+  L171262: 100846B7: 68 00 16 0B 10     push        100B1600h    ; "TRACK%02d"
+  L171280: 100846FE: 68 0C 16 0B 10     push        100B160Ch    ; ".$$I"
+  L171563: 10084ADB: 68 14 16 0B 10     push        100B1614h    ; "From CD"
+  L173668: 1008615B: 68 28 16 0B 10     push        100B1628h    ; "Evaluate default speed"
+  L173918: 10086475: 68 40 16 0B 10     push        100B1640h    ; "cdtext.txt"
+  L173929: 100864A2: 68 58 16 0B 10     push        100B1658h    ; "en"
+  L173950: 100864EF: 68 68 16 0B 10     push        100B1668h    ; "ja"
+  L174814: 1008708C: 68 90 16 0B 10     push        100B1690h    ; "cdtext.img"
+  L189251: 10092616: 68 6C 19 0B 10     push        100B196Ch    ; "RIFF"
+  L212025: 100A427C: 8B 0D 68 51 0A 10  mov         ecx,dword ptr ds:[100A5168h]    ; MSVCRT.dll!_adjust_fdiv
+=== BMPCapture_ax_ann.asm (15 hits) ===
+  L626: ; === EXPORT: DllRegisterServer ===
+  L1032: 1D1C18E1: FF 15 3C 70 1C 1D  call        dword ptr ds:[1D1C703Ch]    ; KERNEL32.dll!GetVersionExA
+  L1055: 1D1C1933: FF 15 80 70 1C 1D  call        dword ptr ds:[1D1C7080h]    ; ole32.dll!CoCreateInstance
+  L1072: 1D1C1962: FF 15 80 70 1C 1D  call        dword ptr ds:[1D1C7080h]    ; ole32.dll!CoCreateInstance
+  L1894: 1D1C2118: FF 15 80 70 1C 1D  call        dword ptr ds:[1D1C7080h]    ; ole32.dll!CoCreateInstance
+  L1936: 1D1C2189: FF 15 80 70 1C 1D  call        dword ptr ds:[1D1C7080h]    ; ole32.dll!CoCreateInstance
+  L3616: 1D1C3163: FF 15 2C 70 1C 1D  call        dword ptr ds:[1D1C702Ch]    ; KERNEL32.dll!LeaveCriticalSection
+  L5414: 1D1C4162: 8B 3D 28 70 1C 1D  mov         edi,dword ptr ds:[1D1C7028h]    ; KERNEL32.dll!InitializeCriticalSection
+  L7150: 1D1C5165: FF 15 38 70 1C 1D  call        dword ptr ds:[1D1C7038h]    ; KERNEL32.dll!InterlockedDecrement
+  L7627: 1D1C554E: FF 15 00 70 1C 1D  call        dword ptr ds:[1D1C7000h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L7676: 1D1C55CC: FF 15 10 70 1C 1D  call        dword ptr ds:[1D1C7010h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L7704: 1D1C561C: 8B 1D 04 70 1C 1D  mov         ebx,dword ptr ds:[1D1C7004h]    ; ADVAPI32.dll!RegCreateKeyA
+  L7722: 1D1C5652: 8B 2D 08 70 1C 1D  mov         ebp,dword ptr ds:[1D1C7008h]    ; ADVAPI32.dll!RegSetValueA
+  L7822: 1D1C5756: FF 15 0C 70 1C 1D  call        dword ptr ds:[1D1C700Ch]    ; ADVAPI32.dll!RegSetValueExA
+  L8041: 1D1C599D: 8B 3D 80 70 1C 1D  mov         edi,dword ptr ds:[1D1C7080h]    ; ole32.dll!CoCreateInstance
+=== CdControl00_pii_ann.asm (107 hits) ===
+  L87: 10001007: FF 15 8C 92 02 10  call        dword ptr ds:[1002928Ch]    ; KERNEL32.dll!LoadLibraryA
+  L197: 10001161: FF 15 94 92 02 10  call        dword ptr ds:[10029294h]    ; KERNEL32.dll!FreeLibrary
+  L668: 1000162C: FF 15 64 94 02 10  call        dword ptr ds:[10029464h]    ; USER32.dll!GetClientRect
+  L1184: 10001C14: 68 14 21 03 10     push        10032114h    ; "WNASPI32.DLL"
+  L1185: 10001C19: FF 15 8C 92 02 10  call        dword ptr ds:[1002928Ch]    ; KERNEL32.dll!LoadLibraryA
+  L1195: 10001C34: 68 FC 20 03 10     push        100320FCh    ; "GetASPI32SupportInfo"
+  L1198: 10001C3C: 68 E8 20 03 10     push        100320E8h    ; "SendASPI32Command"
+  L3992: 10003801: FF 15 58 92 02 10  call        dword ptr ds:[10029258h]    ; KERNEL32.dll!CreateFileA
+  L4012: 1000383A: 8B 1D 5C 92 02 10  mov         ebx,dword ptr ds:[1002925Ch]    ; KERNEL32.dll!DeviceIoControl
+  L4053: 100038BF: 68 04 D0 04 00     push        4D004h
+  L4092: 10003952: 68 04 D0 04 00     push        4D004h
+  L4113: 100039AE: FF 15 5C 92 02 10  call        dword ptr ds:[1002925Ch]    ; KERNEL32.dll!DeviceIoControl
+  L4377: 10003CC8: 68 14 D0 04 00     push        4D014h
+  L4393: 10003D0B: FF 15 5C 92 02 10  call        dword ptr ds:[1002925Ch]    ; KERNEL32.dll!DeviceIoControl
+  L5129: 100043E1: FF 15 8C 92 02 10  call        dword ptr ds:[1002928Ch]    ; KERNEL32.dll!LoadLibraryA
+  L6059: 10004C4F: FF 15 8C 92 02 10  call        dword ptr ds:[1002928Ch]    ; KERNEL32.dll!LoadLibraryA
+  L7826: 1000616E: 68 60 21 03 10     push        10032160h    ; "0001.wav"
+  L7965: 10006358: 68 60 21 03 10     push        10032160h    ; "0001.wav"
+  L8289: 10006716: 68 70 21 03 10     push        10032170h    ; "%02d"
+  L10016: 10007964: FF 15 38 92 02 10  call        dword ptr ds:[10029238h]    ; KERNEL32.dll!GetVersionExA
+  L10134: 10007A96: FF 15 0C 90 02 10  call        dword ptr ds:[1002900Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L10205: 10007B82: FF 15 0C 90 02 10  call        dword ptr ds:[1002900Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L12170: 100090D9: FF 15 04 90 02 10  call        dword ptr ds:[10029004h]    ; ADVAPI32.dll!RegQueryValueExA
+  L12184: 100090F8: FF 15 00 90 02 10  call        dword ptr ds:[10029000h]    ; ADVAPI32.dll!RegSetValueExA
+  L12227: 10009152: FF 15 00 90 02 10  call        dword ptr ds:[10029000h]    ; ADVAPI32.dll!RegSetValueExA
+  L12255: 10009191: FF 15 04 90 02 10  call        dword ptr ds:[10029004h]    ; ADVAPI32.dll!RegQueryValueExA
+  L12264: 100091A4: FF 15 00 90 02 10  call        dword ptr ds:[10029000h]    ; ADVAPI32.dll!RegSetValueExA
+  L12294: 100091D5: FF 15 00 90 02 10  call        dword ptr ds:[10029000h]    ; ADVAPI32.dll!RegSetValueExA
+  L12743: 10009768: FF 15 0C 90 02 10  call        dword ptr ds:[1002900Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L12760: 10009796: FF 15 10 90 02 10  call        dword ptr ds:[10029010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L13298: 10009C89: FF 15 58 92 02 10  call        dword ptr ds:[10029258h]    ; KERNEL32.dll!CreateFileA
+  L13822: 1000A163: FF 15 90 94 02 10  call        dword ptr ds:[10029490h]    ; WINMM.dll!waveOutOpen
+  L16793: 1000C162: FF 15 2C 90 02 10  call        dword ptr ds:[1002902Ch]    ; GDI32.dll!GetTextCharset
+  L18075: 1000CE6D: FF 15 8C 92 02 10  call        dword ptr ds:[1002928Ch]    ; KERNEL32.dll!LoadLibraryA
+  L19889: 1000E16E: FF 15 1C 94 02 10  call        dword ptr ds:[1002941Ch]    ; USER32.dll!SetRect
+  L22063: 1000F916: FF 15 FC 93 02 10  call        dword ptr ds:[100293FCh]    ; USER32.dll!PtInRect
+  L28443: 10013BB6: FF 15 C8 90 02 10  call        dword ptr ds:[100290C8h]    ; KERNEL32.dll!GetVersion
+  L32098: 1001600B: FF 15 C4 90 02 10  call        dword ptr ds:[100290C4h]    ; KERNEL32.dll!GetCurrentThreadId
+  L32113: 10016030: FF 15 FC 90 02 10  call        dword ptr ds:[100290FCh]    ; KERNEL32.dll!TlsFree
+  L32125: 10016053: FF 15 24 92 02 10  call        dword ptr ds:[10029224h]    ; KERNEL32.dll!GetLastError
+  L32128: 10016061: FF 15 0C 91 02 10  call        dword ptr ds:[1002910Ch]    ; KERNEL32.dll!TlsGetValue
+  L32142: 10016085: FF 15 04 91 02 10  call        dword ptr ds:[10029104h]    ; KERNEL32.dll!TlsSetValue
+  L32148: 10016096: FF 15 C4 90 02 10  call        dword ptr ds:[100290C4h]    ; KERNEL32.dll!GetCurrentThreadId
+  L32156: 100160AD: FF 15 E0 91 02 10  call        dword ptr ds:[100291E0h]    ; KERNEL32.dll!SetLastError
+  L32169: 100160D0: FF 15 0C 91 02 10  call        dword ptr ds:[1002910Ch]    ; KERNEL32.dll!TlsGetValue
+  L32220: 10016150: FF 15 04 91 02 10  call        dword ptr ds:[10029104h]    ; KERNEL32.dll!TlsSetValue
+  L32379: 10016307: FF 15 48 91 02 10  call        dword ptr ds:[10029148h]    ; KERNEL32.dll!HeapAlloc
+  L32412: 1001635E: FF 15 5C 91 02 10  call        dword ptr ds:[1002915Ch]    ; KERNEL32.dll!HeapReAlloc
+  L32505: 1001646F: FF 15 48 91 02 10  call        dword ptr ds:[10029148h]    ; KERNEL32.dll!HeapAlloc
+  L32529: 100164B0: FF 15 5C 91 02 10  call        dword ptr ds:[1002915Ch]    ; KERNEL32.dll!HeapReAlloc
+  L32564: 10016510: FF 15 5C 91 02 10  call        dword ptr ds:[1002915Ch]    ; KERNEL32.dll!HeapReAlloc
+  L32584: 1001653F: 8B 35 88 92 02 10  mov         esi,dword ptr ds:[10029288h]    ; KERNEL32.dll!InitializeCriticalSection
+  L32597: 10016569: 8B 3D 78 92 02 10  mov         edi,dword ptr ds:[10029278h]    ; KERNEL32.dll!DeleteCriticalSection
+  L32654: 10016610: FF 15 88 92 02 10  call        dword ptr ds:[10029288h]    ; KERNEL32.dll!InitializeCriticalSection
+  L32664: 1001662B: FF 15 68 92 02 10  call        dword ptr ds:[10029268h]    ; KERNEL32.dll!EnterCriticalSection
+  L32673: 10016641: FF 15 60 92 02 10  call        dword ptr ds:[10029260h]    ; KERNEL32.dll!LeaveCriticalSection
+  L32702: 1001668B: FF 15 68 91 02 10  call        dword ptr ds:[10029168h]    ; KERNEL32.dll!LCMapStringW
+  L32713: 100166A7: FF 15 64 91 02 10  call        dword ptr ds:[10029164h]    ; KERNEL32.dll!LCMapStringA
+  L32735: 100166F0: FF 15 64 91 02 10  call        dword ptr ds:[10029164h]    ; KERNEL32.dll!LCMapStringA
+  L32754: 10016728: FF 15 D0 91 02 10  call        dword ptr ds:[100291D0h]    ; KERNEL32.dll!MultiByteToWideChar
+  L32867: 10016856: FF 15 C8 91 02 10  call        dword ptr ds:[100291C8h]    ; KERNEL32.dll!WideCharToMultiByte
+  L33067: 10016A33: FF 15 70 91 02 10  call        dword ptr ds:[10029170h]    ; KERNEL32.dll!GetStringTypeW
+  L33078: 10016A4D: FF 15 6C 91 02 10  call        dword ptr ds:[1002916Ch]    ; KERNEL32.dll!GetStringTypeA
+  L33256: 10016C14: 68 6C C1 02 10     push        1002C16Ch    ; "KERNEL32"
+  L33257: 10016C19: FF 15 E8 91 02 10  call        dword ptr ds:[100291E8h]    ; KERNEL32.dll!GetModuleHandleA
+  L33260: 10016C23: 68 50 C1 02 10     push        1002C150h    ; "IsProcessorFeaturePresent"
+  L33262: 10016C29: FF 15 84 92 02 10  call        dword ptr ds:[10029284h]    ; KERNEL32.dll!GetProcAddress
+  L33464: 10016DF3: 68 78 C1 02 10     push        1002C178h    ; "e+000"
+  L35109: 10017E85: FF 15 AC 91 02 10  call        dword ptr ds:[100291ACh]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L35911: 10018716: FF 15 B0 91 02 10  call        dword ptr ds:[100291B0h]    ; KERNEL32.dll!VirtualAlloc
+  L38320: 1001A084: FF 15 60 91 02 10  call        dword ptr ds:[10029160h]    ; KERNEL32.dll!GetTimeZoneInformation
+  L42714: 1001CD0E: FF 25 38 91 02 10  jmp         dword ptr ds:[10029138h]    ; KERNEL32.dll!RtlUnwind
+  L44708: 1001E16B: FF 15 DC 91 02 10  call        dword ptr ds:[100291DCh]    ; KERNEL32.dll!InterlockedDecrement
+  L48638: 10020A16: FF 15 F4 91 02 10  call        dword ptr ds:[100291F4h]    ; KERNEL32.dll!LockResource
+  L49298: 10021160: FF 15 C4 93 02 10  call        dword ptr ds:[100293C4h]    ; USER32.dll!GetWindowLongA
+  L49772: 10021652: FF 15 34 93 02 10  call        dword ptr ds:[10029334h]    ; USER32.dll!EnableMenuItem
+  L49778: 10021665: FF 15 08 93 02 10  call        dword ptr ds:[10029308h]    ; USER32.dll!GetFocus
+  L49782: 10021673: FF 15 60 94 02 10  call        dword ptr ds:[10029460h]    ; USER32.dll!GetParent
+  L49792: 1002168F: FF 15 30 93 02 10  call        dword ptr ds:[10029330h]    ; USER32.dll!GetNextDlgTabItem
+  L49821: 100216E0: FF 15 38 93 02 10  call        dword ptr ds:[10029338h]    ; USER32.dll!CheckMenuItem
+  L49824: 100216EB: 8B 3D 68 94 02 10  mov         edi,dword ptr ds:[10029468h]    ; USER32.dll!SendMessageA
+  L50808: 10022116: FF 15 60 93 02 10  call        dword ptr ds:[10029360h]    ; USER32.dll!GetActiveWindow
+  L58423: 1002716B: FF 15 20 91 02 10  call        dword ptr ds:[10029120h]    ; KERNEL32.dll!GetOEMCP
+=== DVDControl00_ann.asm (180 hits) ===
+  L613: 10001601: FF 15 DC 41 05 10  call        dword ptr ds:[100541DCh]    ; KERNEL32.dll!GlobalUnlock
+  L641: 10001654: FF 15 DC 44 05 10  call        dword ptr ds:[100544DCh]    ; USER32.dll!FillRect
+  L1980: 100023B7: FF 15 64 45 05 10  call        dword ptr ds:[10054564h]    ; ole32.dll!CoCreateInstance
+  L2008: 10002416: 68 F0 00 06 10     push        100600F0h    ; "mp3"
+  L2021: 1000243E: FF 15 64 45 05 10  call        dword ptr ds:[10054564h]    ; ole32.dll!CoCreateInstance
+  L2057: 100024B1: 8B 1D 64 45 05 10  mov         ebx,dword ptr ds:[10054564h]    ; ole32.dll!CoCreateInstance
+  L2092: 10002519: 8B 35 64 45 05 10  mov         esi,dword ptr ds:[10054564h]    ; ole32.dll!CoCreateInstance
+  L6051: 10004F61: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L6236: 10005152: 8B 3D C8 41 05 10  mov         edi,dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L6242: 10005169: 68 2C 01 06 10     push        1006012Ch    ; "DllRegisterServer"
+  L6252: 10005182: 68 2C 01 06 10     push        1006012Ch    ; "DllRegisterServer"
+  L6262: 1000519B: 68 2C 01 06 10     push        1006012Ch    ; "DllRegisterServer"
+  L6913: 1000573F: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L7147: 10005973: 68 5C 01 06 10     push        1006015Ch    ; "PxDVDMRd.dll"
+  L7148: 10005978: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L7199: 100059D8: 68 6C 01 06 10     push        1006016Ch    ; "InitDVDMultiReader"
+  L7402: 10005BD4: 68 BC 01 06 10     push        100601BCh    ; "TermDVDMultiReader"
+  L8656: 10006997: 68 74 02 06 10     push        10060274h    ; "ddx"
+  L17957: 1000CB36: FF 15 0C 40 05 10  call        dword ptr ds:[1005400Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L18029: 1000CC2B: FF 15 0C 40 05 10  call        dword ptr ds:[1005400Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L24330: 10011642: FF 15 8C 44 05 10  call        dword ptr ds:[1005448Ch]    ; USER32.dll!SendMessageA
+  L24367: 100116AB: FF 15 8C 44 05 10  call        dword ptr ds:[1005448Ch]    ; USER32.dll!SendMessageA
+  L24383: 100116DD: FF 15 8C 44 05 10  call        dword ptr ds:[1005448Ch]    ; USER32.dll!SendMessageA
+  L29617: 10015133: 68 28 04 06 10     push        10060428h    ; "sonypvi1.dll"
+  L29618: 10015138: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L29655: 10015184: 68 38 04 06 10     push        10060438h    ; "DdxFindFirstFile"
+  L29701: 100151E3: 68 4C 04 06 10     push        1006044Ch    ; "DdxCopyFile"
+  L29742: 10015244: 68 58 04 06 10     push        10060458h    ; "DdxCreateFile"
+  L29780: 100152A4: FF 15 A4 42 05 10  call        dword ptr ds:[100542A4h]    ; KERNEL32.dll!CreateFileA
+  L29810: 100152E4: FF 15 AC 42 05 10  call        dword ptr ds:[100542ACh]    ; KERNEL32.dll!GetVersionExA
+  L29840: 10015323: 68 68 04 06 10     push        10060468h    ; "DdxFindClose"
+  L29877: 10015373: 68 78 04 06 10     push        10060478h    ; "DdxCloseHandle"
+  L30390: 10015957: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L30558: 10015B27: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L31012: 10015FBD: FF 15 C8 41 05 10  call        dword ptr ds:[100541C8h]    ; KERNEL32.dll!LoadLibraryA
+  L31050: 10016032: 68 B8 04 06 10     push        100604B8h    ; "IMAGEBITMAP"
+  L31053: 10016039: FF 15 A0 42 05 10  call        dword ptr ds:[100542A0h]    ; KERNEL32.dll!FindResourceA
+  L31061: 1001604C: FF 15 9C 42 05 10  call        dword ptr ds:[1005429Ch]    ; KERNEL32.dll!LoadResource
+  L31067: 1001605B: FF 15 A8 42 05 10  call        dword ptr ds:[100542A8h]    ; KERNEL32.dll!LockResource
+  L31089: 10016082: 68 C4 04 06 10     push        100604C4h    ; "PIXELCONTROL"
+  L31092: 10016089: FF 15 A0 42 05 10  call        dword ptr ds:[100542A0h]    ; KERNEL32.dll!FindResourceA
+  L31100: 1001609C: FF 15 9C 42 05 10  call        dword ptr ds:[1005429Ch]    ; KERNEL32.dll!LoadResource
+  L31106: 100160AB: FF 15 A8 42 05 10  call        dword ptr ds:[100542A8h]    ; KERNEL32.dll!LockResource
+  L31161: 10016110: 68 B8 04 06 10     push        100604B8h    ; "IMAGEBITMAP"
+  L31164: 10016117: FF 15 A0 42 05 10  call        dword ptr ds:[100542A0h]    ; KERNEL32.dll!FindResourceA
+  L31170: 10016129: FF 15 90 42 05 10  call        dword ptr ds:[10054290h]    ; KERNEL32.dll!SizeofResource
+  L31176: 1001613B: FF 15 9C 42 05 10  call        dword ptr ds:[1005429Ch]    ; KERNEL32.dll!LoadResource
+  L31178: 10016142: FF 15 A8 42 05 10  call        dword ptr ds:[100542A8h]    ; KERNEL32.dll!LockResource
+  L31182: 1001614D: FF 15 08 43 05 10  call        dword ptr ds:[10054308h]    ; KERNEL32.dll!GlobalAlloc
+  L31185: 10016156: FF 15 D8 41 05 10  call        dword ptr ds:[100541D8h]    ; KERNEL32.dll!GlobalLock
+  L31195: 1001616F: FF 15 DC 41 05 10  call        dword ptr ds:[100541DCh]    ; KERNEL32.dll!GlobalUnlock
+  L31197: 10016176: FF 15 D4 41 05 10  call        dword ptr ds:[100541D4h]    ; KERNEL32.dll!GlobalFree
+  L31223: 1001619D: FF 15 D4 40 05 10  call        dword ptr ds:[100540D4h]    ; GDI32.dll!CreateCompatibleDC
+  L31237: 100161CE: FF 15 24 44 05 10  call        dword ptr ds:[10054424h]    ; USER32.dll!IsRectEmpty
+  L31248: 100161E9: FF 15 D8 44 05 10  call        dword ptr ds:[100544D8h]    ; USER32.dll!SetRect
+  L31251: 100161F4: FF 15 24 44 05 10  call        dword ptr ds:[10054424h]    ; USER32.dll!IsRectEmpty
+  L31262: 1001620F: FF 15 D8 44 05 10  call        dword ptr ds:[100544D8h]    ; USER32.dll!SetRect
+  L31283: 10016253: FF 15 38 40 05 10  call        dword ptr ds:[10054038h]    ; GDI32.dll!CreateCompatibleBitmap
+  L31287: 1001625F: FF 15 4C 40 05 10  call        dword ptr ds:[1005404Ch]    ; GDI32.dll!SelectObject
+  L31305: 10016294: FF 15 60 40 05 10  call        dword ptr ds:[10054060h]    ; GDI32.dll!SelectPalette
+  L31308: 1001629F: FF 15 68 40 05 10  call        dword ptr ds:[10054068h]    ; GDI32.dll!GetStretchBltMode
+  L31330: 100162E0: FF 15 80 40 05 10  call        dword ptr ds:[10054080h]    ; GDI32.dll!SetStretchBltMode
+  L31360: 1001632E: FF 15 D8 40 05 10  call        dword ptr ds:[100540D8h]    ; GDI32.dll!StretchDIBits
+  L31397: 10016391: FF 15 D0 40 05 10  call        dword ptr ds:[100540D0h]    ; GDI32.dll!BitBlt
+  L31403: 100163A4: FF 15 58 40 05 10  call        dword ptr ds:[10054058h]    ; GDI32.dll!DeleteDC
+  L31406: 100163AF: FF 15 54 40 05 10  call        dword ptr ds:[10054054h]    ; GDI32.dll!DeleteObject
+  L31461: 10016436: FF 15 64 40 05 10  call        dword ptr ds:[10054064h]    ; GDI32.dll!RectVisible
+  L31695: 100166B5: 8B 35 FC 44 05 10  mov         esi,dword ptr ds:[100544FCh]    ; USER32.dll!OffsetRect
+  L34349: 10018299: FF 15 04 40 05 10  call        dword ptr ds:[10054004h]    ; ADVAPI32.dll!RegQueryValueExA
+  L34363: 100182B8: FF 15 00 40 05 10  call        dword ptr ds:[10054000h]    ; ADVAPI32.dll!RegSetValueExA
+  L35161: 10018C16: FF 15 10 40 05 10  call        dword ptr ds:[10054010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L51565: 1002516D: 68 EC 05 06 10     push        100605ECh    ; "%s%s%02d.bmp"
+  L53574: 10026516: 68 0C 06 06 10     push        1006060Ch    ; "pixejpg.dll"
+  L61431: 1002C144: FF 15 54 42 05 10  call        dword ptr ds:[10054254h]    ; KERNEL32.dll!CreateFileMappingA
+  L61446: 1002C169: FF 15 64 42 05 10  call        dword ptr ds:[10054264h]    ; KERNEL32.dll!MapViewOfFile
+  L64917: 1002E833: 68 2C 16 06 10     push        1006162Ch    ; "TIFFUnRegisterCODEC"
+  L64988: 1002E8F7: 68 74 16 06 10     push        10061674h    ; "Seek error accessing TIFF directory"
+  L65007: 1002E932: 68 98 16 06 10     push        10061698h    ; "Can not read TIFF directory count"
+  L65024: 1002E968: 68 BC 16 06 10     push        100616BCh    ; "to read TIFF directory"
+  L65055: 1002E9CC: 68 D4 16 06 10     push        100616D4h    ; "Can not read TIFF directory"
+  L67051: 10030115: 68 40 16 06 10     push        10061640h    ; "to fetch tag value"
+  L68648: 10031233: 68 54 16 06 10     push        10061654h    ; "for "ReferenceBlackWhite" array"
+  L74504: 100355A9: 68 64 21 06 10     push        10062164h    ; "LZWDecode: Strip %d not terminated with EOI code"
+  L77972: 10037E16: FF 15 E4 42 05 10  call        dword ptr ds:[100542E4h]    ; KERNEL32.dll!EnterCriticalSection
+  L80564: 1003994D: FF 15 34 42 05 10  call        dword ptr ds:[10054234h]    ; KERNEL32.dll!GetVersion
+  L85715: 1003CC16: FF 15 30 42 05 10  call        dword ptr ds:[10054230h]    ; KERNEL32.dll!GetCurrentThreadId
+  L89253: 1003F16F: FF 15 50 41 05 10  call        dword ptr ds:[10054150h]    ; KERNEL32.dll!CompareStringW
+  L89712: 1003F643: 8B 3D 60 41 05 10  mov         edi,dword ptr ds:[10054160h]    ; KERNEL32.dll!VirtualFree
+  L90375: 1003FDE3: FF 15 64 41 05 10  call        dword ptr ds:[10054164h]    ; KERNEL32.dll!VirtualAlloc
+  L91513: 10040A16: FF 15 70 41 05 10  call        dword ptr ds:[10054170h]    ; KERNEL32.dll!GetStringTypeW
+  L91524: 10040A30: FF 15 6C 41 05 10  call        dword ptr ds:[1005416Ch]    ; KERNEL32.dll!GetStringTypeA
+  L94765: 10042C58: FF 15 98 41 05 10  call        dword ptr ds:[10054198h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L96783: 10043FD6: FF 15 68 41 05 10  call        dword ptr ds:[10054168h]    ; KERNEL32.dll!IsBadWritePtr
+  L100251: 1004640A: FF 25 0C 41 05 10  jmp         dword ptr ds:[1005410Ch]    ; KERNEL32.dll!RtlUnwind
+  L100253: 10046416: FF 25 4C 45 05 10  jmp         dword ptr ds:[1005454Ch]    ; WINSPOOL.DRV!ClosePrinter
+=== DVDDataC_dll_ann.asm (14 hits) ===
+  L48722: 00423168: 83 3D B4 80 43 00  cmp         dword ptr ds:[004380B4h],0    ; "eckDVDDriver"
+  L50336: 0042416E: 89 0D E0 53 43 00  mov         dword ptr ds:[004353E0h],ecx    ; "PF"
+  L68093: 00431B2A: FF 25 8C D0 43 00  jmp         dword ptr ds:[0043D08Ch]    ; ADVAPI32.DLL!RegOpenKeyExA
+  L68094: 00431B30: FF 25 90 D0 43 00  jmp         dword ptr ds:[0043D090h]    ; ADVAPI32.DLL!RegQueryValueExA
+  L68099: 00431B4A: FF 25 CC D1 43 00  jmp         dword ptr ds:[0043D1CCh]    ; KERNEL32.DLL!CreateFileA
+  L68129: 00431BFE: FF 25 44 D2 43 00  jmp         dword ptr ds:[0043D244h]    ; KERNEL32.DLL!GetVersion
+  L68130: 00431C04: FF 25 48 D2 43 00  jmp         dword ptr ds:[0043D248h]    ; KERNEL32.DLL!GetVersionExA
+  L68133: 00431C16: FF 25 54 D2 43 00  jmp         dword ptr ds:[0043D254h]    ; KERNEL32.DLL!GlobalFree
+  L68143: 00431C52: FF 25 7C D2 43 00  jmp         dword ptr ds:[0043D27Ch]    ; KERNEL32.DLL!LoadLibraryA
+  L68144: 00431C58: FF 25 80 D2 43 00  jmp         dword ptr ds:[0043D280h]    ; KERNEL32.DLL!LoadLibraryExA
+  L68151: 00431C82: FF 25 9C D2 43 00  jmp         dword ptr ds:[0043D29Ch]    ; KERNEL32.DLL!RtlUnwind
+  L68160: 00431CB8: FF 25 C0 D2 43 00  jmp         dword ptr ds:[0043D2C0h]    ; KERNEL32.DLL!UnhandledExceptionFilter
+  L68162: 00431CC4: FF 25 C8 D2 43 00  jmp         dword ptr ds:[0043D2C8h]    ; KERNEL32.DLL!VirtualAlloc
+  L68177: 00431D16: FF 25 34 D3 43 00  jmp         dword ptr ds:[0043D334h]    ; USER32.DLL!MessageBoxA
+=== DVDRCTRL_ann.asm (25 hits) ===
+  L1729: 10001FB7: FF 15 80 91 01 10  call        dword ptr ds:[10019180h]    ; KERNEL32.dll!GetVersionExA
+  L1733: 10001FC6: 68 2C E2 01 10     push        1001E22Ch    ; "sonypvi2.dll"
+  L1734: 10001FCB: FF 15 08 92 01 10  call        dword ptr ds:[10019208h]    ; KERNEL32.dll!LoadLibraryA
+  L1741: 10001FE4: 68 1C E2 01 10     push        1001E21Ch    ; "sonypvi1.dll"
+  L1742: 10001FE9: FF 15 08 92 01 10  call        dword ptr ds:[10019208h]    ; KERNEL32.dll!LoadLibraryA
+  L1808: 100020E4: 68 60 E1 01 10     push        1001E160h    ; "dvrGetMediaCopyright"
+  L1844: 1000216B: 68 CC E0 01 10     push        1001E0CCh    ; "dvrDeviceBusy"
+  L1933: 100022F1: 68 B0 E0 01 10     push        1001E0B0h    ; "Ddx%d"
+  L2780: 10002B8C: FF 15 2C 91 01 10  call        dword ptr ds:[1001912Ch]    ; KERNEL32.dll!VirtualAlloc
+  L3407: 1000316B: FF 15 34 91 01 10  call        dword ptr ds:[10019134h]    ; KERNEL32.dll!Sleep
+  L5917: 10004859: FF 15 2C 91 01 10  call        dword ptr ds:[1001912Ch]    ; KERNEL32.dll!VirtualAlloc
+  L6151: 10004AD2: FF 15 2C 91 01 10  call        dword ptr ds:[1001912Ch]    ; KERNEL32.dll!VirtualAlloc
+  L6434: 10004E22: FF 15 18 91 01 10  call        dword ptr ds:[10019118h]    ; KERNEL32.dll!CreateFileA
+  L6447: 10004E53: FF 15 2C 91 01 10  call        dword ptr ds:[1001912Ch]    ; KERNEL32.dll!VirtualAlloc
+  L6510: 10004F1E: FF 15 18 91 01 10  call        dword ptr ds:[10019118h]    ; KERNEL32.dll!CreateFileA
+  L6638: 1000508E: FF 15 80 91 01 10  call        dword ptr ds:[10019180h]    ; KERNEL32.dll!GetVersionExA
+  L6647: 100050AF: FF 15 08 92 01 10  call        dword ptr ds:[10019208h]    ; KERNEL32.dll!LoadLibraryA
+  L6711: 1000516F: FF 15 7C 91 01 10  call        dword ptr ds:[1001917Ch]    ; KERNEL32.dll!FreeLibrary
+  L9405: 10006C2E: FF 15 18 91 01 10  call        dword ptr ds:[10019118h]    ; KERNEL32.dll!CreateFileA
+  L9672: 10006ECD: FF 15 18 91 01 10  call        dword ptr ds:[10019118h]    ; KERNEL32.dll!CreateFileA
+  L10648: 100078F4: FF 15 60 91 01 10  call        dword ptr ds:[10019160h]    ; KERNEL32.dll!lstrcpyA
+  L11722: 100083C7: FF 15 50 91 01 10  call        dword ptr ds:[10019150h]    ; KERNEL32.dll!GetVersion
+  L14924: 1000A4F1: FF 15 6C 91 01 10  call        dword ptr ds:[1001916Ch]    ; KERNEL32.dll!TlsGetValue
+  L14965: 1000A560: FF 15 6C 91 01 10  call        dword ptr ds:[1001916Ch]    ; KERNEL32.dll!TlsGetValue
+  L17709: 1000C15E: FF 15 80 91 01 10  call        dword ptr ds:[10019180h]    ; KERNEL32.dll!GetVersionExA
+=== FileControl00_pii_ann.asm (113 hits) ===
+  L87: 10001007: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L197: 10001161: FF 15 24 33 06 10  call        dword ptr ds:[10063324h]    ; KERNEL32.dll!FreeLibrary
+  L1876: 10002316: FF 15 F0 34 06 10  call        dword ptr ds:[100634F0h]    ; USER32.dll!EnableWindow
+  L2716: 10002C3A: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L2757: 10002CC0: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L2796: 10002D38: 8B 1D 88 35 06 10  mov         ebx,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L2840: 10002DB0: 8B 35 88 35 06 10  mov         esi,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L3110: 1000309A: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L3133: 100030E3: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L4023: 100038BF: 8B 2D 88 35 06 10  mov         ebp,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L7456: 100061A3: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L7500: 1000620E: 68 4C 01 07 10     push        1007014Ch    ; "_CreatPixelaDataTimeMapNewFormat"
+  L7515: 1000622F: 68 38 01 07 10     push        10070138h    ; "_GetPixelaMapSize"
+  L7661: 100063AD: 8B 3D 88 35 06 10  mov         edi,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L7817: 10006538: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L13033: 10009CC9: 8B 2D 88 35 06 10  mov         ebp,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L14233: 1000A89D: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L14360: 1000AA30: 8B 2D 88 35 06 10  mov         ebp,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L14575: 1000ACA6: 8B 1D 88 35 06 10  mov         ebx,dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L14693: 1000ADF5: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L14752: 1000AE98: FF 15 88 35 06 10  call        dword ptr ds:[10063588h]    ; ole32.dll!CoCreateInstance
+  L16676: 1000C259: FF 15 10 30 06 10  call        dword ptr ds:[10063010h]    ; ADVAPI32.dll!RegQueryValueExA
+  L16690: 1000C278: FF 15 00 30 06 10  call        dword ptr ds:[10063000h]    ; ADVAPI32.dll!RegSetValueExA
+  L16736: 1000C2DD: FF 15 10 30 06 10  call        dword ptr ds:[10063010h]    ; ADVAPI32.dll!RegQueryValueExA
+  L16771: 1000C322: FF 15 00 30 06 10  call        dword ptr ds:[10063000h]    ; ADVAPI32.dll!RegSetValueExA
+  L16799: 1000C361: FF 15 10 30 06 10  call        dword ptr ds:[10063010h]    ; ADVAPI32.dll!RegQueryValueExA
+  L16808: 1000C374: FF 15 00 30 06 10  call        dword ptr ds:[10063000h]    ; ADVAPI32.dll!RegSetValueExA
+  L17676: 1000CE28: FF 15 08 30 06 10  call        dword ptr ds:[10063008h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L17693: 1000CE56: FF 15 0C 30 06 10  call        dword ptr ds:[1006300Ch]    ; ADVAPI32.dll!RegCreateKeyExA
+  L20202: 1000E898: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L20884: 1000EFB1: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L21851: 1000F86F: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L24744: 10011916: FF 15 18 35 06 10  call        dword ptr ds:[10063518h]    ; USER32.dll!GetClientRect
+  L27995: 10014076: FF 15 08 30 06 10  call        dword ptr ds:[10063008h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L28069: 1001416F: FF 15 08 30 06 10  call        dword ptr ds:[10063008h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L28147: 10014262: FF 15 08 30 06 10  call        dword ptr ds:[10063008h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L28368: 1001450F: FF 15 08 30 06 10  call        dword ptr ds:[10063008h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L30747: 1001603D: FF 15 EC 34 06 10  call        dword ptr ds:[100634ECh]    ; USER32.dll!SendMessageA
+  L30792: 1001609D: FF 15 1C 35 06 10  call        dword ptr ds:[1006351Ch]    ; USER32.dll!SetRect
+  L30823: 100160EA: FF 15 1C 35 06 10  call        dword ptr ds:[1006351Ch]    ; USER32.dll!SetRect
+  L30879: 10016186: FF 15 EC 34 06 10  call        dword ptr ds:[100634ECh]    ; USER32.dll!SendMessageA
+  L30897: 100161BC: FF 15 EC 34 06 10  call        dword ptr ds:[100634ECh]    ; USER32.dll!SendMessageA
+  L30912: 100161E7: 68 54 03 07 10     push        10070354h    ; "FileControl"
+  L30931: 1001621A: FF 15 EC 34 06 10  call        dword ptr ds:[100634ECh]    ; USER32.dll!SendMessageA
+  L31005: 100162E9: FF 15 EC 34 06 10  call        dword ptr ds:[100634ECh]    ; USER32.dll!SendMessageA
+  L31069: 100163CC: FF 15 E4 34 06 10  call        dword ptr ds:[100634E4h]    ; USER32.dll!SetRectEmpty
+  L31208: 10016570: FF 15 7C 34 06 10  call        dword ptr ds:[1006347Ch]    ; USER32.dll!SetForegroundWindow
+  L31214: 10016586: 8B 3D E0 34 06 10  mov         edi,dword ptr ds:[100634E0h]    ; USER32.dll!GetSystemMetrics
+  L31226: 100165A1: FF 15 1C 35 06 10  call        dword ptr ds:[1006351Ch]    ; USER32.dll!SetRect
+  L31589: 10016A1D: FF 15 18 35 06 10  call        dword ptr ds:[10063518h]    ; USER32.dll!GetClientRect
+  L31694: 10016B6D: FF 15 CC 34 06 10  call        dword ptr ds:[100634CCh]    ; USER32.dll!InflateRect
+  L31718: 10016BC7: FF 15 5C 30 06 10  call        dword ptr ds:[1006305Ch]    ; GDI32.dll!GetTextCharset
+  L31730: 10016BF3: FF 15 64 30 06 10  call        dword ptr ds:[10063064h]    ; GDI32.dll!CreateFontIndirectA
+  L35494: 100195DD: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L36607: 1001A168: FF 15 1C 35 06 10  call        dword ptr ds:[1006351Ch]    ; USER32.dll!SetRect
+  L43386: 1001E8BB: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L43562: 1001EAB4: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L43609: 1001EB3C: FF 15 20 33 06 10  call        dword ptr ds:[10063320h]    ; KERNEL32.dll!LoadLibraryA
+  L44098: 1001F016: FF 15 94 32 06 10  call        dword ptr ds:[10063294h]    ; KERNEL32.dll!LocalFree
+  L45143: 1001FB87: FF 15 D4 32 06 10  call        dword ptr ds:[100632D4h]    ; KERNEL32.dll!CreateFileA
+  L70797: 1003316A: 68 B0 13 07 10     push        100713B0h    ; "%ld: Tile out of range, max %ld"
+  L73234: 10034E50: 68 1C 16 07 10     push        1007161Ch    ; "Nonstandard tile width %d, convert file"
+  L73267: 10034EB4: 68 44 16 07 10     push        10071644h    ; "Nonstandard tile length %d, convert file"
+  L73378: 10035017: 68 70 16 07 10     push        10071670h    ; "Sorry, cannot nest SubIFDs"
+  L73562: 10035257: C7 45 DC 8C 16 07  mov         dword ptr [ebp-24h],1007168Ch    ; "pseduo-"
+  L73580: 10035285: 68 94 16 07 10     push        10071694h    ; "%s: Invalid %stag "%s" (not supported by codec)"
+  L73581: 1003528A: 68 C4 16 07 10     push        100716C4h    ; "TIFFSetField"
+  L73640: 10035330: 68 D4 16 07 10     push        100716D4h    ; "%d: Bad value for "%s""
+  L73660: 10035366: 68 EC 16 07 10     push        100716ECh    ; "%ld: Bad value for "%s""
+  L75287: 100365E4: FF 15 68 32 06 10  call        dword ptr ds:[10063268h]    ; KERNEL32.dll!CreateFileMappingA
+  L84705: 1003D116: 68 20 27 07 10     push        10072720h    ; ""%s": Bad mode"
+  L92790: 10042EFA: FF 25 24 30 06 10  jmp         dword ptr ds:[10063024h]    ; DDRAW.dll!DirectDrawCreate
+  L92998: 10043163: FF 15 64 34 06 10  call        dword ptr ds:[10063464h]    ; USER32.dll!GetWindowPlacement
+  L95916: 10044FF9: FF 15 3C 32 06 10  call        dword ptr ds:[1006323Ch]    ; KERNEL32.dll!GetVersion
+  L100608: 10047D56: FF 15 6C 31 06 10  call        dword ptr ds:[1006316Ch]    ; KERNEL32.dll!GetSystemTime
+  L100633: 10047DAB: FF 15 68 31 06 10  call        dword ptr ds:[10063168h]    ; KERNEL32.dll!GetTimeZoneInformation
+  L102898: 10049471: FF 15 64 31 06 10  call        dword ptr ds:[10063164h]    ; KERNEL32.dll!TlsGetValue
+  L106247: 1004B855: FF 15 D0 32 06 10  call        dword ptr ds:[100632D0h]    ; KERNEL32.dll!GetVersionExA
+  L108254: 1004CDC2: FF 15 94 31 06 10  call        dword ptr ds:[10063194h]    ; KERNEL32.dll!VirtualAlloc
+  L112987: 100500BE: FF 15 A4 31 06 10  call        dword ptr ds:[100631A4h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L115153: 1005161E: 68 10 8E 06 10     push        10068E10h    ; "user32.dll"
+  L115158: 1005162F: 8B 35 28 33 06 10  mov         esi,dword ptr ds:[10063328h]    ; KERNEL32.dll!GetProcAddress
+  L115159: 10051635: 68 04 8E 06 10     push        10068E04h    ; "MessageBoxA"
+  L115165: 10051646: 68 F4 8D 06 10     push        10068DF4h    ; "GetActiveWindow"
+  L115168: 1005164E: 68 E0 8D 06 10     push        10068DE0h    ; "GetLastActivePopup"
+  L115228: 100516ED: FF 15 04 33 06 10  call        dword ptr ds:[10063304h]    ; KERNEL32.dll!InitializeCriticalSection
+  L117922: 100532C4: FF 25 20 31 06 10  jmp         dword ptr ds:[10063120h]    ; KERNEL32.dll!RtlUnwind
+  L121106: 10055416: FF 15 48 32 06 10  call        dword ptr ds:[10063248h]    ; KERNEL32.dll!GlobalGetAtomNameA
+  L134331: 1005DE82: 8B 35 60 31 06 10  mov         esi,dword ptr ds:[10063160h]    ; KERNEL32.dll!SetErrorMode
+=== IMxVCDDVD_exe_ann.asm (199 hits) ===
+  L650: 004016C8: FF 15 14 67 4A 00  call        dword ptr ds:[004A6714h]    ; USER32.dll!OffsetRect
+  L1201: 00401C8F: 8B 35 08 60 4A 00  mov         esi,dword ptr ds:[004A6008h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L1221: 00401CC8: FF 15 0C 60 4A 00  call        dword ptr ds:[004A600Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L1249: 00401D19: FF 15 0C 60 4A 00  call        dword ptr ds:[004A600Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L1303: 00401DDC: FF 15 CC 63 4A 00  call        dword ptr ds:[004A63CCh]    ; KERNEL32.dll!LoadLibraryA
+  L5110: 00404716: FF 15 F8 66 4A 00  call        dword ptr ds:[004A66F8h]    ; USER32.dll!PtInRect
+  L6876: 004057D1: 8B 2D 94 67 4A 00  mov         ebp,dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L7540: 00405EAC: FF 15 CC 63 4A 00  call        dword ptr ds:[004A63CCh]    ; KERNEL32.dll!LoadLibraryA
+  L7626: 00405FA9: FF 15 9C 63 4A 00  call        dword ptr ds:[004A639Ch]    ; KERNEL32.dll!CreateFileA
+  L7657: 00406016: FF 15 18 64 4A 00  call        dword ptr ds:[004A6418h]    ; MpegSplitterMixerLibrary.dll!??1CMpegJudgement@@QAE@XZ
+  L7698: 0040609B: FF 15 9C 63 4A 00  call        dword ptr ds:[004A639Ch]    ; KERNEL32.dll!CreateFileA
+  L7948: 004062FD: FF 15 CC 63 4A 00  call        dword ptr ds:[004A63CCh]    ; KERNEL32.dll!LoadLibraryA
+  L8121: 0040647D: FF 15 64 61 4A 00  call        dword ptr ds:[004A6164h]    ; GDI32.dll!CreateCompatibleDC
+  L8181: 00406533: FF 15 68 61 4A 00  call        dword ptr ds:[004A6168h]    ; GDI32.dll!CreateCompatibleBitmap
+  L8185: 0040653F: FF 15 6C 61 4A 00  call        dword ptr ds:[004A616Ch]    ; GDI32.dll!SelectObject
+  L8299: 0040667D: FF 15 6C 61 4A 00  call        dword ptr ds:[004A616Ch]    ; GDI32.dll!SelectObject
+  L8359: 00406716: FF 15 60 61 4A 00  call        dword ptr ds:[004A6160h]    ; GDI32.dll!RectVisible
+  L12390: 004091B3: FF 15 CC 63 4A 00  call        dword ptr ds:[004A63CCh]    ; KERNEL32.dll!LoadLibraryA
+  L13096: 00409A6A: FF 15 94 67 4A 00  call        dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L14353: 0040A92C: FF 15 9C 63 4A 00  call        dword ptr ds:[004A639Ch]    ; KERNEL32.dll!CreateFileA
+  L31341: 00416126: A1 60 43 4C 00     mov         eax,dword ptr ds:[004C4360h]    ; "tCL"
+  L31409: 004161C9: 8B 0D 60 43 4C 00  mov         ecx,dword ptr ds:[004C4360h]    ; "tCL"
+  L31450: 00416241: FF 15 A8 63 4A 00  call        dword ptr ds:[004A63A8h]    ; KERNEL32.dll!GlobalFree
+  L31489: 00416294: FF 15 8C 61 4A 00  call        dword ptr ds:[004A618Ch]    ; GDI32.dll!CreateFontIndirectA
+  L31514: 004162E0: FF 15 58 61 4A 00  call        dword ptr ds:[004A6158h]    ; GDI32.dll!GetTextExtentPoint32A
+  L31528: 0041630A: FF 15 58 61 4A 00  call        dword ptr ds:[004A6158h]    ; GDI32.dll!GetTextExtentPoint32A
+  L31618: 004163F3: FF 15 FC 63 4A 00  call        dword ptr ds:[004A63FCh]    ; KERNEL32.dll!GlobalLock
+  L31648: 0041644B: FF 24 8D 78 65 41  jmp         dword ptr [ecx*4+00416578h]    ; "RdA"
+  L31673: 0041647C: FF 15 14 67 4A 00  call        dword ptr ds:[004A6714h]    ; USER32.dll!OffsetRect
+  L31746: 00416544: FF 15 04 64 4A 00  call        dword ptr ds:[004A6404h]    ; KERNEL32.dll!GlobalUnlock
+  L31816: 004165F4: FF 15 8C 61 4A 00  call        dword ptr ds:[004A618Ch]    ; GDI32.dll!CreateFontIndirectA
+  L31841: 00416640: FF 15 58 61 4A 00  call        dword ptr ds:[004A6158h]    ; GDI32.dll!GetTextExtentPoint32A
+  L31855: 0041666A: FF 15 58 61 4A 00  call        dword ptr ds:[004A6158h]    ; GDI32.dll!GetTextExtentPoint32A
+  L31891: 004166C2: FF 15 A8 63 4A 00  call        dword ptr ds:[004A63A8h]    ; KERNEL32.dll!GlobalFree
+  L32065: 00416866: A1 60 43 4C 00     mov         eax,dword ptr ds:[004C4360h]    ; "tCL"
+  L32231: 00416A9D: A1 60 43 4C 00     mov         eax,dword ptr ds:[004C4360h]    ; "tCL"
+  L32268: 00416B23: FF 15 AC 63 4A 00  call        dword ptr ds:[004A63ACh]    ; KERNEL32.dll!FindFirstFileA
+  L32273: 00416B35: 8B 2D 68 63 4A 00  mov         ebp,dword ptr ds:[004A6368h]    ; KERNEL32.dll!FindNextFileA
+  L32325: 00416BD7: FF 15 B0 63 4A 00  call        dword ptr ds:[004A63B0h]    ; KERNEL32.dll!FindClose
+  L32360: 00416C4E: A1 60 43 4C 00     mov         eax,dword ptr ds:[004C4360h]    ; "tCL"
+  L32395: 00416CCF: 8B 2D AC 63 4A 00  mov         ebp,dword ptr ds:[004A63ACh]    ; KERNEL32.dll!FindFirstFileA
+  L32449: 00416D78: FF 15 68 63 4A 00  call        dword ptr ds:[004A6368h]    ; KERNEL32.dll!FindNextFileA
+  L32453: 00416D87: FF 15 B0 63 4A 00  call        dword ptr ds:[004A63B0h]    ; KERNEL32.dll!FindClose
+  L32522: 00416E66: FF 15 68 63 4A 00  call        dword ptr ds:[004A6368h]    ; KERNEL32.dll!FindNextFileA
+  L32526: 00416E75: FF 15 B0 63 4A 00  call        dword ptr ds:[004A63B0h]    ; KERNEL32.dll!FindClose
+  L32596: 00416F55: FF 15 68 63 4A 00  call        dword ptr ds:[004A6368h]    ; KERNEL32.dll!FindNextFileA
+  L32600: 00416F64: FF 15 B0 63 4A 00  call        dword ptr ds:[004A63B0h]    ; KERNEL32.dll!FindClose
+  L32637: 00416FDD: A1 60 43 4C 00     mov         eax,dword ptr ds:[004C4360h]    ; "tCL"
+  L33980: 00418167: FF 15 B0 63 4A 00  call        dword ptr ds:[004A63B0h]    ; KERNEL32.dll!FindClose
+  L36867: 0041A44D: FF 15 94 67 4A 00  call        dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L36947: 0041A537: 8B 1D 94 67 4A 00  mov         ebx,dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37005: 0041A5DC: 8B 1D 94 67 4A 00  mov         ebx,dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37257: 0041A8A5: FF 15 94 67 4A 00  call        dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37328: 0041A973: FF 15 94 67 4A 00  call        dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37355: 0041A9C4: 8B 3D 94 67 4A 00  mov         edi,dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37458: 0041AAF3: 8B 3D 94 67 4A 00  mov         edi,dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37529: 0041ABB6: FF 15 94 67 4A 00  call        dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L37586: 0041AC52: FF 15 94 67 4A 00  call        dword ptr ds:[004A6794h]    ; ole32.dll!CoCreateInstance
+  L38286: 0041B2AB: FF 15 9C 63 4A 00  call        dword ptr ds:[004A639Ch]    ; KERNEL32.dll!CreateFileA
+  L39824: 0041C306: FF 15 64 61 4A 00  call        dword ptr ds:[004A6164h]    ; GDI32.dll!CreateCompatibleDC
+  L41973: 0041DB16: FF 15 70 64 4A 00  call        dword ptr ds:[004A6470h]    ; MpgBasic.dll!??0_ETM_VIDENCSET@@QAE@XZ
+  L42933: 0041E708: FF 15 54 60 4A 00  call        dword ptr ds:[004A6054h]    ; EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L46156: 00420D6F: FF 15 04 60 4A 00  call        dword ptr ds:[004A6004h]    ; ADVAPI32.dll!RegSetValueExA
+  L48059: 0042216D: FF 15 FC 66 4A 00  call        dword ptr ds:[004A66FCh]    ; USER32.dll!GetClientRect
+  L50514: 004239A9: FF 15 10 63 4A 00  call        dword ptr ds:[004A6310h]    ; KERNEL32.dll!CreateFileMappingA
+  L50654: 00423B78: 8B 35 00 60 4A 00  mov         esi,dword ptr ds:[004A6000h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L65434: 0042F929: FF 15 60 67 4A 00  call        dword ptr ds:[004A6760h]    ; dvdAuthoring.dll!?SetDVDMenuItem@@YAJPAXPAUstDVDMenuItem@@@Z
+  L76317: 00437716: FF 15 E0 66 4A 00  call        dword ptr ds:[004A66E0h]    ; USER32.dll!SendMessageA
+  L87517: 0043FE16: FF 15 0C 67 4A 00  call        dword ptr ds:[004A670Ch]    ; USER32.dll!InvalidateRect
+  L93105: 00444165: FF 15 F0 66 4A 00  call        dword ptr ds:[004A66F0h]    ; USER32.dll!PostMessageA
+  L111796: 0045160D: FF 15 C4 62 4A 00  call        dword ptr ds:[004A62C4h]    ; KERNEL32.dll!ReadFile
+  L111845: 0045169C: FF 15 C0 63 4A 00  call        dword ptr ds:[004A63C0h]    ; KERNEL32.dll!CloseHandle
+  L156365: 00472334: FF 25 20 60 4A 00  jmp         dword ptr ds:[004A6020h]    ; DDRAW.dll!DirectDrawCreate
+  L156366: 0047233A: FF 25 F0 67 4A 00  jmp         dword ptr ds:[004A67F0h]    ; px_filter.dll!FLT_Term
+  L156367: 00472340: FF 25 F4 67 4A 00  jmp         dword ptr ds:[004A67F4h]    ; px_filter.dll!FLT_Do
+  L156368: 00472346: FF 25 EC 67 4A 00  jmp         dword ptr ds:[004A67ECh]    ; px_filter.dll!FLT_Init
+  L156453: 0047242E: FF 25 B0 64 4A 00  jmp         dword ptr ds:[004A64B0h]    ; PxScalingFilter.dll!ChangeScaleKmd
+  L156454: 00472434: FF 25 B8 61 4A 00  jmp         dword ptr ds:[004A61B8h]    ; ImageMixerFormat.dll!ord#3
+  L156455: 0047243A: FF 25 B4 61 4A 00  jmp         dword ptr ds:[004A61B4h]    ; ImageMixerFormat.dll!ord#10
+  L156456: 00472440: FF 25 B0 61 4A 00  jmp         dword ptr ds:[004A61B0h]    ; ImageMixerFormat.dll!ord#5
+  L156457: 00472446: FF 25 AC 61 4A 00  jmp         dword ptr ds:[004A61ACh]    ; ImageMixerFormat.dll!ord#4
+  L156458: 0047244C: FF 25 A8 61 4A 00  jmp         dword ptr ds:[004A61A8h]    ; ImageMixerFormat.dll!ord#2
+  L156459: 00472452: FF 25 A4 61 4A 00  jmp         dword ptr ds:[004A61A4h]    ; ImageMixerFormat.dll!ord#14
+  L156460: 00472458: FF 25 A0 61 4A 00  jmp         dword ptr ds:[004A61A0h]    ; ImageMixerFormat.dll!ord#7
+  L156461: 0047245E: FF 25 9C 61 4A 00  jmp         dword ptr ds:[004A619Ch]    ; ImageMixerFormat.dll!ord#8
+  L156462: 00472464: FF 25 BC 61 4A 00  jmp         dword ptr ds:[004A61BCh]    ; ImageMixerFormat.dll!ord#6
+  L156464: 00472470: FF 25 34 60 4A 00  jmp         dword ptr ds:[004A6034h]    ; DirectShowToMpegFile.dll!ord#14
+  L156465: 00472476: FF 25 48 60 4A 00  jmp         dword ptr ds:[004A6048h]    ; DirectShowToMpegFile.dll!ord#15
+  L156466: 0047247C: FF 25 30 60 4A 00  jmp         dword ptr ds:[004A6030h]    ; DirectShowToMpegFile.dll!ord#12
+  L156467: 00472482: FF 25 44 60 4A 00  jmp         dword ptr ds:[004A6044h]    ; DirectShowToMpegFile.dll!ord#11
+  L156468: 00472488: FF 25 38 60 4A 00  jmp         dword ptr ds:[004A6038h]    ; DirectShowToMpegFile.dll!ord#18
+  L156469: 0047248E: FF 25 3C 60 4A 00  jmp         dword ptr ds:[004A603Ch]    ; DirectShowToMpegFile.dll!ord#17
+  L156470: 00472494: FF 25 40 60 4A 00  jmp         dword ptr ds:[004A6040h]    ; DirectShowToMpegFile.dll!ord#16
+  L157438: 00472F16: FF 15 78 63 4A 00  call        dword ptr ds:[004A6378h]    ; KERNEL32.dll!FileTimeToLocalFileTime
+  L162232: 0047616F: FF 15 4C 66 4A 00  call        dword ptr ds:[004A664Ch]    ; USER32.dll!IsWindowVisible
+  L165629: 00478616: FF 15 8C 64 4A 00  call        dword ptr ds:[004A648Ch]    ; OLEAUT32.dll!ord#6
+  L170768: 0047BB58: FF 15 EC 61 4A 00  call        dword ptr ds:[004A61ECh]    ; KERNEL32.dll!GetVersion
+  L178156: 00480410: FF 15 20 63 4A 00  call        dword ptr ds:[004A6320h]    ; KERNEL32.dll!GetVersionExA
+  L178914: 00480CB1: FF 15 BC 62 4A 00  call        dword ptr ds:[004A62BCh]    ; KERNEL32.dll!VirtualAlloc
+  L181182: 00482545: FF 15 CC 62 4A 00  call        dword ptr ds:[004A62CCh]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L182381: 0048325C: FF 15 D8 62 4A 00  call        dword ptr ds:[004A62D8h]    ; KERNEL32.dll!UnhandledExceptionFilter
+  L187231: 00486316: FF 15 FC 61 4A 00  call        dword ptr ds:[004A61FCh]    ; KERNEL32.dll!InterlockedIncrement
+  L190066: 0048807C: FF 25 68 62 4A 00  jmp         dword ptr ds:[004A6268h]    ; KERNEL32.dll!RtlUnwind
+  L193153: 0048A16F: FF 15 BC 63 4A 00  call        dword ptr ds:[004A63BCh]    ; KERNEL32.dll!Sleep
+  L194451: 0048AF16: 8B 3D F4 64 4A 00  mov         edi,dword ptr ds:[004A64F4h]    ; USER32.dll!CharNextA
+  L204156: 00491602: FF 15 70 65 4A 00  call        dword ptr ds:[004A6570h]    ; USER32.dll!WinHelpA
+  L214581: 00498163: FF 15 6C 65 4A 00  call        dword ptr ds:[004A656Ch]    ; USER32.dll!MessageBoxA
+  L215819: 00498E16: FF 15 70 63 4A 00  call        dword ptr ds:[004A6370h]    ; KERNEL32.dll!GlobalSize
+  L218524: 0049AC96: FF 15 9C 67 4A 00  call        dword ptr ds:[004A679Ch]    ; ole32.dll!CoRegisterMessageFilter
+  L226653: 004A016A: FF 25 58 64 4A 00  jmp         dword ptr ds:[004A6458h]    ; MpgBasic.dll!??1CCustomString@@QAE@XZ
+=== ImageMix_ann.asm (82 hits) ===
+  L730: 00401629: FF 15 04 A0 42 00  call        dword ptr ds:[0042A004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L745: 00401651: FF 15 0C A0 42 00  call        dword ptr ds:[0042A00Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L749: 0040165E: FF 15 08 A0 42 00  call        dword ptr ds:[0042A008h]    ; ADVAPI32.dll!RegCloseKey
+  L752: 00401668: 8B 35 00 A2 42 00  mov         esi,dword ptr ds:[0042A200h]    ; KERNEL32.dll!lstrlenA
+  L952: 004018EE: FF 15 04 A0 42 00  call        dword ptr ds:[0042A004h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L969: 0040192D: 8B 35 0C A0 42 00  mov         esi,dword ptr ds:[0042A00Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L1095: 00401A9F: FF 15 0C A0 42 00  call        dword ptr ds:[0042A00Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L1742: 00402153: FF 15 08 A2 42 00  call        dword ptr ds:[0042A208h]    ; KERNEL32.dll!GetVersionExA
+  L2039: 00402428: FF 15 D4 A2 42 00  call        dword ptr ds:[0042A2D4h]    ; KERNEL32.dll!LoadLibraryA
+  L5794: 00404C16: FF 15 80 A4 42 00  call        dword ptr ds:[0042A480h]    ; USER32.dll!GetSystemMetrics
+  L6032: 00404F16: FF 15 80 A4 42 00  call        dword ptr ds:[0042A480h]    ; USER32.dll!GetSystemMetrics
+  L6061: 00404F5C: FF 15 D4 A2 42 00  call        dword ptr ds:[0042A2D4h]    ; KERNEL32.dll!LoadLibraryA
+  L7806: 0040639F: FF 15 00 A0 42 00  call        dword ptr ds:[0042A000h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L7834: 004063F2: FF 15 10 A0 42 00  call        dword ptr ds:[0042A010h]    ; ADVAPI32.dll!RegSetValueExA
+  L8455: 00406A16: FF 25 34 A0 42 00  jmp         dword ptr ds:[0042A034h]    ; DibApi.dll!?release@CDibApi@@QAEXXZ
+  L20698: 0040EC1B: FF 15 88 A2 42 00  call        dword ptr ds:[0042A288h]    ; KERNEL32.dll!GetVersion
+  L26991: 00412CB7: FF 15 40 A1 42 00  call        dword ptr ds:[0042A140h]    ; KERNEL32.dll!UnhandledExceptionFilter
+  L27669: 0041333C: FF 15 60 A1 42 00  call        dword ptr ds:[0042A160h]    ; KERNEL32.dll!SetHandleCount
+  L27701: 00413393: FF 15 08 A2 42 00  call        dword ptr ds:[0042A208h]    ; KERNEL32.dll!GetVersionExA
+  L27986: 004136F0: FF 15 4C A1 42 00  call        dword ptr ds:[0042A14Ch]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L27990: 00413702: FF 15 4C A1 42 00  call        dword ptr ds:[0042A14Ch]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L27995: 00413716: FF 15 F0 A1 42 00  call        dword ptr ds:[0042A1F0h]    ; KERNEL32.dll!HeapAlloc
+  L28611: 00413E24: FF 15 50 A1 42 00  call        dword ptr ds:[0042A150h]    ; KERNEL32.dll!VirtualAlloc
+  L28665: 00413EB0: FF 15 50 A1 42 00  call        dword ptr ds:[0042A150h]    ; KERNEL32.dll!VirtualAlloc
+  L29001: 00414281: 8B 2D 50 A1 42 00  mov         ebp,dword ptr ds:[0042A150h]    ; KERNEL32.dll!VirtualAlloc
+  L29355: 00414683: FF 15 50 A1 42 00  call        dword ptr ds:[0042A150h]    ; KERNEL32.dll!VirtualAlloc
+  L31236: 00415901: FF 15 64 A1 42 00  call        dword ptr ds:[0042A164h]    ; KERNEL32.dll!IsBadReadPtr
+  L31259: 00415935: FF 15 68 A1 42 00  call        dword ptr ds:[0042A168h]    ; KERNEL32.dll!IsBadCodePtr
+  L31941: 00416062: FF 15 84 A2 42 00  call        dword ptr ds:[0042A284h]    ; KERNEL32.dll!InterlockedIncrement
+  L31943: 0041606E: 8B 3D 90 A2 42 00  mov         edi,dword ptr ds:[0042A290h]    ; KERNEL32.dll!InterlockedDecrement
+  L32691: 00416748: FF 15 D4 A2 42 00  call        dword ptr ds:[0042A2D4h]    ; KERNEL32.dll!LoadLibraryA
+  L32695: 00416754: 8B 35 E4 A1 42 00  mov         esi,dword ptr ds:[0042A1E4h]    ; KERNEL32.dll!GetProcAddress
+  L32928: 0041698C: 8B 1D 00 A9 43 00  mov         ebx,dword ptr ds:[0043A900h]    ; L"omments"
+  L33098: 00416B50: FF 15 6C A1 42 00  call        dword ptr ds:[0042A16Ch]    ; KERNEL32.dll!SetStdHandle
+  L33154: 00416BF8: FF 15 CC A1 42 00  call        dword ptr ds:[0042A1CCh]    ; KERNEL32.dll!InitializeCriticalSection
+  L33162: 00416C10: FF 15 B0 A1 42 00  call        dword ptr ds:[0042A1B0h]    ; KERNEL32.dll!EnterCriticalSection
+  L33176: 00416C35: FF 15 B8 A1 42 00  call        dword ptr ds:[0042A1B8h]    ; KERNEL32.dll!LeaveCriticalSection
+  L33189: 00416C54: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L33205: 00416C7D: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L33209: 00416C89: FF 15 C4 A1 42 00  call        dword ptr ds:[0042A1C4h]    ; KERNEL32.dll!DeleteCriticalSection
+  L33210: 00416C8F: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L33213: 00416C9C: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L33304: 00416D69: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L33313: 00416D82: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L33339: 00416DC4: A1 34 A9 43 00     mov         eax,dword ptr ds:[0043A934h]    ; L"XELA Corporation"
+  L34818: 00417D16: FF 15 70 A1 42 00  call        dword ptr ds:[0042A170h]    ; KERNEL32.dll!CompareStringA
+  L35335: 0041822C: FF 25 14 A1 42 00  jmp         dword ptr ds:[0042A114h]    ; KERNEL32.dll!RtlUnwind
+  L36843: 00419164: FF 15 DC A4 42 00  call        dword ptr ds:[0042A4DCh]    ; USER32.dll!OffsetRect
+  L40389: 0041B76E: FF 15 88 A2 42 00  call        dword ptr ds:[0042A288h]    ; KERNEL32.dll!GetVersion
+  L40625: 0041B9EC: A2 30 A9 43 00     mov         byte ptr ds:[0043A930h],al    ; L"PIXELA Corporation"
+  L44648: 0041E463: FF 15 88 A2 42 00  call        dword ptr ds:[0042A288h]    ; KERNEL32.dll!GetVersion
+  L46441: 0041F702: FF 15 D4 A2 42 00  call        dword ptr ds:[0042A2D4h]    ; KERNEL32.dll!LoadLibraryA
+  L46448: 0041F716: FF 15 E4 A1 42 00  call        dword ptr ds:[0042A1E4h]    ; KERNEL32.dll!GetProcAddress
+  L47405: 00420168: 8B 3D 04 A5 42 00  mov         edi,dword ptr ds:[0042A504h]    ; USER32.dll!SendMessageA
+  L48778: 00420FDC: FF 15 6C A2 42 00  call        dword ptr ds:[0042A26Ch]    ; KERNEL32.dll!CreateFileA
+  L48931: 00421169: FF 15 DC A1 42 00  call        dword ptr ds:[0042A1DCh]    ; KERNEL32.dll!CloseHandle
+  L49411: 00421635: 8B 1D B4 A2 42 00  mov         ebx,dword ptr ds:[0042A2B4h]    ; KERNEL32.dll!GlobalLock
+  L49418: 00421648: FF 15 F8 A1 42 00  call        dword ptr ds:[0042A1F8h]    ; KERNEL32.dll!lstrcmpA
+  L49442: 00421685: FF 15 1C A2 42 00  call        dword ptr ds:[0042A21Ch]    ; KERNEL32.dll!GlobalAlloc
+  L49478: 004216F1: FF 15 9C A2 42 00  call        dword ptr ds:[0042A29Ch]    ; KERNEL32.dll!GetCurrentThreadId
+  L50088: 00421D16: FF 15 58 A3 42 00  call        dword ptr ds:[0042A358h]    ; USER32.dll!LoadStringA
+  L50523: 00422165: FF 15 8C A3 42 00  call        dword ptr ds:[0042A38Ch]    ; USER32.dll!ReleaseDC
+  L50775: 00422416: 8B 3D 74 A4 42 00  mov         edi,dword ptr ds:[0042A474h]    ; USER32.dll!GetSysColor
+  L52028: 00423165: FF 15 BC A0 42 00  call        dword ptr ds:[0042A0BCh]    ; GDI32.dll!GetStockObject
+  L52030: 0042316E: 8B 3D A0 A0 42 00  mov         edi,dword ptr ds:[0042A0A0h]    ; GDI32.dll!SelectObject
+  L52108: 00423216: 8B 3D 9C A0 42 00  mov         edi,dword ptr ds:[0042A09Ch]    ; GDI32.dll!SetBkMode
+  L53661: 0042416F: FF 15 7C A4 42 00  call        dword ptr ds:[0042A47Ch]    ; USER32.dll!SetCursor
+  L54034: 00424511: FF 15 18 A0 42 00  call        dword ptr ds:[0042A018h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L54045: 00424531: FF 15 14 A0 42 00  call        dword ptr ds:[0042A014h]    ; ADVAPI32.dll!RegDeleteValueA
+  L57417: 00426A16: FF 15 5C A5 42 00  call        dword ptr ds:[0042A55Ch]    ; ole32.dll!OleInitialize
+  L57625: 00426C32: FF 15 80 A5 42 00  call        dword ptr ds:[0042A580h]    ; ole32.dll!CoRegisterMessageFilter
+=== ImxLay_exe_ann.asm (219 hits) ===
+  L665: 00401676: FF 15 64 25 4A 00  call        dword ptr ds:[004A2564h]    ; USER32.dll!SendMessageA
+  L673: 00401690: FF 15 64 25 4A 00  call        dword ptr ds:[004A2564h]    ; USER32.dll!SendMessageA
+  L2777: 00402E8B: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L2797: 00402EC9: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L5212: 00404DDA: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L5220: 00404DF5: 8B 3D 08 20 4A 00  mov         edi,dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L5264: 00404E8C: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L5818: 004055B2: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L6258: 00405B5D: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L6276: 00405B99: 8B 35 14 20 4A 00  mov         esi,dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L6467: 00405DF8: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L7004: 00406476: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L7016: 0040649A: FF 15 08 20 4A 00  call        dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L7202: 004066C2: FF 15 10 20 4A 00  call        dword ptr ds:[004A2010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L7212: 004066DC: FF 15 14 20 4A 00  call        dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L7290: 004067D9: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L7800: 00406ED5: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L7928: 00407077: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L7992: 0040713B: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L9607: 00408169: FF 15 D0 25 4A 00  call        dword ptr ds:[004A25D0h]    ; USER32.dll!OffsetRect
+  L11841: 00409A55: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L11854: 00409A74: FF 15 08 20 4A 00  call        dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L11892: 00409AD4: FF 15 10 20 4A 00  call        dword ptr ds:[004A2010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L11902: 00409AED: FF 15 14 20 4A 00  call        dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L11933: 00409B48: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L11945: 00409B69: FF 15 08 20 4A 00  call        dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L11995: 00409BFA: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L12007: 00409C1B: FF 15 08 20 4A 00  call        dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L12057: 00409CA3: FF 15 10 20 4A 00  call        dword ptr ds:[004A2010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L12068: 00409CC3: FF 15 14 20 4A 00  call        dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L12101: 00409D1E: FF 15 10 20 4A 00  call        dword ptr ds:[004A2010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L12112: 00409D3E: FF 15 14 20 4A 00  call        dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L12299: 00409F76: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L12314: 00409FAC: 8B 35 08 20 4A 00  mov         esi,dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L12345: 0040A016: 8B 1D 50 22 4A 00  mov         ebx,dword ptr ds:[004A2250h]    ; KERNEL32.dll!lstrlenA
+  L12426: 0040A109: FF 15 08 20 4A 00  call        dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L12463: 0040A165: FF 15 54 22 4A 00  call        dword ptr ds:[004A2254h]    ; KERNEL32.dll!HeapFree
+  L12881: 0040A63E: FF 15 48 22 4A 00  call        dword ptr ds:[004A2248h]    ; KERNEL32.dll!GetVersionExA
+  L13058: 0040A812: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L13078: 0040A847: FF 15 08 20 4A 00  call        dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L13135: 0040A8E8: FF 15 10 20 4A 00  call        dword ptr ds:[004A2010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L13151: 0040A912: FF 15 14 20 4A 00  call        dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L13209: 0040A9BC: FF 15 18 20 4A 00  call        dword ptr ds:[004A2018h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L13236: 0040AA0E: 8B 35 08 20 4A 00  mov         esi,dword ptr ds:[004A2008h]    ; ADVAPI32.dll!RegQueryValueExA
+  L13313: 0040AAE9: FF 15 10 20 4A 00  call        dword ptr ds:[004A2010h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L13326: 0040AB0F: FF 15 00 20 4A 00  call        dword ptr ds:[004A2000h]    ; ADVAPI32.dll!RegDeleteValueA
+  L13337: 0040AB2E: FF 15 14 20 4A 00  call        dword ptr ds:[004A2014h]    ; ADVAPI32.dll!RegSetValueExA
+  L13898: 0040B165: FF 15 E8 25 4A 00  call        dword ptr ds:[004A25E8h]    ; USER32.dll!SetCapture
+  L20917: 004105C9: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L22275: 00411650: FF 15 6C 25 4A 00  call        dword ptr ds:[004A256Ch]    ; USER32.dll!SetCursor
+  L22277: 00411659: FF 15 04 26 4A 00  call        dword ptr ds:[004A2604h]    ; USER32.dll!UpdateWindow
+  L22318: 004116DD: FF 15 A0 25 4A 00  call        dword ptr ds:[004A25A0h]    ; USER32.dll!GetClientRect
+  L23205: 0041221D: FF 15 E0 23 4A 00  call        dword ptr ds:[004A23E0h]    ; KERNEL32.dll!LoadLibraryA
+  L28847: 00416055: 8B 1D 08 22 4A 00  mov         ebx,dword ptr ds:[004A2208h]    ; GDI32.dll!GetDeviceCaps
+  L29009: 00416220: FF 15 68 25 4A 00  call        dword ptr ds:[004A2568h]    ; USER32.dll!GetParent
+  L29012: 0041622C: 8B 1D 64 25 4A 00  mov         ebx,dword ptr ds:[004A2564h]    ; USER32.dll!SendMessageA
+  L29080: 004162D1: FF 15 68 25 4A 00  call        dword ptr ds:[004A2568h]    ; USER32.dll!GetParent
+  L29088: 004162EB: 8B 3D 64 25 4A 00  mov         edi,dword ptr ds:[004A2564h]    ; USER32.dll!SendMessageA
+  L29150: 0041637D: FF 15 68 25 4A 00  call        dword ptr ds:[004A2568h]    ; USER32.dll!GetParent
+  L29157: 00416397: 8B 3D 64 25 4A 00  mov         edi,dword ptr ds:[004A2564h]    ; USER32.dll!SendMessageA
+  L29388: 00416643: FF 15 58 25 4A 00  call        dword ptr ds:[004A2558h]    ; USER32.dll!InvalidateRect
+  L29654: 0041694E: FF 15 3C 26 4A 00  call        dword ptr ds:[004A263Ch]    ; USER32.dll!MessageBoxA
+  L29660: 00416961: 8B 1D 7C 21 4A 00  mov         ebx,dword ptr ds:[004A217Ch]    ; GDI32.dll!LineDDA
+  L29692: 004169BD: FF 15 C8 23 4A 00  call        dword ptr ds:[004A23C8h]    ; KERNEL32.dll!GlobalAlloc
+  L29716: 00416A00: FF 15 BC 22 4A 00  call        dword ptr ds:[004A22BCh]    ; KERNEL32.dll!GlobalFree
+  L29753: 00416A50: FF 15 70 21 4A 00  call        dword ptr ds:[004A2170h]    ; GDI32.dll!MoveToEx
+  L29758: 00416A5E: FF 15 74 21 4A 00  call        dword ptr ds:[004A2174h]    ; GDI32.dll!PolyBezierTo
+  L29766: 00416A73: FF 15 78 21 4A 00  call        dword ptr ds:[004A2178h]    ; GDI32.dll!LineTo
+  L29782: 00416A91: FF 15 A0 21 4A 00  call        dword ptr ds:[004A21A0h]    ; GDI32.dll!BeginPath
+  L29790: 00416AAA: FF 15 94 21 4A 00  call        dword ptr ds:[004A2194h]    ; GDI32.dll!CloseFigure
+  L29792: 00416AB1: FF 15 A8 21 4A 00  call        dword ptr ds:[004A21A8h]    ; GDI32.dll!EndPath
+  L29796: 00416ABE: FF 15 E8 20 4A 00  call        dword ptr ds:[004A20E8h]    ; GDI32.dll!StrokePath
+  L29800: 00416AC8: 8B 3D 68 21 4A 00  mov         edi,dword ptr ds:[004A2168h]    ; GDI32.dll!SetROP2
+  L29806: 00416AD8: FF 15 F0 21 4A 00  call        dword ptr ds:[004A21F0h]    ; GDI32.dll!GetStockObject
+  L29807: 00416ADE: 8B 35 00 22 4A 00  mov         esi,dword ptr ds:[004A2200h]    ; GDI32.dll!SelectObject
+  L29813: 00416AEE: FF 15 E8 21 4A 00  call        dword ptr ds:[004A21E8h]    ; GDI32.dll!CreateSolidBrush
+  L29820: 00416AFF: FF 15 6C 21 4A 00  call        dword ptr ds:[004A216Ch]    ; GDI32.dll!FillPath
+  L29831: 00416B1A: FF 15 F4 21 4A 00  call        dword ptr ds:[004A21F4h]    ; GDI32.dll!DeleteObject
+  L29987: 00416C98: FF 15 48 25 4A 00  call        dword ptr ds:[004A2548h]    ; USER32.dll!SetRectEmpty
+  L30034: 00416D08: FF 15 40 26 4A 00  call        dword ptr ds:[004A2640h]    ; USER32.dll!UnionRect
+  L30077: 00416D71: FF 15 0C 26 4A 00  call        dword ptr ds:[004A260Ch]    ; USER32.dll!GetDC
+  L30104: 00416DBD: FF 15 08 26 4A 00  call        dword ptr ds:[004A2608h]    ; USER32.dll!ReleaseDC
+  L30150: 00416E26: FF 35 EC BF 4B 00  push        dword ptr ds:[004BBFECh]    ; "GRP1"
+  L30205: 00416EC5: 3B 05 E4 BF 4B 00  cmp         eax,dword ptr ds:[004BBFE4h]    ; "ITI2"
+  L30218: 00416EF4: 3B 05 DC BF 4B 00  cmp         eax,dword ptr ds:[004BBFDCh]    ; "ITH1"
+  L30231: 00416F25: 3B 05 D4 BF 4B 00  cmp         eax,dword ptr ds:[004BBFD4h]    ; "ITZ1"
+  L30244: 00416F56: 3B 05 CC BF 4B 00  cmp         eax,dword ptr ds:[004BBFCCh]    ; "ITM3"
+  L30270: 00416FB5: 3B 05 C4 BF 4B 00  cmp         eax,dword ptr ds:[004BBFC4h]    ; "IMG4"
+  L30283: 00416FE6: 3B 05 BC BF 4B 00  cmp         eax,dword ptr ds:[004BBFBCh]    ; "STR3"
+  L36993: 0041B8C2: FF 15 A4 22 4A 00  call        dword ptr ds:[004A22A4h]    ; KERNEL32.dll!CreateFileMappingA
+  L55507: 00428816: FF 15 D8 25 4A 00  call        dword ptr ds:[004A25D8h]    ; USER32.dll!SetRect
+  L62798: 0042DA0F: FF 15 D0 22 4A 00  call        dword ptr ds:[004A22D0h]    ; KERNEL32.dll!CreateFileA
+  L64737: 0042F165: FF 15 B0 20 4A 00  call        dword ptr ds:[004A20B0h]    ; GDI32.dll!StartPage
+  L67739: 0043164D: FF 15 D8 22 4A 00  call        dword ptr ds:[004A22D8h]    ; KERNEL32.dll!FindFirstFileA
+  L67740: 00431653: 8B 1D A8 22 4A 00  mov         ebx,dword ptr ds:[004A22A8h]    ; KERNEL32.dll!DeleteFileA
+  L67760: 0043168D: FF 15 DC 22 4A 00  call        dword ptr ds:[004A22DCh]    ; KERNEL32.dll!FindNextFileA
+  L67764: 00431698: FF 15 B8 22 4A 00  call        dword ptr ds:[004A22B8h]    ; KERNEL32.dll!FindClose
+  L67776: 004316C0: FF 15 B0 22 4A 00  call        dword ptr ds:[004A22B0h]    ; KERNEL32.dll!SetCurrentDirectoryA
+  L67778: 004316C9: FF 15 CC 22 4A 00  call        dword ptr ds:[004A22CCh]    ; KERNEL32.dll!RemoveDirectoryA
+  L70112: 0043316E: FF 15 D0 20 4A 00  call        dword ptr ds:[004A20D0h]    ; GDI32.dll!CreatePenIndirect
+  L80288: 0043A716: FF 15 D0 21 4A 00  call        dword ptr ds:[004A21D0h]    ; GDI32.dll!CreateRectRgnIndirect
+  L94822: 0044516F: FF 24 85 22 52 44  jmp         dword ptr [eax*4+00445222h]    ; "vQD"
+  L155616: 00470904: FF 25 40 22 4A 00  jmp         dword ptr ds:[004A2240h]    ; ImageMixerFormat.dll!ord#3
+  L155617: 0047090A: FF 25 24 22 4A 00  jmp         dword ptr ds:[004A2224h]    ; ImageMixerFormat.dll!ord#5
+  L155618: 00470910: FF 25 3C 22 4A 00  jmp         dword ptr ds:[004A223Ch]    ; ImageMixerFormat.dll!ord#4
+  L155619: 00470916: FF 25 38 22 4A 00  jmp         dword ptr ds:[004A2238h]    ; ImageMixerFormat.dll!ord#2
+  L155620: 0047091C: FF 25 34 22 4A 00  jmp         dword ptr ds:[004A2234h]    ; ImageMixerFormat.dll!ord#10
+  L155621: 00470922: FF 25 30 22 4A 00  jmp         dword ptr ds:[004A2230h]    ; ImageMixerFormat.dll!ord#8
+  L155622: 00470928: FF 25 2C 22 4A 00  jmp         dword ptr ds:[004A222Ch]    ; ImageMixerFormat.dll!ord#7
+  L155623: 0047092E: FF 25 28 22 4A 00  jmp         dword ptr ds:[004A2228h]    ; ImageMixerFormat.dll!ord#6
+  L160323: 00473B16: FF 15 B4 26 4A 00  call        dword ptr ds:[004A26B4h]    ; USER32.dll!GetWindowLongA
+  L164813: 00476C16: 8B 35 A4 24 4A 00  mov         esi,dword ptr ds:[004A24A4h]    ; OLEAUT32.dll!ord#9
+  L170668: 0047A70B: FF 15 58 24 4A 00  call        dword ptr ds:[004A2458h]    ; KERNEL32.dll!GetVersion
+  L178839: 0047FA16: 8B 35 48 23 4A 00  mov         esi,dword ptr ds:[004A2348h]    ; KERNEL32.dll!VirtualFree
+  L179221: 0047FE7E: FF 15 44 23 4A 00  call        dword ptr ds:[004A2344h]    ; KERNEL32.dll!VirtualAlloc
+  L181265: 00481410: FF 15 2C 23 4A 00  call        dword ptr ds:[004A232Ch]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L181375: 0048155D: FF 15 28 23 4A 00  call        dword ptr ds:[004A2328h]    ; KERNEL32.dll!UnhandledExceptionFilter
+  L181533: 004816D5: FF 15 EC 22 4A 00  call        dword ptr ds:[004A22ECh]    ; KERNEL32.dll!GetModuleFileNameA
+  L188819: 00486116: FF 15 D8 26 4A 00  call        dword ptr ds:[004A26D8h]    ; USER32.dll!UnhookWindowsHookEx
+  L189935: 00486D16: FF 15 B4 23 4A 00  call        dword ptr ds:[004A23B4h]    ; KERNEL32.dll!EnterCriticalSection
+  ... (16 more unique lines)
+=== ImxPsSpl_ax_ann.asm (19 hits) ===
+  L108: 1D08104C: 68 1C 51 09 1D     push        1D09511Ch    ; "CMPEG2SplitterFilter(Pixela)"
+  L186: ; === EXPORT: DllRegisterServer ===
+  L3906: 1D083C15: 68 6C 51 09 1D     push        1D09516Ch    ; L"AC3"
+  L7062: 1D086018: FF 15 5C 20 09 1D  call        dword ptr ds:[1D09205Ch]    ; KERNEL32.dll!VirtualAlloc
+  L11819: 1D089160: FF 15 38 20 09 1D  call        dword ptr ds:[1D092038h]    ; KERNEL32.dll!LeaveCriticalSection
+  L11820: 1D089166: 8B 3D 38 20 09 1D  mov         edi,dword ptr ds:[1D092038h]    ; KERNEL32.dll!LeaveCriticalSection
+  L13260: 1D089E81: FF 15 60 20 09 1D  call        dword ptr ds:[1D092060h]    ; KERNEL32.dll!GetVersionExA
+  L13287: 1D089ED3: FF 15 F0 20 09 1D  call        dword ptr ds:[1D0920F0h]    ; ole32.dll!CoCreateInstance
+  L14082: 1D08A658: FF 15 F0 20 09 1D  call        dword ptr ds:[1D0920F0h]    ; ole32.dll!CoCreateInstance
+  L14124: 1D08A6C9: FF 15 F0 20 09 1D  call        dword ptr ds:[1D0920F0h]    ; ole32.dll!CoCreateInstance
+  L18489: 1D08CF77: FF 15 5C 20 09 1D  call        dword ptr ds:[1D09205Ch]    ; KERNEL32.dll!VirtualAlloc
+  L19017: 1D08D45E: FF 15 0C 20 09 1D  call        dword ptr ds:[1D09200Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19066: 1D08D4DC: FF 15 18 20 09 1D  call        dword ptr ds:[1D092018h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L19094: 1D08D52C: 8B 1D 00 20 09 1D  mov         ebx,dword ptr ds:[1D092000h]    ; ADVAPI32.dll!RegCreateKeyA
+  L19112: 1D08D562: 8B 2D 04 20 09 1D  mov         ebp,dword ptr ds:[1D092004h]    ; ADVAPI32.dll!RegSetValueA
+  L19212: 1D08D666: FF 15 08 20 09 1D  call        dword ptr ds:[1D092008h]    ; ADVAPI32.dll!RegSetValueExA
+  L19439: 1D08D8AD: 8B 3D F0 20 09 1D  mov         edi,dword ptr ds:[1D0920F0h]    ; ole32.dll!CoCreateInstance
+  L24390: 1D0905C3: FF 15 5C 20 09 1D  call        dword ptr ds:[1D09205Ch]    ; KERNEL32.dll!VirtualAlloc
+  L24434: 1D09062C: FF 15 5C 20 09 1D  call        dword ptr ds:[1D09205Ch]    ; KERNEL32.dll!VirtualAlloc
+=== Imxinput_exe_ann.asm (195 hits) ===
+  L332: 00401315: FF 15 68 21 4B 00  call        dword ptr ds:[004B2168h]    ; GDI32.dll!CreateSolidBrush
+  L2057: 004026D2: 8B 1D 60 21 4B 00  mov         ebx,dword ptr ds:[004B2160h]    ; GDI32.dll!SetTextColor
+  L2066: 004026E9: FF 15 64 21 4B 00  call        dword ptr ds:[004B2164h]    ; GDI32.dll!SetBkMode
+  L2082: 00402716: FF 15 64 21 4B 00  call        dword ptr ds:[004B2164h]    ; GDI32.dll!SetBkMode
+  L3656: 0040398F: FF 15 F0 22 4B 00  call        dword ptr ds:[004B22F0h]    ; KERNEL32.dll!LoadLibraryA
+  L12012: 00409167: FF 15 70 26 4B 00  call        dword ptr ds:[004B2670h]    ; USER32.dll!MapWindowPoints
+  L16763: 0040C347: FF 15 F0 22 4B 00  call        dword ptr ds:[004B22F0h]    ; KERNEL32.dll!LoadLibraryA
+  L16957: 0040C567: FF 15 F0 22 4B 00  call        dword ptr ds:[004B22F0h]    ; KERNEL32.dll!LoadLibraryA
+  L17499: 0040CB9A: FF 15 68 21 4B 00  call        dword ptr ds:[004B2168h]    ; GDI32.dll!CreateSolidBrush
+  L18457: 0040D716: 8B 3D A4 26 4B 00  mov         edi,dword ptr ds:[004B26A4h]    ; USER32.dll!OffsetRect
+  L19266: 0040E0CE: FF 15 68 21 4B 00  call        dword ptr ds:[004B2168h]    ; GDI32.dll!CreateSolidBrush
+  L19431: 0040E2BF: FF 15 68 21 4B 00  call        dword ptr ds:[004B2168h]    ; GDI32.dll!CreateSolidBrush
+  L21667: 0040FA16: FF 15 B8 26 4B 00  call        dword ptr ds:[004B26B8h]    ; USER32.dll!SendMessageA
+  L22554: 00410360: FF 15 68 21 4B 00  call        dword ptr ds:[004B2168h]    ; GDI32.dll!CreateSolidBrush
+  L24289: 00411604: FF 15 EC 23 4B 00  call        dword ptr ds:[004B23ECh]    ; KERNEL32.dll!DeleteFileA
+  L24293: 00411614: FF 15 FC 22 4B 00  call        dword ptr ds:[004B22FCh]    ; KERNEL32.dll!GlobalUnlock
+  L24328: 0041165C: FF 15 B4 26 4B 00  call        dword ptr ds:[004B26B4h]    ; USER32.dll!SetRect
+  L24381: 004116F9: FF 15 E0 22 4B 00  call        dword ptr ds:[004B22E0h]    ; KERNEL32.dll!GlobalAlloc
+  L29734: 0041568B: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L29776: 00415713: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L29814: 00415788: 8B 1D 58 27 4B 00  mov         ebx,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L29858: 004157FF: 8B 1D 58 27 4B 00  mov         ebx,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L30810: 0041609F: 8B 2D 58 27 4B 00  mov         ebp,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L30833: 004160E2: FF 15 00 24 4B 00  call        dword ptr ds:[004B2400h]    ; KERNEL32.dll!MultiByteToWideChar
+  L30999: 004162BF: FF 15 74 26 4B 00  call        dword ptr ds:[004B2674h]    ; USER32.dll!SetRectEmpty
+  L31436: 00416602: FF 15 18 26 4B 00  call        dword ptr ds:[004B2618h]    ; USER32.dll!DestroyIcon
+  L31470: 0041667E: FF 15 00 23 4B 00  call        dword ptr ds:[004B2300h]    ; KERNEL32.dll!GlobalFree
+  L31489: 004166AE: FF 15 00 23 4B 00  call        dword ptr ds:[004B2300h]    ; KERNEL32.dll!GlobalFree
+  L31533: 0041673E: FF 15 D4 22 4B 00  call        dword ptr ds:[004B22D4h]    ; KERNEL32.dll!FindFirstFileA
+  L31537: 0041674E: FF 15 DC 22 4B 00  call        dword ptr ds:[004B22DCh]    ; KERNEL32.dll!FindClose
+  L31816: 00416B1B: FF 15 54 24 4B 00  call        dword ptr ds:[004B2454h]    ; SHELL32.dll!SHGetFileInfoA
+  L31892: 00416C1E: FF 15 D4 22 4B 00  call        dword ptr ds:[004B22D4h]    ; KERNEL32.dll!FindFirstFileA
+  L31896: 00416C2E: FF 15 DC 22 4B 00  call        dword ptr ds:[004B22DCh]    ; KERNEL32.dll!FindClose
+  L32113: 00416F28: FF 15 54 24 4B 00  call        dword ptr ds:[004B2454h]    ; SHELL32.dll!SHGetFileInfoA
+  L34455: 00418C1D: 8B 3D 58 27 4B 00  mov         edi,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L34611: 00418DA8: FF 15 F0 22 4B 00  call        dword ptr ds:[004B22F0h]    ; KERNEL32.dll!LoadLibraryA
+  L35635: 00419816: FF 15 CC 23 4B 00  call        dword ptr ds:[004B23CCh]    ; KERNEL32.dll!EnterCriticalSection
+  L35935: 00419B67: FF 15 68 21 4B 00  call        dword ptr ds:[004B2168h]    ; GDI32.dll!CreateSolidBrush
+  L36320: 0041A016: FF 15 A4 26 4B 00  call        dword ptr ds:[004B26A4h]    ; USER32.dll!OffsetRect
+  L36433: 0041A16E: FF 15 A4 26 4B 00  call        dword ptr ds:[004B26A4h]    ; USER32.dll!OffsetRect
+  L39315: 0041C167: FF 15 38 21 4B 00  call        dword ptr ds:[004B2138h]    ; GDI32.dll!BitBlt
+  L41013: 0041D41C: FF 15 14 20 4B 00  call        dword ptr ds:[004B2014h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L41028: 0041D448: FF 15 18 20 4B 00  call        dword ptr ds:[004B2018h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L41082: 0041D4E6: FF 15 14 20 4B 00  call        dword ptr ds:[004B2014h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L41485: 0041D9CE: FF 15 14 20 4B 00  call        dword ptr ds:[004B2014h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L41502: 0041DA0D: 8B 35 10 20 4B 00  mov         esi,dword ptr ds:[004B2010h]    ; ADVAPI32.dll!RegQueryValueExA
+  L41628: 0041DB7F: FF 15 10 20 4B 00  call        dword ptr ds:[004B2010h]    ; ADVAPI32.dll!RegQueryValueExA
+  L42275: 0041E233: FF 15 9C 23 4B 00  call        dword ptr ds:[004B239Ch]    ; KERNEL32.dll!GetVersionExA
+  L42775: 0041E6CB: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L42815: 0041E74E: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L42850: 0041E7BC: 8B 2D 58 27 4B 00  mov         ebp,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L42884: 0041E81F: 8B 2D 58 27 4B 00  mov         ebp,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L43987: 0041F2A0: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L44103: 0041F402: 8B 2D 58 27 4B 00  mov         ebp,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L44335: 0041F6A6: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L44427: 0041F7C2: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L44472: 0041F853: 8B 3D 58 27 4B 00  mov         edi,dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L44536: 0041F8FF: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L44603: 0041F9C6: FF 15 58 27 4B 00  call        dword ptr ds:[004B2758h]    ; ole32.dll!CoCreateInstance
+  L47410: 00421619: 8B 3D 48 21 4B 00  mov         edi,dword ptr ds:[004B2148h]    ; GDI32.dll!GetDeviceCaps
+  L47433: 0042165F: FF 15 B0 26 4B 00  call        dword ptr ds:[004B26B0h]    ; USER32.dll!InflateRect
+  L55349: 004272C8: FF 15 0C 20 4B 00  call        dword ptr ds:[004B200Ch]    ; ADVAPI32.dll!RegSetValueExA
+  L69299: 0043116F: FF 15 C0 26 4B 00  call        dword ptr ds:[004B26C0h]    ; USER32.dll!GetDC
+  L80894: 0043916B: FF 15 98 26 4B 00  call        dword ptr ds:[004B2698h]    ; USER32.dll!InvalidateRect
+  L91617: 00441166: FF 15 6C 20 4B 00  call        dword ptr ds:[004B206Ch]    ; GDI32.dll!GetTextCharset
+  L107705: 0044D16B: FF 15 08 26 4B 00  call        dword ptr ds:[004B2608h]    ; USER32.dll!KillTimer
+  L112512: 00450916: FF 15 78 26 4B 00  call        dword ptr ds:[004B2678h]    ; USER32.dll!RedrawWindow
+  L112674: 00450B16: FF 15 0C 26 4B 00  call        dword ptr ds:[004B260Ch]    ; USER32.dll!SetTimer
+  L113658: 00451667: FF 15 04 26 4B 00  call        dword ptr ds:[004B2604h]    ; USER32.dll!PostMessageA
+  L113694: 004516D3: FF 15 8C 26 4B 00  call        dword ptr ds:[004B268Ch]    ; USER32.dll!GetCursorPos
+  L113699: 004516E3: FF 15 90 26 4B 00  call        dword ptr ds:[004B2690h]    ; USER32.dll!WindowFromPoint
+  L113709: 004516FD: FF 15 94 26 4B 00  call        dword ptr ds:[004B2694h]    ; USER32.dll!IsChild
+  L122207: 00457220: FF 25 28 20 4B 00  jmp         dword ptr ds:[004B2028h]    ; DDRAW.dll!DirectDrawCreate
+  L123968: 00458507: FF 15 7C 23 4B 00  call        dword ptr ds:[004B237Ch]    ; KERNEL32.dll!CreateFileA
+  L125041: 00459169: FF 15 0C 23 4B 00  call        dword ptr ds:[004B230Ch]    ; KERNEL32.dll!WriteFile
+  L154044: 0046EF64: FF 15 C0 22 4B 00  call        dword ptr ds:[004B22C0h]    ; KERNEL32.dll!CreateFileMappingA
+  L182912: 00483163: FF 15 B4 23 4B 00  call        dword ptr ds:[004B23B4h]    ; KERNEL32.dll!lstrlenA
+  L186745: 00485918: FF 15 8C 22 4B 00  call        dword ptr ds:[004B228Ch]    ; KERNEL32.dll!GetVersion
+  L194358: 0048A5B9: FF 15 20 23 4B 00  call        dword ptr ds:[004B2320h]    ; KERNEL32.dll!VirtualAlloc
+  L200891: 0048EAB5: FF 15 24 22 4B 00  call        dword ptr ds:[004B2224h]    ; KERNEL32.dll!UnhandledExceptionFilter
+  L204260: 00490E6A: FF 15 44 22 4B 00  call        dword ptr ds:[004B2244h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L209900: 00494992: FF 25 A8 21 4B 00  jmp         dword ptr ds:[004B21A8h]    ; KERNEL32.dll!RtlUnwind
+  L210561: 00495016: FF 15 94 22 4B 00  call        dword ptr ds:[004B2294h]    ; KERNEL32.dll!GetCurrentThreadId
+  L210665: 0049516A: FF 15 48 26 4B 00  call        dword ptr ds:[004B2648h]    ; USER32.dll!SetWindowsHookExA
+  L213664: 0049716C: FF 15 50 26 4B 00  call        dword ptr ds:[004B2650h]    ; USER32.dll!GetWindowLongA
+  L215155: 004980E3: FF 15 6C 21 4B 00  call        dword ptr ds:[004B216Ch]    ; GDI32.dll!CreateDIBitmap
+  L216701: 0049916E: FF 15 F8 22 4B 00  call        dword ptr ds:[004B22F8h]    ; KERNEL32.dll!GlobalLock
+  L221249: 0049C165: FF 15 00 25 4B 00  call        dword ptr ds:[004B2500h]    ; USER32.dll!RegisterClassA
+  L225855: 0049F162: FF 15 F4 23 4B 00  call        dword ptr ds:[004B23F4h]    ; KERNEL32.dll!GetLastError
+  L229377: 004A1616: FF 15 08 25 4B 00  call        dword ptr ds:[004B2508h]    ; USER32.dll!GetMenuItemCount
+  L229425: 004A1694: FF 15 F8 24 4B 00  call        dword ptr ds:[004B24F8h]    ; USER32.dll!wsprintfA
+  L232110: 004A316C: FF 15 D8 25 4B 00  call        dword ptr ds:[004B25D8h]    ; USER32.dll!GetLastActivePopup
+  L232327: 004A33B8: FF 15 04 20 4B 00  call        dword ptr ds:[004B2004h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L232338: 004A33D8: FF 15 08 20 4B 00  call        dword ptr ds:[004B2008h]    ; ADVAPI32.dll!RegDeleteValueA
+  L236279: 004A5EBA: FF 15 70 27 4B 00  call        dword ptr ds:[004B2770h]    ; ole32.dll!CoRegisterMessageFilter
+=== MicControl00_pii_ann.asm (76 hits) ===
+  L87: 10001007: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L197: 10001161: FF 15 A0 B2 04 10  call        dword ptr ds:[1004B2A0h]    ; KERNEL32.dll!FreeLibrary
+  L643: 10001600: FF 15 8C B2 04 10  call        dword ptr ds:[1004B28Ch]    ; KERNEL32.dll!GlobalLock
+  L682: 10001676: FF 15 94 B2 04 10  call        dword ptr ds:[1004B294h]    ; KERNEL32.dll!GlobalUnlock
+  L1051: 10001A8B: FF 15 18 B5 04 10  call        dword ptr ds:[1004B518h]    ; ole32.dll!CoCreateInstance
+  L1092: 10001B11: FF 15 18 B5 04 10  call        dword ptr ds:[1004B518h]    ; ole32.dll!CoCreateInstance
+  L1131: 10001B89: 8B 1D 18 B5 04 10  mov         ebx,dword ptr ds:[1004B518h]    ; ole32.dll!CoCreateInstance
+  L1175: 10001C01: 8B 35 18 B5 04 10  mov         esi,dword ptr ds:[1004B518h]    ; ole32.dll!CoCreateInstance
+  L1444: 10001EEA: FF 15 18 B5 04 10  call        dword ptr ds:[1004B518h]    ; ole32.dll!CoCreateInstance
+  L1467: 10001F33: FF 15 18 B5 04 10  call        dword ptr ds:[1004B518h]    ; ole32.dll!CoCreateInstance
+  L4521: 10003F79: FF 15 04 B0 04 10  call        dword ptr ds:[1004B004h]    ; ADVAPI32.dll!RegQueryValueExA
+  L4535: 10003F98: FF 15 00 B0 04 10  call        dword ptr ds:[1004B000h]    ; ADVAPI32.dll!RegSetValueExA
+  L4578: 10003FF2: FF 15 00 B0 04 10  call        dword ptr ds:[1004B000h]    ; ADVAPI32.dll!RegSetValueExA
+  L5151: 100046D8: FF 15 0C B0 04 10  call        dword ptr ds:[1004B00Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L5168: 10004706: FF 15 08 B0 04 10  call        dword ptr ds:[1004B008h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L5618: 10004B16: FF 15 A0 B4 04 10  call        dword ptr ds:[1004B4A0h]    ; WINMM.dll!waveInClose
+  L5706: 10004BF9: FF 15 5C B2 04 10  call        dword ptr ds:[1004B25Ch]    ; KERNEL32.dll!CreateFileA
+  L6916: 10005738: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L9542: 10007471: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L10381: 10007BDF: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L13737: 1000A162: FF 15 78 B2 04 10  call        dword ptr ds:[1004B278h]    ; KERNEL32.dll!FindClose
+  L13804: 1000A216: FF 15 0C B0 04 10  call        dword ptr ds:[1004B00Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L14736: 1000ACBD: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L22298: 1000FC4B: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L22474: 1000FE44: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L22521: 1000FECC: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L24045: 10010F17: FF 15 5C B2 04 10  call        dword ptr ds:[1004B25Ch]    ; KERNEL32.dll!CreateFileA
+  L24669: 10011641: 68 20 43 05 10     push        10054320h    ; "rb"
+  L25068: 10011AD4: FF 15 5C B2 04 10  call        dword ptr ds:[1004B25Ch]    ; KERNEL32.dll!CreateFileA
+  L29583: 10015616: FF 15 34 B0 04 10  call        dword ptr ds:[1004B034h]    ; GDI32.dll!DeleteObject
+  L48057: 100230EA: 68 68 51 05 10     push        10055168h    ; "%ld: Tile out of range, max %ld"
+  L52551: 10026564: FF 15 10 B2 04 10  call        dword ptr ds:[1004B210h]    ; KERNEL32.dll!CreateFileMappingA
+  L52666: 10026699: FF 15 5C B2 04 10  call        dword ptr ds:[1004B25Ch]    ; KERNEL32.dll!CreateFileA
+  L56808: 100295AC: C7 45 AC 60 61 05  mov         dword ptr [ebp-54h],10056160h    ; "TileOffsets"
+  L56811: 100295B5: C7 45 AC 6C 61 05  mov         dword ptr [ebp-54h],1005616Ch    ; "StripOffsets"
+  L68051: 100316DA: 68 00 6C 05 10     push        10056C00h    ; "  Predictor: "
+  L68244: 10031916: FF 15 6C B0 04 10  call        dword ptr ds:[1004B06Ch]    ; GDI32.dll!RectVisible
+  L70124: 10032D57: FF 15 C8 B1 04 10  call        dword ptr ds:[1004B1C8h]    ; KERNEL32.dll!GetVersion
+  L77876: 10037978: FF 15 6C B1 04 10  call        dword ptr ds:[1004B16Ch]    ; KERNEL32.dll!GetStartupInfoA
+  L77930: 10037A23: FF 15 68 B1 04 10  call        dword ptr ds:[1004B168h]    ; KERNEL32.dll!GetFileType
+  L77969: 10037A86: FF 15 64 B1 04 10  call        dword ptr ds:[1004B164h]    ; KERNEL32.dll!GetStdHandle
+  L77974: 10037A94: FF 15 68 B1 04 10  call        dword ptr ds:[1004B168h]    ; KERNEL32.dll!GetFileType
+  L77992: 10037ACB: FF 15 60 B1 04 10  call        dword ptr ds:[1004B160h]    ; KERNEL32.dll!SetHandleCount
+  L78518: 10037FAE: FF 15 6C B2 04 10  call        dword ptr ds:[1004B26Ch]    ; KERNEL32.dll!GetVersionExA
+  L78827: 10038358: FF 15 64 B1 04 10  call        dword ptr ds:[1004B164h]    ; KERNEL32.dll!GetStdHandle
+  L79452: 10038A83: FF 15 90 B1 04 10  call        dword ptr ds:[1004B190h]    ; KERNEL32.dll!VirtualAlloc
+  L79506: 10038B0F: FF 15 90 B1 04 10  call        dword ptr ds:[1004B190h]    ; KERNEL32.dll!VirtualAlloc
+  L79842: 10038EE0: 8B 2D 90 B1 04 10  mov         ebp,dword ptr ds:[1004B190h]    ; KERNEL32.dll!VirtualAlloc
+  L80196: 100392E2: FF 15 90 B1 04 10  call        dword ptr ds:[1004B190h]    ; KERNEL32.dll!VirtualAlloc
+  L83648: 1003B716: FF 15 64 B2 04 10  call        dword ptr ds:[1004B264h]    ; KERNEL32.dll!GetLastError
+  L84795: 1003C39D: FF 15 9C B1 04 10  call        dword ptr ds:[1004B19Ch]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L84799: 1003C3AF: FF 15 9C B1 04 10  call        dword ptr ds:[1004B19Ch]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L86601: 1003D4EB: FF 15 98 B2 04 10  call        dword ptr ds:[1004B298h]    ; KERNEL32.dll!LoadLibraryA
+  L86615: 1003D516: 68 CC EC 04 10     push        1004ECCCh    ; "GetLastActivePopup"
+  L87176: 1003DB30: FF 15 5C B2 04 10  call        dword ptr ds:[1004B25Ch]    ; KERNEL32.dll!CreateFileA
+  L87187: 1003DB51: FF 15 68 B1 04 10  call        dword ptr ds:[1004B168h]    ; KERNEL32.dll!GetFileType
+  L89553: 1003F364: FF 25 20 B1 04 10  jmp         dword ptr ds:[1004B120h]    ; KERNEL32.dll!RtlUnwind
+  L92891: 1004160D: FF 15 C0 B3 04 10  call        dword ptr ds:[1004B3C0h]    ; USER32.dll!SetPropA
+  L92898: 1004161D: FF 15 DC B1 04 10  call        dword ptr ds:[1004B1DCh]    ; KERNEL32.dll!GlobalAddAtomA
+  L92907: 1004163A: FF 15 EC B3 04 10  call        dword ptr ds:[1004B3ECh]    ; USER32.dll!SetWindowLongA
+  L92913: 1004164C: FF 15 B8 B3 04 10  call        dword ptr ds:[1004B3B8h]    ; USER32.dll!CallNextHookEx
+  L92918: 1004165D: FF 15 04 B4 04 10  call        dword ptr ds:[1004B404h]    ; USER32.dll!UnhookWindowsHookEx
+  L92937: 10041692: FF 15 D0 B1 04 10  call        dword ptr ds:[1004B1D0h]    ; KERNEL32.dll!GetCurrentThreadId
+  L92942: 100416A2: FF 15 B4 B3 04 10  call        dword ptr ds:[1004B3B4h]    ; USER32.dll!SetWindowsHookExA
+  L97008: 10044164: 68 B4 DD 04 10     push        1004DDB4h    ; "MS Shell Dlg"
+  L101709: 1004716D: FF 15 64 B4 04 10  call        dword ptr ds:[1004B464h]    ; USER32.dll!PtInRect
+=== Mpg2sppx_ax_ann.asm (20 hits) ===
+  L810: 1D081673: FF 15 C8 20 09 1D  call        dword ptr ds:[1D0920C8h]    ; MSVCRT.dll!memmove
+  L848: 1D0816DC: 68 44 51 09 1D     push        1D095144h    ; "CMPEG2SplitterFilter(Pixela)"
+  L920: ; === EXPORT: DllRegisterServer ===
+  L1155: 1D081A16: 8B 1D 34 20 09 1D  mov         ebx,dword ptr ds:[1D092034h]    ; KERNEL32.dll!GetLastError
+  L2978: 1D083025: 68 64 51 09 1D     push        1D095164h    ; L"Video"
+  L3105: 1D08316A: 8B 35 28 20 09 1D  mov         esi,dword ptr ds:[1D092028h]    ; KERNEL32.dll!LeaveCriticalSection
+  L4580: 1D084206: 68 64 51 09 1D     push        1D095164h    ; L"Video"
+  L8824: 1D087162: FF 15 2C 20 09 1D  call        dword ptr ds:[1D09202Ch]    ; KERNEL32.dll!EnterCriticalSection
+  L15679: 1D08B611: FF 15 60 20 09 1D  call        dword ptr ds:[1D092060h]    ; KERNEL32.dll!GetVersionExA
+  L15702: 1D08B663: FF 15 FC 20 09 1D  call        dword ptr ds:[1D0920FCh]    ; ole32.dll!CoCreateInstance
+  L16487: 1D08BDD8: FF 15 FC 20 09 1D  call        dword ptr ds:[1D0920FCh]    ; ole32.dll!CoCreateInstance
+  L16529: 1D08BE49: FF 15 FC 20 09 1D  call        dword ptr ds:[1D0920FCh]    ; ole32.dll!CoCreateInstance
+  L20307: 1D08E165: FF 15 28 20 09 1D  call        dword ptr ds:[1D092028h]    ; KERNEL32.dll!LeaveCriticalSection
+  L21011: 1D08E807: FF 15 88 20 09 1D  call        dword ptr ds:[1D092088h]    ; KERNEL32.dll!VirtualAlloc
+  L21550: 1D08ECFE: FF 15 0C 20 09 1D  call        dword ptr ds:[1D09200Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L21599: 1D08ED7C: FF 15 18 20 09 1D  call        dword ptr ds:[1D092018h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L21627: 1D08EDCC: 8B 1D 00 20 09 1D  mov         ebx,dword ptr ds:[1D092000h]    ; ADVAPI32.dll!RegCreateKeyA
+  L21645: 1D08EE02: 8B 2D 04 20 09 1D  mov         ebp,dword ptr ds:[1D092004h]    ; ADVAPI32.dll!RegSetValueA
+  L21745: 1D08EF06: FF 15 08 20 09 1D  call        dword ptr ds:[1D092008h]    ; ADVAPI32.dll!RegSetValueExA
+  L21964: 1D08F14D: 8B 3D FC 20 09 1D  mov         edi,dword ptr ds:[1D0920FCh]    ; ole32.dll!CoCreateInstance
+=== NInFilter_ax_ann.asm (16 hits) ===
+  L85: ; === EXPORT: DllRegisterServer ===
+  L149: 1D1C10A9: 68 4C 51 1C 1D     push        1D1C514Ch    ; L"NiwaiDumyInFilter"
+  L213: 1D1C116B: FF 15 2C 50 1C 1D  call        dword ptr ds:[1D1C502Ch]    ; KERNEL32.dll!EnterCriticalSection
+  L708: 1D1C168F: FF 15 30 50 1C 1D  call        dword ptr ds:[1D1C5030h]    ; KERNEL32.dll!DisableThreadLibraryCalls
+  L714: 1D1C16AE: FF 15 44 50 1C 1D  call        dword ptr ds:[1D1C5044h]    ; KERNEL32.dll!GetVersionExA
+  L732: 1D1C16E6: FF 15 34 50 1C 1D  call        dword ptr ds:[1D1C5034h]    ; KERNEL32.dll!lstrlenA
+  L745: 1D1C170D: FF 15 00 50 1C 1D  call        dword ptr ds:[1D1C5000h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L788: 1D1C177E: FF 15 10 50 1C 1D  call        dword ptr ds:[1D1C5010h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L813: 1D1C17C6: 8B 1D 04 50 1C 1D  mov         ebx,dword ptr ds:[1D1C5004h]    ; ADVAPI32.dll!RegCreateKeyA
+  L836: 1D1C1811: FF 15 08 50 1C 1D  call        dword ptr ds:[1D1C5008h]    ; ADVAPI32.dll!RegSetValueA
+  L879: 1D1C188B: FF 15 08 50 1C 1D  call        dword ptr ds:[1D1C5008h]    ; ADVAPI32.dll!RegSetValueA
+  L909: 1D1C18E5: FF 15 0C 50 1C 1D  call        dword ptr ds:[1D1C500Ch]    ; ADVAPI32.dll!RegSetValueExA
+  L1095: 1D1C1AD3: 8B 35 9C 50 1C 1D  mov         esi,dword ptr ds:[1D1C509Ch]    ; ole32.dll!CoCreateInstance
+  L1172: 1D1C1BA9: FF 15 9C 50 1C 1D  call        dword ptr ds:[1D1C509Ch]    ; ole32.dll!CoCreateInstance
+  L1711: 1D1C20D0: FF 15 9C 50 1C 1D  call        dword ptr ds:[1D1C509Ch]    ; ole32.dll!CoCreateInstance
+  L1750: 1D1C2137: FF 15 9C 50 1C 1D  call        dword ptr ds:[1D1C509Ch]    ; ole32.dll!CoCreateInstance
+=== PartialMovieEdit_exe_ann.asm (142 hits) ===
+  L10323: 00408061: 8B 2D 24 87 48 00  mov         ebp,dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L10967: 004086FC: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L11053: 004087F9: FF 15 A0 83 48 00  call        dword ptr ds:[004883A0h]    ; KERNEL32.dll!CreateFileA
+  L12172: 004092B5: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12498: 004095EB: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12534: 0040963B: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12568: 0040968B: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12605: 004096DE: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12765: 004098BC: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12831: 0040994B: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L12868: 0040999E: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L13001: 00409B2E: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L13133: 00409CBB: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L13170: 00409D0E: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L13308: 00409E9B: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L13345: 00409EEC: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L13427: 00409F9B: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L15319: 0040B39D: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L21021: 0040F06D: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21085: 0040F11B: 8B 2D 24 87 48 00  mov         ebp,dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21145: 0040F1CC: 8B 2D 24 87 48 00  mov         ebp,dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21399: 0040F4A5: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21445: 0040F51B: 8B 3D 24 87 48 00  mov         edi,dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21501: 0040F5BA: 8B 3D 24 87 48 00  mov         edi,dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21604: 0040F6E9: 8B 3D 24 87 48 00  mov         edi,dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21675: 0040F7AC: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L21732: 0040F848: FF 15 24 87 48 00  call        dword ptr ds:[00488724h]    ; ole32.dll!CoCreateInstance
+  L22621: 00410117: FF 15 10 80 48 00  call        dword ptr ds:[00488010h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L22654: 00410187: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L27044: 00412C16: FF 15 90 87 48 00  call        dword ptr ds:[00488790h]    ; pxMpg2PartialEditor.dll!CanAppointTopFile
+  L29448: 0041491A: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L30216: 0041528E: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L31367: 0041602B: FF 15 F4 83 48 00  call        dword ptr ds:[004883F4h]    ; MpgBasic.dll!?SetDefault@_ETM_VIDENCSET@@QAEXW4ETM_TVSYSTYP@@W4ETM_ENCTYP@@@Z
+  L31370: 00416036: FF 15 FC 83 48 00  call        dword ptr ds:[004883FCh]    ; MpgBasic.dll!?SetDefault@_ETM_AUDENCSET@@QAEXW4ETM_ENCTYP@@@Z
+  L31382: 00416063: FF 24 85 C8 64 41  jmp         dword ptr [eax*4+004164C8h]    ; "u`A"
+  L31425: 0041610B: 8B 3D 1C 84 48 00  mov         edi,dword ptr ds:[0048841Ch]    ; MpgBasic.dll!??4CCustomString@@QAEABU0@QBD@Z
+  L31471: 004161A5: FF 15 30 80 48 00  call        dword ptr ds:[00488030h]    ; EncoderInterface.dll!??0CRawDataEncoderInterface@@QAE@ABU_stETM_ENCODERINTERFACEPARAMS@@PAJ@Z
+  L31494: 004161F8: FF 15 40 80 48 00  call        dword ptr ds:[00488040h]    ; EncoderInterface.dll!?SetAudioProps@CRawDataEncoderInterface@@QAEJPAUtWAVEFORMATEX@@K@Z
+  L31647: 00416396: FF 15 38 80 48 00  call        dword ptr ds:[00488038h]    ; EncoderInterface.dll!?StartMultiplex@CRawDataEncoderInterface@@QAEJXZ
+  L31648: 0041639C: 8B 3D 48 80 48 00  mov         edi,dword ptr ds:[00488048h]    ; EncoderInterface.dll!?DoMultiplex@CRawDataEncoderInterface@@QAEJKPAKPAH@Z
+  L31671: 004163E2: FF 15 3C 80 48 00  call        dword ptr ds:[0048803Ch]    ; EncoderInterface.dll!?FinishMultiplex@CRawDataEncoderInterface@@QAEJXZ
+  L31675: 004163EE: FF 15 44 80 48 00  call        dword ptr ds:[00488044h]    ; EncoderInterface.dll!??1CRawDataEncoderInterface@@QAE@XZ
+  L31692: 00416425: 8B 35 F0 83 48 00  mov         esi,dword ptr ds:[004883F0h]    ; MpgBasic.dll!??1CCustomString@@QAE@XZ
+  L31771: 0041650E: 8B 3D F0 83 48 00  mov         edi,dword ptr ds:[004883F0h]    ; MpgBasic.dll!??1CCustomString@@QAE@XZ
+  L32398: 00416C7E: FF 15 2C 80 48 00  call        dword ptr ds:[0048802Ch]    ; EncoderInterface.dll!?ProcessOneAudioBuffer@CRawDataEncoderInterface@@QAEJPAEKK@Z
+  L32528: 00416E0A: FF 15 2C 80 48 00  call        dword ptr ds:[0048802Ch]    ; EncoderInterface.dll!?ProcessOneAudioBuffer@CRawDataEncoderInterface@@QAEJPAEKK@Z
+  L33058: 0041747E: FF 15 34 80 48 00  call        dword ptr ds:[00488034h]    ; EncoderInterface.dll!?SetDirectDrawInterfaces@CRawDataEncoderInterface@@QAEJPAUIDirectDraw@@PAUIDirectDrawSurface@@@Z
+  L36871: 0041A168: FF 15 84 87 48 00  call        dword ptr ds:[00488784h]    ; pxMpg2PartialEditor.dll!GetOneFrameVideoPTS
+  L43405: 0041ED16: FF 15 5C 86 48 00  call        dword ptr ds:[0048865Ch]    ; USER32.dll!FillRect
+  L45185: 00420163: FF 15 20 86 48 00  call        dword ptr ds:[00488620h]    ; USER32.dll!PtInRect
+  L47062: 00421685: FF 15 04 86 48 00  call        dword ptr ds:[00488604h]    ; USER32.dll!GetCapture
+  L48331: 004223D7: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L48861: 00422A07: FF 15 AC 83 48 00  call        dword ptr ds:[004883ACh]    ; KERNEL32.dll!LoadLibraryA
+  L50662: 00423E4B: 8B 3D 0C 80 48 00  mov         edi,dword ptr ds:[0048800Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L50705: 00423EAF: FF 15 00 80 48 00  call        dword ptr ds:[00488000h]    ; ADVAPI32.dll!RegSetValueExA
+  L50777: 00423F72: FF 15 00 80 48 00  call        dword ptr ds:[00488000h]    ; ADVAPI32.dll!RegSetValueExA
+  L50842: 00424016: 8B 1D 0C 80 48 00  mov         ebx,dword ptr ds:[0048800Ch]    ; ADVAPI32.dll!RegQueryValueExA
+  L50878: 00424061: FF 15 00 80 48 00  call        dword ptr ds:[00488000h]    ; ADVAPI32.dll!RegSetValueExA
+  L50931: 004240F5: FF 15 00 80 48 00  call        dword ptr ds:[00488000h]    ; ADVAPI32.dll!RegSetValueExA
+  L51513: 00424805: FF 15 24 83 48 00  call        dword ptr ds:[00488324h]    ; KERNEL32.dll!GetVersionExA
+  L57190: 0042877D: 8B 35 04 80 48 00  mov         esi,dword ptr ds:[00488004h]    ; ADVAPI32.dll!RegCreateKeyExA
+  L78169: 00438167: FF 15 94 81 48 00  call        dword ptr ds:[00488194h]    ; KERNEL32.dll!GlobalHandle
+  L108245: 0044E8F4: FF 15 CC 83 48 00  call        dword ptr ds:[004883CCh]    ; KERNEL32.dll!CreateFileMappingA
+  L123842: 00459AF4: FF 25 60 81 48 00  jmp         dword ptr ds:[00488160h]    ; ImageMixerFormat.dll!ord#3
+  L123843: 00459AFA: FF 25 64 81 48 00  jmp         dword ptr ds:[00488164h]    ; ImageMixerFormat.dll!ord#7
+  L123844: 00459B00: FF 25 68 81 48 00  jmp         dword ptr ds:[00488168h]    ; ImageMixerFormat.dll!ord#8
+  L123845: 00459B06: FF 25 6C 81 48 00  jmp         dword ptr ds:[0048816Ch]    ; ImageMixerFormat.dll!ord#6
+  L123846: 00459B0C: FF 25 70 81 48 00  jmp         dword ptr ds:[00488170h]    ; ImageMixerFormat.dll!ord#2
+  L123847: 00459B12: FF 25 74 81 48 00  jmp         dword ptr ds:[00488174h]    ; ImageMixerFormat.dll!ord#11
+  L123848: 00459B18: FF 25 78 81 48 00  jmp         dword ptr ds:[00488178h]    ; ImageMixerFormat.dll!ord#13
+  L123849: 00459B1E: FF 25 7C 81 48 00  jmp         dword ptr ds:[0048817Ch]    ; ImageMixerFormat.dll!ord#10
+  L123850: 00459B24: FF 25 80 81 48 00  jmp         dword ptr ds:[00488180h]    ; ImageMixerFormat.dll!ord#5
+  L123851: 00459B2A: FF 25 84 81 48 00  jmp         dword ptr ds:[00488184h]    ; ImageMixerFormat.dll!ord#4
+  L123852: 00459B30: FF 25 20 80 48 00  jmp         dword ptr ds:[00488020h]    ; DDRAW.dll!DirectDrawCreate
+  L123853: 00459B36: FF 25 A0 87 48 00  jmp         dword ptr ds:[004887A0h]    ; px_filter.dll!FLT_Term
+  L123854: 00459B3C: FF 25 9C 87 48 00  jmp         dword ptr ds:[0048879Ch]    ; px_filter.dll!FLT_Do
+  L123855: 00459B42: FF 25 98 87 48 00  jmp         dword ptr ds:[00488798h]    ; px_filter.dll!FLT_Init
+  L123857: 00459B4E: FF 25 54 84 48 00  jmp         dword ptr ds:[00488454h]    ; PxScalingFilter.dll!ChangeScaleKmd
+  L134957: 0046116E: FF 15 74 86 48 00  call        dword ptr ds:[00488674h]    ; USER32.dll!IsDialogMessageA
+  L138022: 00463172: FF 15 E8 81 48 00  call        dword ptr ds:[004881E8h]    ; KERNEL32.dll!GetVersion
+  L147447: 004690E6: FF 15 B4 82 48 00  call        dword ptr ds:[004882B4h]    ; KERNEL32.dll!VirtualAlloc
+  L151408: 0046BC85: FF 15 D8 82 48 00  call        dword ptr ds:[004882D8h]    ; KERNEL32.dll!UnhandledExceptionFilter
+  L154466: 0046DC26: FF 15 F8 82 48 00  call        dword ptr ds:[004882F8h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L156626: 0046F167: FF 15 9C 83 48 00  call        dword ptr ds:[0048839Ch]    ; KERNEL32.dll!InterlockedIncrement
+  L156627: 0046F16D: 8B 3D 98 83 48 00  mov         edi,dword ptr ds:[00488398h]    ; KERNEL32.dll!InterlockedDecrement
+  L159283: 00470CB8: FF 25 64 82 48 00  jmp         dword ptr ds:[00488264h]    ; KERNEL32.dll!RtlUnwind
+  L160212: 0047165D: FF 15 94 85 48 00  call        dword ptr ds:[00488594h]    ; USER32.dll!GetWindowLongA
+  L160214: 00471665: 8B 3D 64 85 48 00  mov         edi,dword ptr ds:[00488564h]    ; USER32.dll!SetWindowLongA
+  L160215: 0047166B: 8B 1D 54 85 48 00  mov         ebx,dword ptr ds:[00488554h]    ; USER32.dll!RemovePropA
+  L160258: 004716D3: 8B 3D BC 85 48 00  mov         edi,dword ptr ds:[004885BCh]    ; USER32.dll!GetPropA
+  L160629: 00471A16: FF 15 40 83 48 00  call        dword ptr ds:[00488340h]    ; KERNEL32.dll!EnterCriticalSection
+  L164301: 0047416D: FF 15 8C 84 48 00  call        dword ptr ds:[0048848Ch]    ; USER32.dll!BeginPaint
+  L167338: 00476166: FF 15 AC 85 48 00  call        dword ptr ds:[004885ACh]    ; USER32.dll!GetSystemMetrics
+  L169452: 00477816: FF 15 14 85 48 00  call        dword ptr ds:[00488514h]    ; USER32.dll!RegisterClassA
+  L174970: 0047B164: FF 15 AC 81 48 00  call        dword ptr ds:[004881ACh]    ; KERNEL32.dll!SetFilePointer
+  L179392: 0047DE16: 8B 1D 60 86 48 00  mov         ebx,dword ptr ds:[00488660h]    ; USER32.dll!GetParent
+  L179726: 0047E169: 8B 35 64 86 48 00  mov         esi,dword ptr ds:[00488664h]    ; USER32.dll!SendMessageA
+  L183073: 00480655: FF 15 F8 86 48 00  call        dword ptr ds:[004886F8h]    ; ole32.dll!CoRegisterMessageFilter
+  L184661: 00481607: FF 15 E0 86 48 00  call        dword ptr ds:[004886E0h]    ; ole32.dll!OleIsCurrentClipboard
+  L184683: 0048163A: FF 15 18 87 48 00  call        dword ptr ds:[00488718h]    ; ole32.dll!CoTaskMemFree
+  L184686: 00481644: FF 15 10 87 48 00  call        dword ptr ds:[00488710h]    ; ole32.dll!ReleaseStgMedium
+=== PixeDump_ax_ann.asm (35 hits) ===
+  L588: 1000142F: 68 60 41 01 10     push        10014160h    ; "   Start time (%s)"
+  L759: 10001639: 68 A8 40 01 10     push        100140A8h    ; "   Type changed (%d)"
+  L780: 1000167B: 8B 3D 30 E0 00 10  mov         edi,dword ptr ds:[1000E030h]    ; KERNEL32.dll!lstrcatA
+  L820: 100016D8: 68 7C 40 01 10     push        1001407Ch    ; "   %2x %2x %2x %2x %2x %2x %2x %2x %2x %2x"
+  L1543: 10001DC3: FF 15 40 E0 00 10  call        dword ptr ds:[1000E040h]    ; KERNEL32.dll!CreateFileA
+  L1643: ; === EXPORT: DllRegisterServer ===
+  L2076: 10002241: FF 15 54 E0 00 10  call        dword ptr ds:[1000E054h]    ; KERNEL32.dll!GetVersionExA
+  L2099: 10002293: FF 15 30 E1 00 10  call        dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L2116: 100022C2: FF 15 30 E1 00 10  call        dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L3622: 100030B8: FF 15 30 E1 00 10  call        dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L3664: 10003129: FF 15 30 E1 00 10  call        dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L9951: 10006B6D: FF 15 90 E0 00 10  call        dword ptr ds:[1000E090h]    ; KERNEL32.dll!VirtualAlloc
+  L10394: 10006F8E: FF 15 9C E0 00 10  call        dword ptr ds:[1000E09Ch]    ; KERNEL32.dll!LoadLibraryA
+  L12425: 10008161: FF 15 78 E0 00 10  call        dword ptr ds:[1000E078h]    ; KERNEL32.dll!SetEvent
+  L12429: 1000816D: FF 15 80 E0 00 10  call        dword ptr ds:[1000E080h]    ; KERNEL32.dll!WaitForSingleObject
+  L12739: 10008416: FF 15 80 E0 00 10  call        dword ptr ds:[1000E080h]    ; KERNEL32.dll!WaitForSingleObject
+  L14031: 10009013: FF 15 54 E0 00 10  call        dword ptr ds:[1000E054h]    ; KERNEL32.dll!GetVersionExA
+  L18898: 1000BB8E: FF 15 0C E0 00 10  call        dword ptr ds:[1000E00Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L18947: 1000BC0C: FF 15 18 E0 00 10  call        dword ptr ds:[1000E018h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L18975: 1000BC5C: 8B 1D 00 E0 00 10  mov         ebx,dword ptr ds:[1000E000h]    ; ADVAPI32.dll!RegCreateKeyA
+  L18993: 1000BC92: 8B 2D 04 E0 00 10  mov         ebp,dword ptr ds:[1000E004h]    ; ADVAPI32.dll!RegSetValueA
+  L19093: 1000BD96: FF 15 08 E0 00 10  call        dword ptr ds:[1000E008h]    ; ADVAPI32.dll!RegSetValueExA
+  L19320: 1000BFDD: 8B 3D 30 E1 00 10  mov         edi,dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L19447: 1000C135: 8B 1D 30 E1 00 10  mov         ebx,dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L19538: 1000C218: 8B 2D 30 E1 00 10  mov         ebp,dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+  L20801: 1000CCA8: FF 25 40 E0 00 10  jmp         dword ptr ds:[1000E040h]    ; KERNEL32.dll!CreateFileA
+  L20806: 1000CCC6: FF 25 54 E0 00 10  jmp         dword ptr ds:[1000E054h]    ; KERNEL32.dll!GetVersionExA
+  L20821: 1000CD20: FF 25 90 E0 00 10  jmp         dword ptr ds:[1000E090h]    ; KERNEL32.dll!VirtualAlloc
+  L20824: 1000CD32: FF 25 9C E0 00 10  jmp         dword ptr ds:[1000E09Ch]    ; KERNEL32.dll!LoadLibraryA
+  L20845: 1000CDB0: FF 25 18 E0 00 10  jmp         dword ptr ds:[1000E018h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L20848: 1000CDC2: FF 25 0C E0 00 10  jmp         dword ptr ds:[1000E00Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L20849: 1000CDC8: FF 25 08 E0 00 10  jmp         dword ptr ds:[1000E008h]    ; ADVAPI32.dll!RegSetValueExA
+  L20850: 1000CDCE: FF 25 04 E0 00 10  jmp         dword ptr ds:[1000E004h]    ; ADVAPI32.dll!RegSetValueA
+  L20851: 1000CDD4: FF 25 00 E0 00 10  jmp         dword ptr ds:[1000E000h]    ; ADVAPI32.dll!RegCreateKeyA
+  L20853: 1000CDE0: FF 25 30 E1 00 10  jmp         dword ptr ds:[1000E130h]    ; ole32.dll!CoCreateInstance
+=== PxDVDMRd_ann.asm (58 hits) ===
+  L2121: 100021ED: FF 15 04 F0 01 10  call        dword ptr ds:[1001F004h]    ; KERNEL32.dll!CreateFileA
+  L2178: 1000228D: FF 15 04 F0 01 10  call        dword ptr ds:[1001F004h]    ; KERNEL32.dll!CreateFileA
+  L2551: 100025FD: BF 64 F1 01 10     mov         edi,1001F164h    ; "USRTYPE1"
+  L3690: 10002FC7: FF 15 34 F0 01 10  call        dword ptr ds:[1001F034h]    ; KERNEL32.dll!GetVersionExA
+  L3699: 10002FE5: 68 10 12 02 10     push        10021210h    ; "sonypvi2.dll"
+  L3700: 10002FEA: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L3703: 10002FF5: 68 00 12 02 10     push        10021200h    ; "sonypvi1.dll"
+  L3704: 10002FFA: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L3705: 10003000: 68 F0 11 02 10     push        100211F0h    ; "DdxCreateFile"
+  L3710: 1000300E: 68 DC 11 02 10     push        100211DCh    ; "DdxFindFirstFile"
+  L3715: 1000301C: 68 CC 11 02 10     push        100211CCh    ; "DdxCloseHandle"
+  L3721: 1000302D: 68 BC 11 02 10     push        100211BCh    ; "DdxFindClose"
+  L3770: 100030C7: 68 60 11 02 10     push        10021160h    ; "dvrMediaLock"
+  L3819: 10003161: 68 E0 10 02 10     push        100210E0h    ; "dvrGetSectorCopyright"
+  L3934: 1000325F: BF 28 12 02 10     mov         edi,10021228h    ; "Ddx@@"
+  L7369: 100056C1: 68 7C 13 02 10     push        1002137Ch    ; "PxScalingFilter.dll"
+  L7370: 100056C6: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L7508: 10005826: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L7839: 10005B90: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L8465: 100062CC: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L15687: 1000ADE3: A1 3C 15 02 10     mov         eax,dword ptr ds:[1002153Ch]    ; "Ddx@@@"
+  L16127: ; === EXPORT: InitDVDMultiReader ===
+  L16185: ; === EXPORT: TermDVDMultiReader ===
+  L31648: 10015C6D: FF 15 74 F0 01 10  call        dword ptr ds:[1001F074h]    ; KERNEL32.dll!GetVersion
+  L32604: 10016672: FF 15 80 F0 01 10  call        dword ptr ds:[1001F080h]    ; KERNEL32.dll!TlsAlloc
+  L32618: 1001669A: FF 15 7C F0 01 10  call        dword ptr ds:[1001F07Ch]    ; KERNEL32.dll!TlsSetValue
+  L32624: 100166AB: FF 15 78 F0 01 10  call        dword ptr ds:[1001F078h]    ; KERNEL32.dll!GetCurrentThreadId
+  L32639: 100166D0: FF 15 84 F0 01 10  call        dword ptr ds:[1001F084h]    ; KERNEL32.dll!TlsFree
+  L32651: 100166F3: FF 15 A8 F0 01 10  call        dword ptr ds:[1001F0A8h]    ; KERNEL32.dll!GetLastError
+  L32654: 10016701: FF 15 88 F0 01 10  call        dword ptr ds:[1001F088h]    ; KERNEL32.dll!TlsGetValue
+  L32668: 10016725: FF 15 7C F0 01 10  call        dword ptr ds:[1001F07Ch]    ; KERNEL32.dll!TlsSetValue
+  L32674: 10016736: FF 15 78 F0 01 10  call        dword ptr ds:[1001F078h]    ; KERNEL32.dll!GetCurrentThreadId
+  L32682: 1001674D: FF 15 0C F0 01 10  call        dword ptr ds:[1001F00Ch]    ; KERNEL32.dll!SetLastError
+  L32695: 10016770: FF 15 88 F0 01 10  call        dword ptr ds:[1001F088h]    ; KERNEL32.dll!TlsGetValue
+  L32746: 100167F0: FF 15 7C F0 01 10  call        dword ptr ds:[1001F07Ch]    ; KERNEL32.dll!TlsSetValue
+  L32818: 100168B9: FF 15 8C F0 01 10  call        dword ptr ds:[1001F08Ch]    ; KERNEL32.dll!GetModuleHandleA
+  L32840: 100168FB: FF 15 34 F0 01 10  call        dword ptr ds:[1001F034h]    ; KERNEL32.dll!GetVersionExA
+  L32855: 1001692B: 68 B0 F4 01 10     push        1001F4B0h    ; "__MSVCRT_HEAP_SELECT"
+  L32856: 10016930: FF 15 94 F0 01 10  call        dword ptr ds:[1001F094h]    ; KERNEL32.dll!GetEnvironmentVariableA
+  L32876: 1001696A: 68 98 F4 01 10     push        1001F498h    ; "__GLOBAL_HEAP_SELECTED"
+  L32887: 10016990: FF 15 90 F0 01 10  call        dword ptr ds:[1001F090h]    ; KERNEL32.dll!GetModuleFileNameA
+  L32955: 10016A35: FF 15 9C F0 01 10  call        dword ptr ds:[1001F09Ch]    ; KERNEL32.dll!HeapCreate
+  L32973: 10016A74: FF 15 98 F0 01 10  call        dword ptr ds:[1001F098h]    ; KERNEL32.dll!HeapDestroy
+  L32988: 10016A97: 8B 2D 54 F0 01 10  mov         ebp,dword ptr ds:[1001F054h]    ; KERNEL32.dll!HeapFree
+  L32991: 10016AA4: 8B 3D A0 F0 01 10  mov         edi,dword ptr ds:[1001F0A0h]    ; KERNEL32.dll!VirtualFree
+  L33026: 10016B0E: FF 15 A0 F0 01 10  call        dword ptr ds:[1001F0A0h]    ; KERNEL32.dll!VirtualFree
+  L33031: 10016B20: FF 15 98 F0 01 10  call        dword ptr ds:[1001F098h]    ; KERNEL32.dll!HeapDestroy
+  L33038: 10016B36: FF 15 58 F0 01 10  call        dword ptr ds:[1001F058h]    ; KERNEL32.dll!HeapAlloc
+  L33272: 10016DDC: 8B 35 A0 F0 01 10  mov         esi,dword ptr ds:[1001F0A0h]    ; KERNEL32.dll!VirtualFree
+  L33309: 10016E61: FF 15 54 F0 01 10  call        dword ptr ds:[1001F054h]    ; KERNEL32.dll!HeapFree
+  L33654: 10017244: FF 15 A4 F0 01 10  call        dword ptr ds:[1001F0A4h]    ; KERNEL32.dll!VirtualAlloc
+  L33708: 100172D0: FF 15 A4 F0 01 10  call        dword ptr ds:[1001F0A4h]    ; KERNEL32.dll!VirtualAlloc
+  L34044: 100176A1: 8B 2D A4 F0 01 10  mov         ebp,dword ptr ds:[1001F0A4h]    ; KERNEL32.dll!VirtualAlloc
+  L34398: 10017AA3: FF 15 A4 F0 01 10  call        dword ptr ds:[1001F0A4h]    ; KERNEL32.dll!VirtualAlloc
+  L36291: 10018DDF: FF 15 C0 F0 01 10  call        dword ptr ds:[1001F0C0h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L36295: 10018DF1: FF 15 C0 F0 01 10  call        dword ptr ds:[1001F0C0h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L41262: 1001C021: FF 15 2C F0 01 10  call        dword ptr ds:[1001F02Ch]    ; KERNEL32.dll!LoadLibraryA
+  L44495: 1001E0E4: FF 25 50 F0 01 10  jmp         dword ptr ds:[1001F050h]    ; KERNEL32.dll!RtlUnwind
+=== PxNT2KCL_ann.asm (51 hits) ===
+  L166: 100010F0: FF 15 58 F1 00 10  call        dword ptr ds:[1000F158h]    ; KERNEL32.dll!CreateFileA
+  L201: 1000116A: FF 15 D0 F1 00 10  call        dword ptr ds:[1000F1D0h]    ; KERNEL32.dll!CloseHandle
+  L334: 10001333: 68 04 D0 04 00     push        4D004h
+  L337: 1000133C: FF 15 0C F1 00 10  call        dword ptr ds:[1000F10Ch]    ; KERNEL32.dll!DeviceIoControl
+  L457: 100014D9: 68 04 D0 04 00     push        4D004h
+  L464: 100014F1: FF 15 0C F1 00 10  call        dword ptr ds:[1000F10Ch]    ; KERNEL32.dll!DeviceIoControl
+  L561: 1000160F: FF 15 08 F1 00 10  call        dword ptr ds:[1000F108h]    ; KERNEL32.dll!LeaveCriticalSection
+  L1964: 1000249B: FF 15 64 F1 00 10  call        dword ptr ds:[1000F164h]    ; KERNEL32.dll!GetVersion
+  L4226: 10003C16: FF 15 A4 F0 00 10  call        dword ptr ds:[1000F0A4h]    ; KERNEL32.dll!HeapReAlloc
+  L5100: 100044C4: FF 15 C4 F1 00 10  call        dword ptr ds:[1000F1C4h]    ; KERNEL32.dll!GetVersionExA
+  L7126: 10005AD6: FF 15 D4 F0 00 10  call        dword ptr ds:[1000F0D4h]    ; KERNEL32.dll!VirtualAlloc
+  L7180: 10005B62: FF 15 D4 F0 00 10  call        dword ptr ds:[1000F0D4h]    ; KERNEL32.dll!VirtualAlloc
+  L7516: 10005F33: 8B 2D D4 F0 00 10  mov         ebp,dword ptr ds:[1000F0D4h]    ; KERNEL32.dll!VirtualAlloc
+  L7870: 10006335: FF 15 D4 F0 00 10  call        dword ptr ds:[1000F0D4h]    ; KERNEL32.dll!VirtualAlloc
+  L8380: 10006853: FF 15 DC F0 00 10  call        dword ptr ds:[1000F0DCh]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L8384: 10006865: FF 15 DC F0 00 10  call        dword ptr ds:[1000F0DCh]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L9396: 100071DA: FF 15 20 F1 00 10  call        dword ptr ds:[1000F120h]    ; KERNEL32.dll!LoadLibraryA
+  L10245: 100079D6: FF 25 8C F0 00 10  jmp         dword ptr ds:[1000F08Ch]    ; KERNEL32.dll!RtlUnwind
+  L10280: 10007A44: FF 15 6C F1 00 10  call        dword ptr ds:[1000F16Ch]    ; KERNEL32.dll!lstrcpynA
+  L10293: 10007A67: C7 45 FC C0 65 01  mov         dword ptr [ebp-4],100165C0h    ; L"mNT"
+  L12433: 1000907B: FF 15 68 F1 00 10  call        dword ptr ds:[1000F168h]    ; KERNEL32.dll!lstrlenA
+  L12483: 100090F3: FF 15 68 F1 00 10  call        dword ptr ds:[1000F168h]    ; KERNEL32.dll!lstrlenA
+  L13952: 1000A116: FF 15 1C F3 00 10  call        dword ptr ds:[1000F31Ch]    ; USER32.dll!SendMessageA
+  L14500: 1000A6CF: FF 15 64 F1 00 10  call        dword ptr ds:[1000F164h]    ; KERNEL32.dll!GetVersion
+  L15497: 1000B129: 83 25 5C 66 01 10  and         dword ptr ds:[1001665Ch],0    ; L"ame"
+  L15945: 1000B5A0: FF 15 20 F1 00 10  call        dword ptr ds:[1000F120h]    ; KERNEL32.dll!LoadLibraryA
+  L16537: 1000BBFB: FF 15 68 F1 00 10  call        dword ptr ds:[1000F168h]    ; KERNEL32.dll!lstrlenA
+  L16576: 1000BC69: FF 15 60 F1 00 10  call        dword ptr ds:[1000F160h]    ; KERNEL32.dll!GlobalFlags
+  L17540: 1000C5DA: FF 15 04 F0 00 10  call        dword ptr ds:[1000F004h]    ; ADVAPI32.dll!RegSetValueExA
+  L18078: 1000CC16: 8B 3D AC F2 00 10  mov         edi,dword ptr ds:[1000F2ACh]    ; USER32.dll!UnhookWindowsHookEx
+  L19138: 1000D754: FF 15 68 F1 00 10  call        dword ptr ds:[1000F168h]    ; KERNEL32.dll!lstrlenA
+  L19144: 1000D766: FF 15 6C F1 00 10  call        dword ptr ds:[1000F16Ch]    ; KERNEL32.dll!lstrcpynA
+  L19156: 1000D786: FF 15 64 F1 00 10  call        dword ptr ds:[1000F164h]    ; KERNEL32.dll!GetVersion
+  L19267: 1000D8C5: FF 15 00 F0 00 10  call        dword ptr ds:[1000F000h]    ; ADVAPI32.dll!RegOpenKeyExA
+  L19280: 1000D8DF: 8B 1D 0C F0 00 10  mov         ebx,dword ptr ds:[1000F00Ch]    ; ADVAPI32.dll!RegCreateKeyExA
+  L19338: 1000D95B: FF 15 0C F0 00 10  call        dword ptr ds:[1000F00Ch]    ; ADVAPI32.dll!RegCreateKeyExA
+  L19401: 1000DA1F: B9 00 65 01 10     mov         ecx,10016500h    ; L"ompanyName"
+  L19421: 1000DA54: B9 00 65 01 10     mov         ecx,10016500h    ; L"ompanyName"
+  L19429: 1000DA6F: B9 D8 64 01 10     mov         ecx,100164D8h    ; L"nfo"
+  L19444: 1000DA9B: B9 D8 64 01 10     mov         ecx,100164D8h    ; L"nfo"
+  L19467: 1000DAE8: B9 00 65 01 10     mov         ecx,10016500h    ; L"ompanyName"
+  L19479: 1000DB0F: B9 00 65 01 10     mov         ecx,10016500h    ; L"ompanyName"
+  L19486: 1000DB28: B9 D8 64 01 10     mov         ecx,100164D8h    ; L"nfo"
+  L19498: 1000DB4F: B9 D8 64 01 10     mov         ecx,100164D8h    ; L"nfo"
+  L19507: 1000DB71: B9 C0 65 01 10     mov         ecx,100165C0h    ; L"mNT"
+  L19514: 1000DB88: B9 C0 65 01 10     mov         ecx,100165C0h    ; L"mNT"
+  L19522: 1000DBA9: B9 28 65 01 10     mov         ecx,10016528h    ; L"escription"
+  L19529: 1000DBC0: B9 28 65 01 10     mov         ecx,10016528h    ; L"escription"
+  L19598: 1000DC92: F6 05 58 66 01 10  test        byte ptr ds:[10016658h],1    ; L"ename"
+  L19601: 1000DC9B: 80 0D 58 66 01 10  or          byte ptr ds:[10016658h],1    ; L"ename"
+  L19666: 1000DD5F: FF 15 64 F1 00 10  call        dword ptr ds:[1000F164h]    ; KERNEL32.dll!GetVersion
+=== VroToMpeg_dll_ann.asm (11 hits) ===
+  L41337: 0041B169: 0F AF 15 B0 F0 42  imul        edx,dword ptr ds:[0042F0B0h]    ; "63C3"
+  L62195: 00428AB6: FF 25 8C 90 43 00  jmp         dword ptr ds:[0043908Ch]    ; ADVAPI32.DLL!RegOpenKeyExA
+  L62196: 00428ABC: FF 25 90 90 43 00  jmp         dword ptr ds:[00439090h]    ; ADVAPI32.DLL!RegQueryValueExA
+  L62202: 00428AD6: FF 25 D4 91 43 00  jmp         dword ptr ds:[004391D4h]    ; KERNEL32.DLL!CreateFileA
+  L62233: 00428B90: FF 25 50 92 43 00  jmp         dword ptr ds:[00439250h]    ; KERNEL32.DLL!GetVersion
+  L62234: 00428B96: FF 25 54 92 43 00  jmp         dword ptr ds:[00439254h]    ; KERNEL32.DLL!GetVersionExA
+  L62247: 00428BE4: FF 25 88 92 43 00  jmp         dword ptr ds:[00439288h]    ; KERNEL32.DLL!LoadLibraryA
+  L62248: 00428BEA: FF 25 8C 92 43 00  jmp         dword ptr ds:[0043928Ch]    ; KERNEL32.DLL!LoadLibraryExA
+  L62255: 00428C14: FF 25 A8 92 43 00  jmp         dword ptr ds:[004392A8h]    ; KERNEL32.DLL!RtlUnwind
+  L62264: 00428C4A: FF 25 CC 92 43 00  jmp         dword ptr ds:[004392CCh]    ; KERNEL32.DLL!UnhandledExceptionFilter
+  L62266: 00428C56: FF 25 D4 92 43 00  jmp         dword ptr ds:[004392D4h]    ; KERNEL32.DLL!VirtualAlloc
+=== dvdcdlib_dll_ann.asm (55 hits) ===
+  L1291: 10001B15: C7 46 04 C4 70 02  mov         dword ptr [esi+4],100270C4h    ; "PIXELA_DVD_VOLUME"
+  L1295: 10001B21: C7 46 08 AC 70 02  mov         dword ptr [esi+8],100270ACh    ; "PIXELA_DVD_VOLUME_SET"
+  L6389: 1000501D: C7 06 68 71 02 10  mov         dword ptr [esi],10027168h    ; "CD0001"
+  L14695: 1000AB08: FF 15 9C 30 02 10  call        dword ptr ds:[1002309Ch]    ; KERNEL32.dll!CreateFileA
+  L23296: 1001016A: 8B 0D 48 75 02 10  mov         ecx,dword ptr ds:[10027548h]    ; "BEA01"
+  L32500: 1001602A: 68 D4 71 02 10     push        100271D4h    ; "KARINFO."
+  L32593: 10016137: BF BC 71 02 10     mov         edi,100271BCh    ; "KARAOKE"
+  L32610: 10016161: BE BC 71 02 10     mov         esi,100271BCh    ; "KARAOKE"
+  L32705: 10016267: 68 D4 71 02 10     push        100271D4h    ; "KARINFO."
+  L32814: 1001635D: 68 44 76 02 10     push        10027644h    ; "ITEM%04d.DAT"
+  L32834: 100163A1: BF 80 71 02 10     mov         edi,10027180h    ; "/SEGMENT"
+  L32850: 100163C8: BE 80 71 02 10     mov         esi,10027180h    ; "/SEGMENT"
+  L32895: 10016451: BF 80 71 02 10     mov         edi,10027180h    ; "/SEGMENT"
+  L32911: 10016478: BE 80 71 02 10     mov         esi,10027180h    ; "/SEGMENT"
+  L33136: 100166AB: 68 88 76 02 10     push        10027688h    ; "AVSEQ%02d.DAT"
+  L33149: 100166D7: BF 78 71 02 10     mov         edi,10027178h    ; "/MPEGAV"
+  L33156: 100166E7: 68 78 71 02 10     push        10027178h    ; "/MPEGAV"
+  L33194: 10016760: BF 78 71 02 10     mov         edi,10027178h    ; "/MPEGAV"
+  L33210: 10016787: BE 78 71 02 10     mov         esi,10027178h    ; "/MPEGAV"
+  L33348: 10016909: BF A8 71 02 10     mov         edi,100271A8h    ; "MPEGAV"
+  L33364: 10016930: BE A8 71 02 10     mov         esi,100271A8h    ; "MPEGAV"
+  L33545: 10016B0A: 68 98 76 02 10     push        10027698h    ; "AUDIO%02d.DAT"
+  L33558: 10016B36: BF 70 71 02 10     mov         edi,10027170h    ; "/CDDA"
+  L33565: 10016B46: 68 70 71 02 10     push        10027170h    ; "/CDDA"
+  L33603: 10016BBF: BF 70 71 02 10     mov         edi,10027170h    ; "/CDDA"
+  L33619: 10016BE6: BE 70 71 02 10     mov         esi,10027170h    ; "/CDDA"
+  L33757: 10016D66: BF A0 71 02 10     mov         edi,100271A0h    ; "CDDA"
+  L33773: 10016D8D: BE A0 71 02 10     mov         esi,100271A0h    ; "CDDA"
+  L33999: 10016FCF: BF F4 72 02 10     mov         edi,100272F4h    ; ".."
+  L34007: 10016FE2: 68 F4 72 02 10     push        100272F4h    ; ".."
+  L34013: 10016FF4: BF F4 72 02 10     mov         edi,100272F4h    ; ".."
+  L34528: 10017544: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L34554: 1001758E: BE 28 77 02 10     mov         esi,10027728h    ; "*Pixela Corporation"
+  L34956: 100179A9: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L34966: 100179C3: 68 28 77 02 10     push        10027728h    ; "*Pixela Corporation"
+  L35122: 10017B66: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L35144: 10017BAB: BE 28 77 02 10     mov         esi,10027728h    ; "*Pixela Corporation"
+  L35279: 10017D18: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L35293: 10017D47: 68 28 77 02 10     push        10027728h    ; "*Pixela Corporation"
+  L35457: 10017F0B: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L35473: 10017F34: BE 28 77 02 10     mov         esi,10027728h    ; "*Pixela Corporation"
+  L35812: 1001830D: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L35829: 10018339: BE 28 77 02 10     mov         esi,10027728h    ; "*Pixela Corporation"
+  L36094: 10018669: BF 28 77 02 10     mov         edi,10027728h    ; "*Pixela Corporation"
+  L36104: 10018684: 68 28 77 02 10     push        10027728h    ; "*Pixela Corporation"
+  L38821: 1001A227: FF 15 50 30 02 10  call        dword ptr ds:[10023050h]    ; KERNEL32.dll!GetVersion
+  L43211: 1001CF94: FF 15 D4 30 02 10  call        dword ptr ds:[100230D4h]    ; KERNEL32.dll!GetVersionExA
+  L43723: 1001D55B: FF 15 E8 30 02 10  call        dword ptr ds:[100230E8h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L43727: 1001D56D: FF 15 E8 30 02 10  call        dword ptr ds:[100230E8h]    ; KERNEL32.dll!SetUnhandledExceptionFilter
+  L45176: 1001E5B1: FF 15 EC 30 02 10  call        dword ptr ds:[100230ECh]    ; KERNEL32.dll!VirtualAlloc
+  L45230: 1001E63D: FF 15 EC 30 02 10  call        dword ptr ds:[100230ECh]    ; KERNEL32.dll!VirtualAlloc
+  L45566: 1001EA0E: 8B 2D EC 30 02 10  mov         ebp,dword ptr ds:[100230ECh]    ; KERNEL32.dll!VirtualAlloc
+  L45920: 1001EE10: FF 15 EC 30 02 10  call        dword ptr ds:[100230ECh]    ; KERNEL32.dll!VirtualAlloc
+  L47592: 1001FE52: FF 15 10 31 02 10  call        dword ptr ds:[10023110h]    ; KERNEL32.dll!LoadLibraryA
+  L49915: 100215A0: FF 25 3C 30 02 10  jmp         dword ptr ds:[1002303Ch]    ; KERNEL32.dll!RtlUnwind
+=== px_ac3dec_ax_ann.asm (52 hits) ===
+  L798: 10001706: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L904: ; === EXPORT: DllRegisterServer ===
+  L1586: 10001E71: FF 15 C0 C0 00 10  call        dword ptr ds:[1000C0C0h]    ; KERNEL32.dll!GetVersionExA
+  L1609: 10001EC3: FF 15 64 C1 00 10  call        dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L1626: 10001EF2: FF 15 64 C1 00 10  call        dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L3158: 10002D18: FF 15 64 C1 00 10  call        dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L3170: 10002D39: FF 15 6C C1 00 10  call        dword ptr ds:[1000C16Ch]    ; ole32.dll!CoFreeUnusedLibraries
+  L3171: 10002D3F: FF 15 60 C1 00 10  call        dword ptr ds:[1000C160h]    ; ole32.dll!CoUninitialize
+  L3200: 10002D89: FF 15 64 C1 00 10  call        dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L3214: 10002DAE: FF 15 6C C1 00 10  call        dword ptr ds:[1000C16Ch]    ; ole32.dll!CoFreeUnusedLibraries
+  L3215: 10002DB4: FF 15 60 C1 00 10  call        dword ptr ds:[1000C160h]    ; ole32.dll!CoUninitialize
+  L3991: 100034E2: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L9483: 100067CD: FF 15 C4 C0 00 10  call        dword ptr ds:[1000C0C4h]    ; KERNEL32.dll!VirtualAlloc
+  L10494: 1000716B: 8B 35 28 C0 00 10  mov         esi,dword ptr ds:[1000C028h]    ; KERNEL32.dll!LeaveCriticalSection
+  L11607: 10007B8E: FF 15 7C C0 00 10  call        dword ptr ds:[1000C07Ch]    ; KERNEL32.dll!LoadLibraryA
+  L12177: 10008018: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L12228: 1000807A: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L12446: 10008233: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L12491: 1000828F: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L12632: 1000840E: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L12706: 100084BE: FF 15 0C C0 00 10  call        dword ptr ds:[1000C00Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L12755: 1000853C: FF 15 14 C0 00 10  call        dword ptr ds:[1000C014h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L12783: 1000858C: 8B 1D 18 C0 00 10  mov         ebx,dword ptr ds:[1000C018h]    ; ADVAPI32.dll!RegCreateKeyA
+  L12801: 100085C2: 8B 2D 04 C0 00 10  mov         ebp,dword ptr ds:[1000C004h]    ; ADVAPI32.dll!RegSetValueA
+  L12901: 100086C6: FF 15 08 C0 00 10  call        dword ptr ds:[1000C008h]    ; ADVAPI32.dll!RegSetValueExA
+  L13128: 1000890D: 8B 3D 64 C1 00 10  mov         edi,dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L13194: 100089BB: FF 15 6C C1 00 10  call        dword ptr ds:[1000C16Ch]    ; ole32.dll!CoFreeUnusedLibraries
+  L13195: 100089C1: FF 15 60 C1 00 10  call        dword ptr ds:[1000C160h]    ; ole32.dll!CoUninitialize
+  L13255: 10008A65: 8B 1D 64 C1 00 10  mov         ebx,dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L13346: 10008B48: 8B 2D 64 C1 00 10  mov         ebp,dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L14026: 10009168: FF 15 3C C1 00 10  call        dword ptr ds:[1000C13Ch]    ; USER32.dll!PeekMessageA
+  L14126: 10009247: FF 15 60 C1 00 10  call        dword ptr ds:[1000C160h]    ; ole32.dll!CoUninitialize
+  L14472: 10009536: FF 15 60 C1 00 10  call        dword ptr ds:[1000C160h]    ; ole32.dll!CoUninitialize
+  L15505: 10009E85: FF 15 68 C1 00 10  call        dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L15803: 1000A169: FF 15 48 C1 00 10  call        dword ptr ds:[1000C148h]    ; WINMM.dll!timeSetEvent
+  L15810: 1000A183: FF 15 C0 C0 00 10  call        dword ptr ds:[1000C0C0h]    ; KERNEL32.dll!GetVersionExA
+  L17755: 1000B0EF: FF 15 7C C0 00 10  call        dword ptr ds:[1000C07Ch]    ; KERNEL32.dll!LoadLibraryA
+  L17763: 1000B108: 68 0C 31 01 10     push        1001310Ch    ; "DirectDrawCreate"
+  L17768: 1000B115: 68 F4 30 01 10     push        100130F4h    ; "DirectDrawEnumerateA"
+  L17772: 1000B120: 68 DC 30 01 10     push        100130DCh    ; "DirectDrawEnumerateExA"
+  L18274: 1000B570: FF 25 C0 C0 00 10  jmp         dword ptr ds:[1000C0C0h]    ; KERNEL32.dll!GetVersionExA
+  L18294: 1000B5E8: FF 25 C4 C0 00 10  jmp         dword ptr ds:[1000C0C4h]    ; KERNEL32.dll!VirtualAlloc
+  L18297: 1000B5FA: FF 25 7C C0 00 10  jmp         dword ptr ds:[1000C07Ch]    ; KERNEL32.dll!LoadLibraryA
+  L18314: 1000B660: FF 25 14 C0 00 10  jmp         dword ptr ds:[1000C014h]    ; ADVAPI32.dll!RegDeleteKeyA
+  L18317: 1000B672: FF 25 0C C0 00 10  jmp         dword ptr ds:[1000C00Ch]    ; ADVAPI32.dll!RegOpenKeyExA
+  L18318: 1000B678: FF 25 08 C0 00 10  jmp         dword ptr ds:[1000C008h]    ; ADVAPI32.dll!RegSetValueExA
+  L18319: 1000B67E: FF 25 04 C0 00 10  jmp         dword ptr ds:[1000C004h]    ; ADVAPI32.dll!RegSetValueA
+  L18320: 1000B684: FF 25 18 C0 00 10  jmp         dword ptr ds:[1000C018h]    ; ADVAPI32.dll!RegCreateKeyA
+  L18344: 1000B714: FF 25 68 C1 00 10  jmp         dword ptr ds:[1000C168h]    ; ole32.dll!CoTaskMemAlloc
+  L18345: 1000B71A: FF 25 64 C1 00 10  jmp         dword ptr ds:[1000C164h]    ; ole32.dll!CoCreateInstance
+  L18346: 1000B720: FF 25 60 C1 00 10  jmp         dword ptr ds:[1000C160h]    ; ole32.dll!CoUninitialize
+  L18347: 1000B726: FF 25 6C C1 00 10  jmp         dword ptr ds:[1000C16Ch]    ; ole32.dll!CoFreeUnusedLibraries
+=== sonypvd2_sys_ann.asm (55 hits) ===
+  L2013: 00011653: FF 15 28 03 01 00  call        dword ptr ds:[00010328h]    ; ntoskrnl.exe!IoAllocateIrp
+  L2026: 00011675: FF 15 B8 03 01 00  call        dword ptr ds:[000103B8h]    ; ntoskrnl.exe!IoAllocateMdl
+  L2061: 000116DE: FF 15 B8 04 01 00  call        dword ptr ds:[000104B8h]    ; ntoskrnl.exe!IofCallDriver
+  L3883: 00012BDB: 3D 04 D0 04 00     cmp         eax,4D004h
+  L3888: 00012BEF: 3D 14 D0 04 00     cmp         eax,4D014h
+  L4154: 00012F21: B8 04 48 2D 00     mov         eax,2D4804h
+  L4386: 00013214: 2D 08 48 2D 00     sub         eax,2D4808h
+  L4496: 0001335E: 81 7D F8 08 48 2D  cmp         dword ptr [ebp-8],2D4808h
+  L5765: 00014115: 81 EA 04 40 07 00  sub         edx,74004h
+  L6184: 00014664: FF 15 7C 03 01 00  call        dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L6309: 000147F2: FF 15 7C 03 01 00  call        dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L6748: 00014D6D: 81 F9 40 51 33 00  cmp         ecx,335140h
+  L7078: 0001516C: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L7772: 00015916: FF 15 6C 04 01 00  call        dword ptr ds:[0001046Ch]    ; ntoskrnl.exe!RtlUnicodeStringToAnsiString
+  L8045: 00015C25: 81 F9 40 51 33 00  cmp         ecx,335140h
+  L8381: 0001602B: FF 15 A0 03 01 00  call        dword ptr ds:[000103A0h]    ; ntoskrnl.exe!IoSetHardErrorOrVerifyDevice
+  L8509: 000161DD: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8554: 00016274: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8594: 000162E9: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8629: 00016351: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8661: 000163B1: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8708: 0001644D: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8732: 0001648A: FF 15 AC 04 01 00  call        dword ptr ds:[000104ACh]    ; ntoskrnl.exe!ExFreePool
+  L8976: 00016729: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L8987: 00016749: FF 15 38 03 01 00  call        dword ptr ds:[00010338h]    ; ntoskrnl.exe!KeInitializeEvent
+  L9014: 00016796: FF 15 7C 03 01 00  call        dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L9028: 000167C5: FF 15 B8 04 01 00  call        dword ptr ds:[000104B8h]    ; ntoskrnl.exe!IofCallDriver
+  L9038: 000167DE: FF 15 C4 04 01 00  call        dword ptr ds:[000104C4h]    ; ntoskrnl.exe!KeWaitForSingleObject
+  L9085: 0001685F: FF 15 C0 03 01 00  call        dword ptr ds:[000103C0h]    ; ntoskrnl.exe!KeDelayExecutionThread
+  L9092: 00016877: FF 15 AC 04 01 00  call        dword ptr ds:[000104ACh]    ; ntoskrnl.exe!ExFreePool
+  L9097: 0001688A: FF 15 AC 04 01 00  call        dword ptr ds:[000104ACh]    ; ntoskrnl.exe!ExFreePool
+  L9116: 000168B3: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L9137: 000168EE: FF 15 28 03 01 00  call        dword ptr ds:[00010328h]    ; ntoskrnl.exe!IoAllocateIrp
+  L9142: 000168FC: FF 15 A8 03 01 00  call        dword ptr ds:[000103A8h]    ; ntoskrnl.exe!KeBugCheck
+  L9155: 00016928: FF 15 00 03 01 00  call        dword ptr ds:[00010300h]    ; HAL.dll!KeGetCurrentIrql
+  L9159: 00016934: FF 15 14 03 01 00  call        dword ptr ds:[00010314h]    ; HAL.dll!KfRaiseIrql
+  L9164: 00016944: FF 15 B8 04 01 00  call        dword ptr ds:[000104B8h]    ; ntoskrnl.exe!IofCallDriver
+  L9166: 0001694C: FF 15 20 03 01 00  call        dword ptr ds:[00010320h]    ; HAL.dll!KfLowerIrql
+  L9171: 0001695C: FF 15 B8 04 01 00  call        dword ptr ds:[000104B8h]    ; ntoskrnl.exe!IofCallDriver
+  L9533: 00016E09: FF 15 88 03 01 00  call        dword ptr ds:[00010388h]    ; ntoskrnl.exe!IoAllocateErrorLogEntry
+  L9554: 00016E50: FF 15 D0 03 01 00  call        dword ptr ds:[000103D0h]    ; ntoskrnl.exe!RtlExtendedIntegerMultiply
+  L9594: 00016ECD: FF 15 84 03 01 00  call        dword ptr ds:[00010384h]    ; ntoskrnl.exe!IoWriteErrorLogEntry
+  L9639: 00016F2B: FF 15 B0 03 01 00  call        dword ptr ds:[000103B0h]    ; ntoskrnl.exe!MmUnlockPages
+  L9641: 00016F34: FF 15 AC 03 01 00  call        dword ptr ds:[000103ACh]    ; ntoskrnl.exe!IoFreeMdl
+  L9644: 00016F3F: FF 15 AC 04 01 00  call        dword ptr ds:[000104ACh]    ; ntoskrnl.exe!ExFreePool
+  L9646: 00016F46: FF 15 EC 03 01 00  call        dword ptr ds:[000103ECh]    ; ntoskrnl.exe!IoFreeIrp
+  L9663: 00016F6F: FF 15 2C 03 01 00  call        dword ptr ds:[0001032Ch]    ; ntoskrnl.exe!ExAllocatePoolWithTag
+  L9696: 00016FD4: FF 15 28 03 01 00  call        dword ptr ds:[00010328h]    ; ntoskrnl.exe!IoAllocateIrp
+  L10777: 00017B16: FF 15 38 03 01 00  call        dword ptr ds:[00010338h]    ; ntoskrnl.exe!KeInitializeEvent
+  L12561: 00018F98: 8B 35 7C 03 01 00  mov         esi,dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L13861: 00019EAF: FF 15 7C 03 01 00  call        dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L17124: 0001C175: FF 15 7C 03 01 00  call        dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L18317: 0001CE16: FF 15 EC 03 01 00  call        dword ptr ds:[000103ECh]    ; ntoskrnl.exe!IoFreeIrp
+  L18645: 0001D166: FF 15 44 03 01 00  call        dword ptr ds:[00010344h]    ; ntoskrnl.exe!RtlInitUnicodeString
+  L19350: 0001D91E: FF 15 7C 03 01 00  call        dword ptr ds:[0001037Ch]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+=== sonypvf2_sys_ann.asm (84 hits) ===
+  L1986: 000116EC: FF 15 F0 1A 03 00  call        dword ptr ds:[00031AF0h]    ; ntoskrnl.exe!ExInitializeResourceLite
+  L2240: 000119E2: FF 15 10 1B 03 00  call        dword ptr ds:[00031B10h]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L3318: 00012631: 68 00 48 2D 00     push        2D4800h
+  L3461: 000127EE: B8 18 00 09 00     mov         eax,90018h
+  L3478: 0001281F: 81 EA 1C 00 09 00  sub         edx,9001Ch
+  L4083: 00012F7D: 68 00 48 2D 00     push        2D4800h
+  L8260: 0001603A: FF 15 A4 1A 03 00  call        dword ptr ds:[00031AA4h]    ; HAL.dll!KeGetCurrentIrql
+  L8265: 0001604C: FF 15 A8 1A 03 00  call        dword ptr ds:[00031AA8h]    ; HAL.dll!KfLowerIrql
+  L8300: 000160C2: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8309: 000160E4: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8315: 000160FC: FF 15 0C 1B 03 00  call        dword ptr ds:[00031B0Ch]    ; ntoskrnl.exe!IofCallDriver
+  L8320: 0001610F: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8391: 0001621E: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8422: 00016287: FF 15 80 1B 03 00  call        dword ptr ds:[00031B80h]    ; ntoskrnl.exe!CcFlushCache
+  L8437: 000162BF: FF 15 88 1B 03 00  call        dword ptr ds:[00031B88h]    ; ntoskrnl.exe!CcPurgeCacheSection
+  L8487: 00016366: FF 15 7C 1B 03 00  call        dword ptr ds:[00031B7Ch]    ; ntoskrnl.exe!IoAllocateMdl
+  L8494: 0001637C: FF 15 78 1B 03 00  call        dword ptr ds:[00031B78h]    ; ntoskrnl.exe!MmProbeAndLockPages
+  L8524: 000163F6: FF 15 74 1B 03 00  call        dword ptr ds:[00031B74h]    ; ntoskrnl.exe!MmUnlockPages
+  L8526: 00016402: FF 15 70 1B 03 00  call        dword ptr ds:[00031B70h]    ; ntoskrnl.exe!IoFreeMdl
+  L8554: 0001646B: FF 15 AC 1A 03 00  call        dword ptr ds:[00031AACh]    ; HAL.dll!KfRaiseIrql
+  L8560: 00016480: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8602: 00016514: FF 15 20 1B 03 00  call        dword ptr ds:[00031B20h]    ; ntoskrnl.exe!IofCompleteRequest
+  L8613: 00016533: FF 15 90 1B 03 00  call        dword ptr ds:[00031B90h]    ; ntoskrnl.exe!CcMdlReadComplete
+  L8618: 00016540: FF 15 4C 1C 03 00  call        dword ptr ds:[00031C4Ch]    ; ntoskrnl.exe!CcMdlWriteComplete
+  L8625: 00016555: FF 15 20 1B 03 00  call        dword ptr ds:[00031B20h]    ; ntoskrnl.exe!IofCompleteRequest
+  L8642: 0001657F: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8658: 000165A7: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8688: 000165F4: FF 15 7C 1B 03 00  call        dword ptr ds:[00031B7Ch]    ; ntoskrnl.exe!IoAllocateMdl
+  L8704: 0001661F: FF 15 78 1B 03 00  call        dword ptr ds:[00031B78h]    ; ntoskrnl.exe!MmProbeAndLockPages
+  L8734: 0001666F: FF 15 70 1B 03 00  call        dword ptr ds:[00031B70h]    ; ntoskrnl.exe!IoFreeMdl
+  L8771: 000166DB: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8784: 00016702: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8806: 00016743: FF 15 20 1B 03 00  call        dword ptr ds:[00031B20h]    ; ntoskrnl.exe!IofCompleteRequest
+  L8843: 000167B4: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8852: 000167D5: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8892: 00016853: FF 15 0C 1B 03 00  call        dword ptr ds:[00031B0Ch]    ; ntoskrnl.exe!IofCallDriver
+  L8897: 00016865: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8919: 000168A6: FF 15 20 1B 03 00  call        dword ptr ds:[00031B20h]    ; ntoskrnl.exe!IofCompleteRequest
+  L9011: 00016990: FF 15 20 1B 03 00  call        dword ptr ds:[00031B20h]    ; ntoskrnl.exe!IofCompleteRequest
+  L9025: 000169AF: FF 15 94 1B 03 00  call        dword ptr ds:[00031B94h]    ; ntoskrnl.exe!IoGetCurrentProcess
+  L9085: 00016A4C: FF 15 94 1B 03 00  call        dword ptr ds:[00031B94h]    ; ntoskrnl.exe!IoGetCurrentProcess
+  L9125: 00016AC2: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9149: 00016B0B: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9154: 00016B20: FF 15 98 1B 03 00  call        dword ptr ds:[00031B98h]    ; ntoskrnl.exe!InterlockedExchange
+  L9169: 00016B53: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9193: 00016B8D: FF 15 94 1B 03 00  call        dword ptr ds:[00031B94h]    ; ntoskrnl.exe!IoGetCurrentProcess
+  L9200: 00016BA2: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9245: 00016C27: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9258: 00016C3D: FF 15 94 1B 03 00  call        dword ptr ds:[00031B94h]    ; ntoskrnl.exe!IoGetCurrentProcess
+  L9265: 00016C52: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9289: 00016C9E: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9306: 00016CBE: FF 15 94 1B 03 00  call        dword ptr ds:[00031B94h]    ; ntoskrnl.exe!IoGetCurrentProcess
+  L9313: 00016CD3: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9340: 00016D27: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9357: 00016D48: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9381: 00016D94: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9399: 00016DB6: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9418: 00016DF4: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9521: 00016EED: FF 15 C8 1A 03 00  call        dword ptr ds:[00031AC8h]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9542: 00016F2E: FF 15 2C 1B 03 00  call        dword ptr ds:[00031B2Ch]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L11854: 00018834: 68 04 40 07 00     push        74004h
+  L12261: 00018DA0: 68 04 40 07 00     push        74004h
+  L17635: 0001CCAC: 68 00 48 2D 00     push        2D4800h
+  L18801: 0001DA16: FF 15 CC 1A 03 00  call        dword ptr ds:[00031ACCh]    ; ntoskrnl.exe!KeEnterCriticalRegion
+  L23547: 00020E16: FF 15 D4 1B 03 00  call        dword ptr ds:[00031BD4h]    ; ntoskrnl.exe!RtlUpcaseUnicodeString
+  L24303: 00021636: FF 15 D8 1B 03 00  call        dword ptr ds:[00031BD8h]    ; ntoskrnl.exe!RtlCompareUnicodeString
+  L24330: 00021677: FF 15 B8 1B 03 00  call        dword ptr ds:[00031BB8h]    ; ntoskrnl.exe!sprintf
+  L30732: 00025AC5: FF 15 F0 1B 03 00  call        dword ptr ds:[00031BF0h]    ; ntoskrnl.exe!ZwCreateFile
+  L35174: 00028B8F: 3D 18 00 09 00     cmp         eax,90018h
+  L48115: 00030FFF: 68 14 D0 04 00     push        4D014h
+  L48203: 000310F8: 68 14 D0 04 00     push        4D014h
+=== sonypvi2_ann.asm (66 hits) ===
+  L241: 10001163: 68 18 00 09 00     push        90018h
+  L243: 10001169: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L261: 1000119F: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L304: 10001218: 68 18 00 09 00     push        90018h
+  L306: 1000121E: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L356: 10001284: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L400: 10001308: 68 18 00 09 00     push        90018h
+  L402: 1000130E: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L455: 10001373: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L550: 1000145E: 68 14 D0 04 00     push        4D014h
+  L564: 10001496: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L627: 10001541: 68 14 D0 04 00     push        4D014h
+  L639: 10001572: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L692: 100015F4: 68 14 D0 04 00     push        4D014h
+  L705: 1000162A: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L762: 100016D0: 68 14 D0 04 00     push        4D014h
+  L770: 100016F0: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L831: 1000178A: 68 14 D0 04 00     push        4D014h
+  L840: 100017AF: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L897: 1000183F: 68 14 D0 04 00     push        4D014h
+  L909: 10001870: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L992: 1000195B: 68 14 D0 04 00     push        4D014h
+  L994: 10001961: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1069: 10001A00: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1148: 10001A96: 68 00 48 2D 00     push        2D4800h
+  L1150: 10001A9C: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1186: 10001AD7: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1233: 10001B48: 68 40 51 33 00     push        335140h
+  L1235: 10001B4E: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1277: 10001BA9: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1324: 10001C0B: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1374: 10001C80: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1429: 10001CF5: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1477: 10001D55: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1522: 10001DBC: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1554: 10001DF6: 68 04 40 07 00     push        74004h
+  L1556: 10001DFC: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1794: 10002061: 68 08 48 2D 00     push        2D4808h
+  L1796: 10002067: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L1965: 10002244: 68 04 48 2D 00     push        2D4804h
+  L1967: 1000224A: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L2039: 100022E4: 8B 3D 04 80 00 10  mov         edi,dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L2133: 100023B9: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L2249: 100024E2: FF 15 10 80 00 10  call        dword ptr ds:[10008010h]    ; KERNEL32.dll!GetVersionExA
+  L2358: 10002602: FF 15 10 80 00 10  call        dword ptr ds:[10008010h]    ; KERNEL32.dll!GetVersionExA
+  L2500: 10002794: 68 40 51 33 00     push        335140h
+  L2505: 100027A4: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L2561: 1000283E: 68 40 51 33 00     push        335140h
+  L2563: 10002844: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L2747: 10002A21: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L2834: 10002AF1: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L3147: 10002E09: 8B 3D 24 80 00 10  mov         edi,dword ptr ds:[10008024h]    ; KERNEL32.dll!CreateFileA
+  L3200: 10002EA2: 68 18 00 09 00     push        90018h
+  L3202: 10002EA8: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L3298: 10002FBE: 68 1C 00 09 00     push        9001Ch
+  L3300: 10002FC4: FF 15 04 80 00 10  call        dword ptr ds:[10008004h]    ; KERNEL32.dll!DeviceIoControl
+  L4568: 10003BA5: FF 15 34 80 00 10  call        dword ptr ds:[10008034h]    ; KERNEL32.dll!GetVersion
+  L4739: 10003D8D: FF 15 10 80 00 10  call        dword ptr ds:[10008010h]    ; KERNEL32.dll!GetVersionExA
+  L5553: 100046D6: FF 15 50 80 00 10  call        dword ptr ds:[10008050h]    ; KERNEL32.dll!VirtualAlloc
+  L5607: 10004762: FF 15 50 80 00 10  call        dword ptr ds:[10008050h]    ; KERNEL32.dll!VirtualAlloc
+  L7294: 10005916: FF 15 AC 80 00 10  call        dword ptr ds:[100080ACh]    ; KERNEL32.dll!GetEnvironmentStrings
+  L9224: 10006CA7: FF 15 C4 80 00 10  call        dword ptr ds:[100080C4h]    ; KERNEL32.dll!LoadLibraryA
+  L9675: 10007165: FF 15 DC 80 00 10  call        dword ptr ds:[100080DCh]    ; KERNEL32.dll!GetStringTypeW
+  L10306: 10007710: FF 25 6C 80 00 10  jmp         dword ptr ds:[1000806Ch]    ; KERNEL32.dll!RtlUnwind
+=== sonypvl2_sys_ann.asm (7 hits) ===
+  L3684: 00012A51: 68 14 D0 04 00     push        4D014h
+  L3685: 00012A56: FF 15 FC 32 01 00  call        dword ptr ds:[000132FCh]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L3766: 00012B36: 68 14 D0 04 00     push        4D014h
+  L3767: 00012B3B: FF 15 FC 32 01 00  call        dword ptr ds:[000132FCh]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L3829: 00012BD1: FF 15 FC 32 01 00  call        dword ptr ds:[000132FCh]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L4082: 00012E3F: 68 14 D0 04 00     push        4D014h
+  L4083: 00012E44: FF 15 FC 32 01 00  call        dword ptr ds:[000132FCh]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+=== sonypvt2_sys_ann.asm (88 hits) ===
+  L2926: 000120A6: FF 15 84 F0 01 00  call        dword ptr ds:[0001F084h]    ; ntoskrnl.exe!IoBuildDeviceIoControlRequest
+  L4004: 00012CF5: 68 00 48 2D 00     push        2D4800h
+  L4097: 00012E16: FF 15 68 F0 01 00  call        dword ptr ds:[0001F068h]    ; ntoskrnl.exe!IoDeleteDevice
+  L4147: 00012EB2: B8 18 00 09 00     mov         eax,90018h
+  L4164: 00012EE3: 81 EA 1C 00 09 00  sub         edx,9001Ch
+  L4769: 00013641: 68 00 48 2D 00     push        2D4800h
+  L5393: 00013F16: FF 15 E0 F0 01 00  call        dword ptr ds:[0001F0E0h]    ; ntoskrnl.exe!IoRemoveShareAccess
+  L8374: 00016004: FF 15 98 F0 01 00  call        dword ptr ds:[0001F098h]    ; ntoskrnl.exe!IofCompleteRequest
+  L8619: 00016279: FF 15 44 F0 01 00  call        dword ptr ds:[0001F044h]    ; HAL.dll!KeGetCurrentIrql
+  L8624: 0001628B: FF 15 48 F0 01 00  call        dword ptr ds:[0001F048h]    ; HAL.dll!KfLowerIrql
+  L8660: 00016301: FF 15 AC F0 01 00  call        dword ptr ds:[0001F0ACh]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8669: 00016323: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8675: 0001633E: FF 15 80 F0 01 00  call        dword ptr ds:[0001F080h]    ; ntoskrnl.exe!IofCallDriver
+  L8680: 00016351: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8731: 00016404: FF 15 14 F1 01 00  call        dword ptr ds:[0001F114h]    ; ntoskrnl.exe!MmIsRecursiveIoFault
+  L8744: 0001642B: FF 15 10 F1 01 00  call        dword ptr ds:[0001F110h]    ; ntoskrnl.exe!CcFlushCache
+  L8757: 00016456: FF 15 0C F1 01 00  call        dword ptr ds:[0001F10Ch]    ; ntoskrnl.exe!ExAcquireResourceSharedLite
+  L8823: 00016547: FF 15 08 F1 01 00  call        dword ptr ds:[0001F108h]    ; ntoskrnl.exe!IoAllocateMdl
+  L8828: 00016556: FF 15 04 F1 01 00  call        dword ptr ds:[0001F104h]    ; ntoskrnl.exe!MmProbeAndLockPages
+  L8843: 0001659B: FF 15 00 F1 01 00  call        dword ptr ds:[0001F100h]    ; ntoskrnl.exe!MmUnlockPages
+  L8845: 000165A7: FF 15 FC F0 01 00  call        dword ptr ds:[0001F0FCh]    ; ntoskrnl.exe!IoFreeMdl
+  L8868: 000165F4: FF 15 4C F0 01 00  call        dword ptr ds:[0001F04Ch]    ; HAL.dll!KfRaiseIrql
+  L8879: 00016619: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8902: 0001666B: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L8923: 000166B5: FF 15 98 F0 01 00  call        dword ptr ds:[0001F098h]    ; ntoskrnl.exe!IofCompleteRequest
+  L8946: 000166FE: FF 15 44 F0 01 00  call        dword ptr ds:[0001F044h]    ; HAL.dll!KeGetCurrentIrql
+  L8951: 00016710: FF 15 48 F0 01 00  call        dword ptr ds:[0001F048h]    ; HAL.dll!KfLowerIrql
+  L8986: 00016786: FF 15 AC F0 01 00  call        dword ptr ds:[0001F0ACh]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L8995: 000167A8: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9001: 000167C0: FF 15 80 F0 01 00  call        dword ptr ds:[0001F080h]    ; ntoskrnl.exe!IofCallDriver
+  L9006: 000167D3: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9077: 000168E2: FF 15 AC F0 01 00  call        dword ptr ds:[0001F0ACh]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9108: 0001694B: FF 15 10 F1 01 00  call        dword ptr ds:[0001F110h]    ; ntoskrnl.exe!CcFlushCache
+  L9123: 00016983: FF 15 18 F1 01 00  call        dword ptr ds:[0001F118h]    ; ntoskrnl.exe!CcPurgeCacheSection
+  L9173: 00016A2A: FF 15 08 F1 01 00  call        dword ptr ds:[0001F108h]    ; ntoskrnl.exe!IoAllocateMdl
+  L9180: 00016A40: FF 15 04 F1 01 00  call        dword ptr ds:[0001F104h]    ; ntoskrnl.exe!MmProbeAndLockPages
+  L9210: 00016ABA: FF 15 00 F1 01 00  call        dword ptr ds:[0001F100h]    ; ntoskrnl.exe!MmUnlockPages
+  L9212: 00016AC6: FF 15 FC F0 01 00  call        dword ptr ds:[0001F0FCh]    ; ntoskrnl.exe!IoFreeMdl
+  L9240: 00016B2F: FF 15 4C F0 01 00  call        dword ptr ds:[0001F04Ch]    ; HAL.dll!KfRaiseIrql
+  L9246: 00016B44: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9288: 00016BD8: FF 15 98 F0 01 00  call        dword ptr ds:[0001F098h]    ; ntoskrnl.exe!IofCompleteRequest
+  L9299: 00016BF7: FF 15 20 F1 01 00  call        dword ptr ds:[0001F120h]    ; ntoskrnl.exe!CcMdlReadComplete
+  L9304: 00016C04: FF 15 E4 F1 01 00  call        dword ptr ds:[0001F1E4h]    ; ntoskrnl.exe!CcMdlWriteComplete
+  L9311: 00016C19: FF 15 98 F0 01 00  call        dword ptr ds:[0001F098h]    ; ntoskrnl.exe!IofCompleteRequest
+  L9326: 00016C3F: FF 15 AC F0 01 00  call        dword ptr ds:[0001F0ACh]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9342: 00016C67: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9372: 00016CB4: FF 15 08 F1 01 00  call        dword ptr ds:[0001F108h]    ; ntoskrnl.exe!IoAllocateMdl
+  L9388: 00016CDF: FF 15 04 F1 01 00  call        dword ptr ds:[0001F104h]    ; ntoskrnl.exe!MmProbeAndLockPages
+  L9418: 00016D2F: FF 15 FC F0 01 00  call        dword ptr ds:[0001F0FCh]    ; ntoskrnl.exe!IoFreeMdl
+  L9455: 00016D9B: FF 15 AC F0 01 00  call        dword ptr ds:[0001F0ACh]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9468: 00016DC2: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9490: 00016E03: FF 15 98 F0 01 00  call        dword ptr ds:[0001F098h]    ; ntoskrnl.exe!IofCompleteRequest
+  L9527: 00016E74: FF 15 AC F0 01 00  call        dword ptr ds:[0001F0ACh]    ; ntoskrnl.exe!ExAcquireResourceExclusiveLite
+  L9536: 00016E95: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9576: 00016F13: FF 15 80 F0 01 00  call        dword ptr ds:[0001F080h]    ; ntoskrnl.exe!IofCallDriver
+  L9581: 00016F25: FF 15 B0 F0 01 00  call        dword ptr ds:[0001F0B0h]    ; ntoskrnl.exe!ExReleaseResourceForThreadLite
+  L9603: 00016F66: FF 15 98 F0 01 00  call        dword ptr ds:[0001F098h]    ; ntoskrnl.exe!IofCompleteRequest
+  L12112: 00018A63: FF 15 60 F1 01 00  call        dword ptr ds:[0001F160h]    ; ntoskrnl.exe!RtlInitAnsiString
+  L12289: 00018C4C: FF 15 68 F1 01 00  call        dword ptr ds:[0001F168h]    ; ntoskrnl.exe!PsCreateSystemThread
+  L12296: 00018C5F: FF 15 64 F1 01 00  call        dword ptr ds:[0001F164h]    ; ntoskrnl.exe!ZwClose
+  L12406: 00018D8C: FF 15 6C F1 01 00  call        dword ptr ds:[0001F16Ch]    ; ntoskrnl.exe!swprintf
+  L12598: 00018F41: 68 04 40 07 00     push        74004h
+  L16879: 0001C11C: 68 00 48 2D 00     push        2D4800h
+  L18243: 0001CFC7: FF 15 94 F1 01 00  call        dword ptr ds:[0001F194h]    ; ntoskrnl.exe!ZwCreateFile
+  L18966: 0001D815: 3D 18 00 09 00     cmp         eax,90018h
+  L20679: 0001E99D: 68 14 D0 04 00     push        4D014h
+  L20776: 0001EAA7: 68 14 D0 04 00     push        4D014h
+  L21114: 0001EE16: FF 15 7C F0 01 00  call        dword ptr ds:[0001F07Ch]    ; ntoskrnl.exe!KeWaitForSingleObject

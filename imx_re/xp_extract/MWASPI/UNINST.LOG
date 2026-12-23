@@ -1,0 +1,24 @@
+NAME,MicroStaff WINASPI
+UNIQUEID,MicroStaff WINASPI NT
+SECTION,INIT
+MKDIR,C:\MWASPI
+SECTION,Uninstaller, 0
+FCOPY,uninst.exe,C:\MWASPI\uninst.exe,G
+FCOPY,uninst.dll,C:\MWASPI\uninst.dll,
+REGCREATE,HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\MWASPI
+REGADD,HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\MWASPI,DisplayName
+REGADD,HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\MWASPI,UninstallString
+SECTION,WINASPI Component, 1
+FCOPY,winaspi.dll,C:\WINDOWS\SYSTEM\winaspi.dll,SCUB
+FCOPY,wnaspi32.dll,C:\WINDOWS\system32\wnaspi32.dll,SCUB
+FCOPY,as16post.bin,C:\WINDOWS\SYSTEM\as16post.bin,SCB
+FCOPY,maspint.sys,C:\WINDOWS\system32\drivers\maspint.sys,SCB
+REGCREATE,HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MASPINT
+REGADD,HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MASPINT,ErrorControl
+REGADD,HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MASPINT,Start
+REGADD,HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MASPINT,Type
+REGCREATE,HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MASPINT\Parameters
+REGADD,HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MASPINT\Parameters,ExcludeMiniports
+SECTION,GROUP
+GRPWIN,MicroStaff WINASPI
+GRPADD,C:\MWASPI\uninst.exe ,Uninstaller
