@@ -129,6 +129,8 @@ struct ImxCLI {
 
         var outDirPath: String?
         var formatStr = "mp4"
+        var deintStr = "bob"
+        var fieldOrderStr = "auto"
         var clipIndices: Set<Int>?
         var combine = false
         var combinedName = "Handycam_Export"
@@ -148,6 +150,14 @@ struct ImxCLI {
                 i += 1
                 guard i < remaining.count else { throw ImageMixerError.exportFailed("Missing value for --format") }
                 formatStr = remaining[i].lowercased()
+            case "--deinterlace", "-d":
+                i += 1
+                guard i < remaining.count else { throw ImageMixerError.exportFailed("Missing value for --deinterlace") }
+                deintStr = remaining[i].lowercased()
+            case "--field-order":
+                i += 1
+                guard i < remaining.count else { throw ImageMixerError.exportFailed("Missing value for --field-order") }
+                fieldOrderStr = remaining[i].lowercased()
             case "--clips", "-c":
                 i += 1
                 guard i < remaining.count else { throw ImageMixerError.exportFailed("Missing value for --clips") }
@@ -185,6 +195,25 @@ struct ImxCLI {
             throw ImageMixerError.exportFailed("Unsupported --format '\(formatStr)'. Use: mp4, hevc, mov, mpg")
         }
 
+        let deinterlaceMode: DeinterlaceMode
+        switch deintStr {
+        case "bob", "bob2x", "2x", "50p", "60p": deinterlaceMode = .bobDoubleRate
+        case "yadif", "adaptive", "1x":          deinterlaceMode = .yadif
+        case "blend":                            deinterlaceMode = .blend
+        case "off", "none":                      deinterlaceMode = .off
+        default:
+            throw ImageMixerError.exportFailed("Unsupported --deinterlace '\(deintStr)'. Use: bob, yadif, blend, off")
+        }
+
+        let fieldOrder: FieldOrder
+        switch fieldOrderStr {
+        case "auto":         fieldOrder = .auto
+        case "tff", "top":   fieldOrder = .topFieldFirst
+        case "bff", "bottom": fieldOrder = .bottomFieldFirst
+        default:
+            throw ImageMixerError.exportFailed("Unsupported --field-order '\(fieldOrderStr)'. Use: auto, tff, bff")
+        }
+
         let targetClips: [HandycamClip]
         if let wanted = clipIndices {
             targetClips = session.clips.filter { wanted.contains($0.index) }
@@ -197,6 +226,8 @@ struct ImxCLI {
 
         let options = ExportOptions(
             format: format,
+            deinterlaceMode: deinterlaceMode,
+            fieldOrder: fieldOrder,
             rebaseTimestamps: !noRebase,
             stripNavPacks: stripNav,
             combineIntoSingleFile: combine,
@@ -204,7 +235,8 @@ struct ImxCLI {
             preserveRecordingDate: !noDate
         )
 
-        print("Exporting \(targetClips.count) clip(s) as \(format.shortName) -> \(outPath)")
+        let deintDesc = (format == .losslessMPEG2) ? "" : " [deinterlace: \(deinterlaceMode.shortName)]"
+        print("Exporting \(targetClips.count) clip(s) as \(format.shortName)\(deintDesc) -> \(outPath)")
         let progressState = ProgressThrottle()
         let urls = try await ClipExporter.exportClips(
             session: session,
@@ -385,14 +417,16 @@ struct ImxCLI {
           imx-cli export <source> --out <dir> [options]
               Export clips from an unfinalized or finalized disc without finalizing.
               Options:
-                --format <fmt>   mp4 (default, H.264+AAC), hevc, mov (ProRes), mpg (lossless)
-                --clips 1,2,3    Export only specific 1-based clip numbers
-                --combine        Merge selected clips into one continuous movie file
-                --name <stem>    Filename stem when using --combine
-                --strip-nav      Strip DVD PCI/DSI NAV packs in lossless .mpg mode
-                --no-rebase      Keep raw disc SCR/PTS/DTS timestamps
-                --no-date        Do not apply Sony recording date metadata
-                --recovery       Enable raw MPEG-2 recovery scan if TmpFS/IFO is corrupt
+                --format <fmt>        mp4 (default, H.264+AAC), hevc, mov (ProRes), mpg (lossless)
+                --deinterlace <mode>  bob (default, 50p/59.94p), yadif (25p/29.97p), blend, off
+                --field-order <ord>   auto (default TFF), tff, bff
+                --clips 1,2,3         Export only specific 1-based clip numbers
+                --combine             Merge selected clips into one continuous movie file
+                --name <stem>         Filename stem when using --combine
+                --strip-nav           Strip DVD PCI/DSI NAV packs in lossless .mpg mode
+                --no-rebase           Keep raw disc SCR/PTS/DTS timestamps
+                --no-date             Do not apply Sony recording date metadata
+                --recovery            Enable raw MPEG-2 recovery scan if TmpFS/IFO is corrupt
 
           imx-cli dump-iso <source> <output.iso>
               Dump raw 2048-byte disc sectors directly to an .iso image file.

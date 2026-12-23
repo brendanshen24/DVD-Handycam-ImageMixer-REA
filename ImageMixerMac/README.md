@@ -38,6 +38,11 @@ swift test
    - **MP4 (HEVC / H.265 + AAC)** — Smaller files on modern Macs
    - **QuickTime MOV (Apple ProRes 422)** — Ready for Final Cut Pro / DaVinci Resolve / Premiere
    - **Lossless MPEG-2 (`.mpg`)** — Exact original camcorder stream with zero re-encoding and rebased `00:00:00` SCR/PTS/DTS timestamps
+   - **Built-in Deinterlacing** (for MP4 / HEVC / ProRes exports, with selectable **Field Order** TFF/BFF/Auto):
+     - **Bob 2× Frame Rate (50p / 59.94p)** — Motion-adaptive YADIF field doubling for silky-smooth camcorder motion (default)
+     - **Motion-Adaptive YADIF (25p / 29.97p)** — Preserves full static sharpness while removing moving combing
+     - **Field Blend (25p / 29.97p)** — Soft film-like vertical field blend
+     - **Off** — Keep original interlaced scanlines
 
 All exports preserve the **original Sony camcorder recording date & time** (extracted from `ARI_DATA` / `USRTYPE1` inside each clip's VOBU) in both MP4/MOV metadata (so Apple Photos sorts clips chronologically) and Finder timestamps.
 
@@ -56,8 +61,11 @@ All exports preserve the **original Sony camcorder recording date & time** (extr
 # List all clips with recording dates, durations, video/audio formats, and sizes
 ./build/imx-cli list --drive 0
 
-# Export all clips directly from an unfinalized disc to MP4 (H.264 + AAC)
+# Export all clips directly from an unfinalized disc to MP4 (H.264 + AAC, default Bob 50p/59.94p deinterlacing)
 ./build/imx-cli export --drive 0 --out ~/Movies/Handycam --format mp4
+
+# Choose deinterlacing mode (bob | yadif | blend | off) and optional field order (auto | tff | bff)
+./build/imx-cli export --drive 0 --out ~/Movies/Handycam --format mp4 --deinterlace yadif --field-order tff
 
 # Export lossless original MPEG-2 (.mpg) or combine multiple clips into one movie
 ./build/imx-cli export --drive 0 --out ~/Movies/Handycam --format mpg --clips 1,2,3

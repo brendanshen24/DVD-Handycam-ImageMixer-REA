@@ -43,6 +43,22 @@ struct ExportSheetView: View {
                 .disabled(viewModel.isExporting)
             }
 
+            // Deinterlacing options (for converted MP4 / HEVC / ProRes outputs)
+            if viewModel.exportOptions.format != .losslessMPEG2 {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Deinterlacing (Recommended for DVD Handycam 480i / 576i)")
+                        .font(.subheadline.weight(.medium))
+
+                    Picker("Deinterlacing", selection: $viewModel.exportOptions.deinterlaceMode) {
+                        ForEach(DeinterlaceMode.allCases) { mode in
+                            Text(mode.rawValue).tag(mode)
+                        }
+                    }
+                    .labelsHidden()
+                    .disabled(viewModel.isExporting)
+                }
+            }
+
             // Options
             VStack(alignment: .leading, spacing: 10) {
                 if targets.count > 1 {
@@ -67,8 +83,21 @@ struct ExportSheetView: View {
                 Toggle("Preserve Sony camcorder recording date & time (Finder + Photos metadata)", isOn: $viewModel.exportOptions.preserveRecordingDate)
                     .disabled(viewModel.isExporting)
 
-                DisclosureGroup("Advanced MPEG-2 Stream Options") {
+                DisclosureGroup("Advanced Video & Stream Options") {
                     VStack(alignment: .leading, spacing: 8) {
+                        if viewModel.exportOptions.format != .losslessMPEG2 && viewModel.exportOptions.deinterlaceMode != .off {
+                            HStack {
+                                Text("Field Order:")
+                                    .foregroundStyle(.secondary)
+                                Picker("Field Order", selection: $viewModel.exportOptions.fieldOrder) {
+                                    ForEach(FieldOrder.allCases) { fo in
+                                        Text(fo.rawValue).tag(fo)
+                                    }
+                                }
+                                .labelsHidden()
+                                .disabled(viewModel.isExporting)
+                            }
+                        }
                         Toggle("Rebase SCR / PTS / DTS timestamps to 00:00:00 (Recommended)", isOn: $viewModel.exportOptions.rebaseTimestamps)
                             .disabled(viewModel.isExporting)
                         if viewModel.exportOptions.format == .losslessMPEG2 {

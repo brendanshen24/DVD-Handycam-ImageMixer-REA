@@ -10,10 +10,21 @@ CONTENTS="$APP_BUNDLE/Contents"
 MACOS_DIR="$CONTENTS/MacOS"
 RESOURCES_DIR="$CONTENTS/Resources"
 
-echo "==> Building release binaries (ImageMixerApp & imx-cli)..."
-swift build -c release
+UNIVERSAL=0
+if [[ "${1:-}" == "--universal" ]]; then
+    UNIVERSAL=1
+fi
 
-BIN_DIR="$(swift build -c release --show-bin-path)"
+if [[ "$UNIVERSAL" -eq 1 ]]; then
+    echo "==> Building UNIVERSAL (arm64 + x86_64) release binaries (ImageMixerApp & imx-cli)..."
+    swift build -c release --arch arm64 --arch x86_64
+    BIN_DIR="$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)"
+else
+    echo "==> Building release binaries (ImageMixerApp & imx-cli)..."
+    swift build -c release
+    BIN_DIR="$(swift build -c release --show-bin-path)"
+fi
+
 APP_BIN="$BIN_DIR/ImageMixerApp"
 CLI_BIN="$BIN_DIR/imx-cli"
 

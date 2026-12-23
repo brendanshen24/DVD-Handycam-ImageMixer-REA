@@ -168,20 +168,25 @@ public enum ClipExporter {
                     ))
                 }
 
-                // Stage 2: Native macOS AVFoundation hardware transcode (35%..100% of clip)
+                // Stage 2: Native macOS AVFoundation hardware transcode + optional deinterlacing (35%..100% of clip)
                 try await transcodeMPEG2(
                     sourceURL: tmpMPG,
                     destinationURL: destURL,
                     format: options.format,
+                    deinterlaceMode: options.deinterlaceMode,
+                    fieldOrder: options.fieldOrder,
                     creationDate: options.preserveRecordingDate ? clip.recordedAt : nil,
                     isCancelled: isCancelled
                 ) { transFrac in
                     let clipFrac = 0.35 + transFrac * 0.65
+                    let stageName = options.deinterlaceMode == .off
+                        ? "Encoding \(options.format.shortName)"
+                        : "Deinterlacing & encoding \(options.format.shortName)"
                     onProgress(ExportProgress(
                         currentClipIndex: idx + 1,
                         totalClips: clips.count,
                         currentClipTitle: clip.title,
-                        stage: "Encoding \(options.format.shortName)",
+                        stage: stageName,
                         clipFraction: clipFrac,
                         overallFraction: min(1.0, baseOverall + clipFrac * clipWeight),
                         bytesProcessed: bytesBeforeClip + clipBytes,
@@ -409,15 +414,20 @@ public enum ClipExporter {
                 sourceURL: tmpMPG,
                 destinationURL: destURL,
                 format: options.format,
+                deinterlaceMode: options.deinterlaceMode,
+                fieldOrder: options.fieldOrder,
                 creationDate: options.preserveRecordingDate ? firstDate : nil,
                 isCancelled: isCancelled
             ) { transFrac in
                 let overall = 0.35 + transFrac * 0.65
+                let stageName = options.deinterlaceMode == .off
+                    ? "Encoding \(options.format.shortName)"
+                    : "Deinterlacing & encoding \(options.format.shortName)"
                 onProgress(ExportProgress(
                     currentClipIndex: clips.count,
                     totalClips: clips.count,
                     currentClipTitle: "Combined Movie (\(clips.count) clips)",
-                    stage: "Encoding \(options.format.shortName)",
+                    stage: stageName,
                     clipFraction: overall,
                     overallFraction: overall,
                     bytesProcessed: totalBytes,
@@ -477,10 +487,27 @@ public enum ClipExporter {
         sourceURL: URL,
         destinationURL: URL,
         format: ExportFormat,
+        deinterlaceMode: DeinterlaceMode,
+        fieldOrder: FieldOrder,
         creationDate: Date?,
         isCancelled: @escaping @Sendable () -> Bool,
         onProgress: @escaping @Sendable (Double) -> Void
     ) async throws {
+        // When deinterlacing is enabled, route through our native YUV 4:2:0 VideoDeinterlacer pipeline
+        if deinterlaceMode != .off {
+            try await VideoDeinterlacer.transcodeWithDeinterlace(
+                sourceURL: sourceURL,
+                destinationURL: destinationURL,
+                format: format,
+                mode: deinterlaceMode,
+                fieldOrder: fieldOrder,
+                creationDate: creationDate,
+                isCancelled: isCancelled,
+                onProgress: onProgress
+            )
+            return
+        }
+
         let asset = AVURLAsset(url: sourceURL)
 
         let preferredPreset: String

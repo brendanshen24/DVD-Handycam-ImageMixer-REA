@@ -397,8 +397,36 @@ public enum ExportFormat: String, CaseIterable, Identifiable, Sendable {
     }
 }
 
+public enum DeinterlaceMode: String, CaseIterable, Identifiable, Sendable {
+    case bobDoubleRate = "Bob 2× Frame Rate (50p / 59.94p — Smoothest Motion)"
+    case yadif         = "Motion-Adaptive YADIF (25p / 29.97p — Sharp)"
+    case blend         = "Field Blend (25p / 29.97p — Soft)"
+    case off           = "Off (Keep Original Interlaced)"
+
+    public var id: String { rawValue }
+
+    public var shortName: String {
+        switch self {
+        case .bobDoubleRate: return "Bob 2× (50p/60p)"
+        case .yadif:         return "YADIF (25p/30p)"
+        case .blend:         return "Blend (25p/30p)"
+        case .off:           return "Off"
+        }
+    }
+}
+
+public enum FieldOrder: String, CaseIterable, Identifiable, Sendable {
+    case auto             = "Auto (Top Field First — Sony Handycam)"
+    case topFieldFirst    = "Top Field First (TFF)"
+    case bottomFieldFirst = "Bottom Field First (BFF)"
+
+    public var id: String { rawValue }
+}
+
 public struct ExportOptions: Sendable {
     public var format: ExportFormat
+    public var deinterlaceMode: DeinterlaceMode
+    public var fieldOrder: FieldOrder
     public var rebaseTimestamps: Bool
     public var stripNavPacks: Bool
     public var combineIntoSingleFile: Bool
@@ -407,6 +435,8 @@ public struct ExportOptions: Sendable {
 
     public init(
         format: ExportFormat = .mp4H264,
+        deinterlaceMode: DeinterlaceMode = .bobDoubleRate,
+        fieldOrder: FieldOrder = .auto,
         rebaseTimestamps: Bool = true,
         stripNavPacks: Bool = false,
         combineIntoSingleFile: Bool = false,
@@ -414,6 +444,8 @@ public struct ExportOptions: Sendable {
         preserveRecordingDate: Bool = true
     ) {
         self.format = format
+        self.deinterlaceMode = deinterlaceMode
+        self.fieldOrder = fieldOrder
         self.rebaseTimestamps = rebaseTimestamps
         self.stripNavPacks = stripNavPacks
         self.combineIntoSingleFile = combineIntoSingleFile

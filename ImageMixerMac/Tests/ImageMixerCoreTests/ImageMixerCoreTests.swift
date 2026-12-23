@@ -280,7 +280,89 @@ final class ImageMixerCoreTests: XCTestCase {
         XCTAssertEqual(pts3 - scr3, 27_000, "Relative PTS-SCR A/V sync offset must be preserved across cell reset")
     }
 
-    // MARK: - 9. Live macOS IOKit Optical Drive Enumeration Smoke Test
+    // MARK: - 9. Deinterlacing Modes (Bob 2x 50p/59.94p, Motion-Adaptive YADIF, Blend, Off)
+
+    func testDeinterlaceModesEndToEndAndMotionRemoval() async throws {
+        // 9a. Synthetic combing check: static vs moving alternating scanlines
+        let w = 16, h = 16
+        func makeFrame(evenVal: UInt8, oddVal: UInt8) -> VideoDeinterlacer.NV12Frame {
+            var y = [UInt8](repeating: 0, count: w * h)
+            for row in 0..<h {
+                let val = (row % 2 == 0) ? evenVal : oddVal
+                for col in 0..<w { y[row * w + col] = val }
+            }
+            let uv = [UInt8](repeating: 128, count: w * (h / 2))
+            return VideoDeinterlacer.NV12Frame(
+                width: w, height: h, yBytesPerRow: w,
+                uvWidth: w / 2, uvHeight: h / 2, uvBytesPerRow: w,
+                yPlane: y, uvPlane: uv, pts: .zero, topFieldFirstHint: true, colorAttachments: nil
+            )
+        }
+
+        var pbOpt: CVPixelBuffer?
+        XCTAssertEqual(CVPixelBufferCreate(kCFAllocatorDefault, w, h, kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange, nil, &pbOpt), kCVReturnSuccess)
+        let pb = try XCTUnwrap(pbOpt)
+
+        // Moving scene (prev odd=20, curr even=200, curr odd=220 -> large temporal diff on odd rows):
+        // Keeping even rows (200) should interpolate odd rows spatially to ~200 (removing comb!).
+        let prevMove = makeFrame(evenVal: 40, oddVal: 20)
+        let currMove = makeFrame(evenVal: 200, oddVal: 20)
+        let nextMove = makeFrame(evenVal: 200, oddVal: 200)
+        VideoDeinterlacer.deinterlaceYADIF(prev: prevMove, curr: currMove, next: nextMove, keepParity: 0, isSecondField: false, into: pb)
+        CVPixelBufferLockBaseAddress(pb, .readOnly)
+        let stride = CVPixelBufferGetBytesPerRowOfPlane(pb, 0)
+        let ptr = try XCTUnwrap(CVPixelBufferGetBaseAddressOfPlane(pb, 0)?.assumingMemoryBound(to: UInt8.self))
+        let midOdd = ptr[5 * stride + 8]
+        CVPixelBufferUnlockBaseAddress(pb, .readOnly)
+        XCTAssertGreaterThan(midOdd, 150, "YADIF must eliminate moving combing on interpolated odd scanline")
+
+        // Static scene (prev == curr == next): must preserve fine alternating horizontal pattern!
+        let staticF = makeFrame(evenVal: 200, oddVal: 40)
+        VideoDeinterlacer.deinterlaceYADIF(prev: staticF, curr: staticF, next: staticF, keepParity: 0, isSecondField: false, into: pb)
+        CVPixelBufferLockBaseAddress(pb, .readOnly)
+        let staticOdd = ptr[5 * stride + 8]
+        CVPixelBufferUnlockBaseAddress(pb, .readOnly)
+        XCTAssertEqual(staticOdd, 40, "YADIF must preserve full vertical resolution in static areas")
+
+        // 9b. Real PAL 576i MPEG-2 -> Bob 2x (50p), YADIF (25p), Blend (25p) MP4 exports!
+        let isoData = try SyntheticDiscBuilder.buildUnfinalizedTmpFSV2Image(corruptAnchor: false)
+        let tmpDir = FileManager.default.temporaryDirectory.appendingPathComponent("imx_deint_test_\(UUID().uuidString)")
+        try FileManager.default.createDirectory(at: tmpDir, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: tmpDir) }
+
+        let isoURL = tmpDir.appendingPathComponent("disc.iso")
+        try isoData.write(to: isoURL)
+        let session = try HandycamDiscSession.openImage(url: isoURL)
+        defer { session.close() }
+
+        let palClip = session.clips[2] // PAL 720x576 25i
+        for mode in [DeinterlaceMode.bobDoubleRate, .yadif, .blend] {
+            let outDir = tmpDir.appendingPathComponent("out_\(mode.shortName.prefix(3))")
+            let urls = try await ClipExporter.exportClips(
+                session: session,
+                clips: [palClip],
+                destinationDirectory: outDir,
+                options: ExportOptions(format: .mp4H264, deinterlaceMode: mode, fieldOrder: .topFieldFirst, preserveRecordingDate: true),
+                onProgress: { _ in }
+            )
+            XCTAssertEqual(urls.count, 1)
+            let asset = AVURLAsset(url: urls[0])
+            let playable = try await asset.load(.isPlayable)
+            let vTracks = try await asset.loadTracks(withMediaType: .video)
+            let vTrack = try XCTUnwrap(vTracks.first)
+            let fps = try await vTrack.load(.nominalFrameRate)
+            let aTracks = try await asset.loadTracks(withMediaType: .audio)
+            XCTAssertTrue(playable, "Deinterlaced (\(mode.shortName)) MP4 must be playable")
+            XCTAssertGreaterThanOrEqual(aTracks.count, 1, "Deinterlaced MP4 must retain audio track")
+            if mode == .bobDoubleRate {
+                XCTAssertGreaterThan(fps, 40.0, "Bob 2x PAL export should be ~50 fps (got \(fps))")
+            } else {
+                XCTAssertLessThan(fps, 35.0, "\(mode.shortName) PAL export should preserve ~25 fps (got \(fps))")
+            }
+        }
+    }
+
+    // MARK: - 10. Live macOS IOKit Optical Drive Enumeration Smoke Test
 
     func testLiveMacOSOpticalDriveDiscoveryDoesNotCrash() {
         let drives = OpticalDriveManager.discoverDrives()
